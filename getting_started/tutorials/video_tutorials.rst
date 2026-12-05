@@ -18,7 +18,8 @@
              - Eugen Mohr
              - Smolyaninov (https://userbase.kde.org/User:Smolyaninov)
              - Tenzen (https://userbase.kde.org/User:Tenzen)
-			    - Bernd Jordan (https://discuss.kde.org/u/berndmj)
+	     - Bernd Jordan (https://discuss.kde.org/u/berndmj)
+	     - bring light
 
    :license: Creative Commons License SA 4.0
 
@@ -34,6 +35,9 @@
 
 ..  TODO:
   * Short tutorials explaining frequently mis- or not-understood features or workflows
+  * note: if you want copy a youtube thumbnail please watch this video https://www.youtube.com/watch?v=qomLSfhmZI8
+  * also! don't forget to change the thumbnail img to a webp and resize it using photopea to 246 × 138. thank you!
+
 
 
 Video Tutorials
@@ -64,13 +68,13 @@ Video Tutorials
    
    .. |yt_20| raw:: html
 
-      <a href="https://www.youtube.com/watch?v=B8ZPoWaxQrA" target="_blank">How to do pan and zoom with Kdenlive video editor</a>
+      <a href="https://www.youtube.com/watch?v=iG-Uh3noa3s" target="_blank">How to ripple delete</a>
 
-   .. figure:: /images/tutorials/peterthompson-pan_and_zoom.webp
+   .. figure:: /images/tutorials/Jantcu-ripple-delete.webp
       :width: 123px
       :align: left
 
-   |yt_20| - Peter Thomson
+   |yt_20| - Jantcu
 
    .. rst-class:: clear-both
 
@@ -104,7 +108,7 @@ Video Tutorials
       :width: 123px
       :align: left
 
-   |yt_40| by Arkengheist 2.0: Many tutorials including Text effects, Transitions, Timelapse, Animation, Lower Thirds, Rotoscoping, and more. 
+   |yt_40| - Arkengheist 2.0: Many tutorials including Text effects, Transitions, Timelapse, Animation, Lower Thirds, Rotoscoping, and more. 
 
    .. rst-class:: clear-both
 
@@ -121,7 +125,7 @@ Video Tutorials
       :width: 123px
       :align: left
 
-   |yt_41| by Arkengheist
+   |yt_41| - Arkengheist 2.0
 
    .. rst-class:: clear-both
 
@@ -138,7 +142,7 @@ Video Tutorials
       :width: 123px
       :align: left
 
-   |yt_42| by Arkengheist
+   |yt_42| - Arkengheist 2.0
 
    .. rst-class:: clear-both
 
@@ -155,7 +159,7 @@ Video Tutorials
       :width: 123px
       :align: left
 
-   |yt_43| by Arkengheist
+   |yt_43| - Arkengheist 2.0
 
    .. rst-class:: clear-both
 
@@ -189,7 +193,7 @@ Video Tutorials
       :width: 123px
       :align: left
 
-   |yt_70| by Nuxttux Creative Studio\ [1]_
+   |yt_70| - Nuxttux Creative Studio\ [1]_
 
    .. rst-class:: clear-both
 
@@ -221,7 +225,7 @@ Video Tutorials
       :width: 123px
       :align: left
 
-   |yt_80| by Nuxttux Creative Studio\ [1]_. It explains the :doc:`/effects_and_filters/video_effects/utility/vectorscope` (|yt_80a|), :doc:`/effects_and_filters/video_effects/utility/histogram` (|yt_80b|), and :doc:`/effects_and_filters/video_effects/utility/video_waveform_monitor` (|yt_80c|) effects based on the :doc:`scope widgets</tips_and_tricks/scopes/index>` in the Color workspace. 
+   |yt_80| - Nuxttux Creative Studio\ [1]_. It explains the :doc:`/effects_and_filters/video_effects/utility/vectorscope` (|yt_80a|), :doc:`/effects_and_filters/video_effects/utility/histogram` (|yt_80b|), and :doc:`/effects_and_filters/video_effects/utility/video_waveform_monitor` (|yt_80c|) effects based on the :doc:`scope widgets</tips_and_tricks/scopes/index>` in the Color workspace. 
 
    .. rst-class:: clear-both
 
@@ -238,7 +242,7 @@ Video Tutorials
       :width: 123px
       :align: left
 
-   |yt_90| by Nuxttux Creative Studio\ [1]_. This tutorial does **not** use the :doc:`/effects_and_filters/video_effects/generate/drop_shadow` effect but shows a different way to generate a drop shadow for a clip.
+   |yt_90| - Nuxttux Creative Studio\ [1]_. This tutorial does **not** use the :doc:`/effects_and_filters/video_effects/generate/drop_shadow` effect but shows a different way to generate a drop shadow for a clip.
 
    .. rst-class:: clear-both
 
@@ -255,7 +259,7 @@ Video Tutorials
       :width: 123px
       :align: left
 
-   |yt_100| by Nuxttux Creative Studio\ [1]_
+   |yt_100| - Nuxttux Creative Studio\ [1]_
 
    .. rst-class:: clear-both
 
@@ -271,7 +275,7 @@ Video Tutorials
       :width: 123px
       :align: left
 
-   |yt_110| by Nuxttux Creative Studio\ [1]_
+   |yt_110| - Nuxttux Creative Studio\ [1]_
 
    .. rst-class:: clear-both
 
@@ -288,7 +292,7 @@ Video Tutorials
       :width: 123px
       :align: left
 
-   |yt_120| by Nuxttux Creative Studio\ [1]_
+   |yt_120| - Nuxttux Creative Studio\ [1]_
 
    .. rst-class:: clear-both
 
@@ -305,7 +309,7 @@ Video Tutorials
       :width: 123px
       :align: left
 
-   |yt_130| by Nuxttux Creative Studio\ [1]_
+   |yt_130| - Nuxttux Creative Studio\ [1]_
 
    .. rst-class:: clear-both
 
@@ -323,7 +327,7 @@ Video Tutorials
       :width: 123px
       :align: left
 
-   |yt_140| by Nuxttux Creative Studio\ [1]_
+   |yt_140| - Nuxttux Creative Studio\ [1]_
 
    .. rst-class:: clear-both
 
@@ -351,7 +355,7 @@ Video Tutorials
       :width: 123px
       :align: left
 
-   |yt_150| by Nuxttux Creative Studio\ [1]_. It shows the use of :doc:`/effects_and_filters/video_effects/grain_and_noise/denoise_hqdn3d` (|yt_150a|), :doc:`/effects_and_filters/video_effects/grain_and_noise/3d_fft_denoiser` (|yt_150a|), and :doc:`/effects_and_filters/video_effects/image_adjustment/deband` (|yt_150b|) effects.
+   |yt_150| - Nuxttux Creative Studio\ [1]_. It shows the use of :doc:`/effects_and_filters/video_effects/grain_and_noise/denoise_hqdn3d` (|yt_150a|), :doc:`/effects_and_filters/video_effects/grain_and_noise/3d_fft_denoiser` (|yt_150a|), and :doc:`/effects_and_filters/video_effects/image_adjustment/deband` (|yt_150b|) effects.
 
    .. rst-class:: clear-both
 
@@ -368,7 +372,7 @@ Video Tutorials
       :width: 123px
       :align: left
 
-   |yt_160| by Nuxttux Creative Studio\ [1]_. It shows the use of the :doc:`/effects_and_filters/video_effects/generate/timer` effect.
+   |yt_160| - Nuxttux Creative Studio\ [1]_. It shows the use of the :doc:`/effects_and_filters/video_effects/generate/timer` effect.
 
    .. rst-class:: clear-both
 
@@ -391,7 +395,7 @@ Video Tutorials
       :width: 123px
       :align: left
 
-   |yt_170| by Nuxttux Creative Studio\ [1]_. It shows the use of :doc:`/effects_and_filters/video_effects/alpha_mask_keying/chroma_key`, :doc:`/effects_and_filters/video_effects/alpha_mask_keying/chroma_key_advanced`, and :doc:`/effects_and_filters/video_effects/alpha_mask_keying/key_spill_mop_up` (|yt_170a|) effects.
+   |yt_170| - Nuxttux Creative Studio\ [1]_. It shows the use of :doc:`/effects_and_filters/video_effects/alpha_mask_keying/chroma_key`, :doc:`/effects_and_filters/video_effects/alpha_mask_keying/chroma_key_advanced`, and :doc:`/effects_and_filters/video_effects/alpha_mask_keying/key_spill_mop_up` (|yt_170a|) effects.
 
    .. rst-class:: clear-both
 
@@ -408,7 +412,7 @@ Video Tutorials
       :width: 123px
       :align: left
 
-   |yt_180| by Nuxttux Creative Studio\ [1]_. It shows the use of :doc:`/effects_and_filters/video_effects/alpha_mask_keying/mask_apply` and :doc:`/effects_and_filters/video_effects/alpha_mask_keying/alpha_operations` (among other effects).
+   |yt_180| - Nuxttux Creative Studio\ [1]_. It shows the use of :doc:`/effects_and_filters/video_effects/alpha_mask_keying/mask_apply` and :doc:`/effects_and_filters/video_effects/alpha_mask_keying/alpha_operations` (among other effects).
 
    .. rst-class:: clear-both
 
@@ -425,7 +429,7 @@ Video Tutorials
       :width: 123px
       :align: left
 
-   |yt_190| by Nuxttux Creative Studio\ [1]_. It shows the use of the :doc:`/effects_and_filters/video_effects/transform_distort_perspective/crop_padding` effect to create a PIP effect.
+   |yt_190| - Nuxttux Creative Studio\ [1]_. It shows the use of the :doc:`/effects_and_filters/video_effects/transform_distort_perspective/crop_padding` effect to create a PIP effect.
 
    .. rst-class:: clear-both
 
@@ -443,7 +447,7 @@ Video Tutorials
       :width: 123px
       :align: left
 
-   |yt_200| by Nuxttux Creative Studio\ [1]_
+   |yt_200| - Nuxttux Creative Studio\ [1]_
 
    .. rst-class:: clear-both
 
@@ -460,7 +464,7 @@ Video Tutorials
       :width: 123px
       :align: left
 
-   |yt_210| by Mint Visual
+   |yt_210| - Mint Visual
 
    .. rst-class:: clear-both
 
