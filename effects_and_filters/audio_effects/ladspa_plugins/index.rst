@@ -13,6 +13,26 @@
 
    <a href="https://www.ladspa.org" target="_blank">LADSPA</a>
 
+.. |Disintegrator| raw:: html
+
+   <a href="https://doc.sccode.org/Classes/Disintegrator.html" target="_blank">Disintegrator</a>
+
+.. |DynamicSledgehammer| raw:: html
+
+   <a href="https://www.ladspa.org/cmt/plugins.html" target="_blank">Dynamic Sledgehammer</a>
+
+.. |HardGate| raw:: html
+
+   <a href="https://www.ladspa.org/cmt/plugins.html" target="_blank">Hard Gate</a>
+
+.. |LoFi| raw:: html
+
+   <a href="https://www.ladspa.org/cmt/plugins.html" target="_blank">Lo Fi</a>
+
+.. |NoiseSuppressorForVoice| raw:: html
+
+   <a href="https://github.com/werman/noise-suppression-for-voice#how-to" target="_blank">Noise Suppressor for Voice</a>
+
 
 LADSPA Plugins
 ==============
@@ -33,8 +53,8 @@ This category consists of effects and filters from the |ladspa| library.
 
 The following filters and effects are available but not documented here. Please refer to the |ladspa| documentation for more details using the LADSPA identifier listed in the description of the filter.
 
-* Disintegrator
-* Dynamic Sledgehammer
-* Hard Gate
-* Lo Fi
-* Noise Suppressor for Voice
+* |Disintegrator|
+* |DynamicSledgehammer|
+* |HardGate|
+* |LoFi|
+* |NoiseSuppressorForVoice|
