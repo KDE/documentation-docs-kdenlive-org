@@ -52,7 +52,7 @@ Add Subtitles
 
 * **Menu**
 
-  * :menuselection:`Project --> Subtitle --> Add Subtitle`
+  * :menuselection:`Sequence --> Subtitles --> Add Subtitle`
 
 * **Keyboard**
 
