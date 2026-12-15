@@ -58,7 +58,17 @@ Folders help keeping the Project Bin organized, structured, and easy to navigate
 
    If you want to create a folder below an existing one, select that folder first.
 
-   You can delete a folder by selecting the folder and clicking on the |edit-delete|\ :guilabel:`Delete Folder` icon, or by right-click on the folder and selecting |edit-delete|\ :guilabel:`Delete Folder`.
+   You can delete a folder by selecting the folder and clicking on the |edit-delete| icon in the project bin toolbar, or by right-click on the folder and selecting |edit-delete|\ :guilabel:`Delete Folder`.
+
+   Double-click the folder name to enter a new name.
+
+   Click the |go-next| icon to expand the folder; click the |go-down| icon to collapse it.
+
+   Double-clicking anywhere in the folder's row in the **Name** column opens the :ref:`Add Clip or Folder <add_clip_or_folder>` dialog window to add media to the selected folder right away.
+
+.. .. versionadded:: ^^ 26.12 Double-click the folder row in the Name column to add clips
+   Had to put this comment below the addition to display it properly
+
 
 .. rst-class:: clear-both
 
@@ -66,8 +76,8 @@ Folders help keeping the Project Bin organized, structured, and easy to navigate
 
 Right-click on a folder opens this context menu:
 
-.. figure:: /images/project_and_asset_management/project_bin-folder_options-2604.webp
-   :width: 351px
+.. figure:: /images/project_and_asset_management/project_bin_folder_context_menu-2612.webp
+   :align: left
 
 |open_new_bin|:
    Creates a new bin from the folder

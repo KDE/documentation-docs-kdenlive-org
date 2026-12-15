@@ -118,7 +118,7 @@ In the example below the :ref:`Clip <ui-monitors_clip_monitor>` and :ref:`Projec
 
 The Kdenlive layout reacts to your dragging of the widget and you need to pay close attention which docking indicator change color when you move over them.
 
-.. figure:: /images/user_interface/ui-manage_layouts_2512.webp
+.. figure:: /images/user_interface/ui-change_layout_2512.webp
    :width: 100%
    :figwidth: 100%
    
@@ -162,7 +162,7 @@ Saving the Layout
 
 Once you have arranged the :term:`widgets <widget>` to your liking you can save the layout via :menuselection:`Menu --> View --> Save Layout`. A dialog windows opens where you can name the new layout. If you enter the name of an existing layout a warning will appear but you can overwrite the layout.
 
-The current layout is saved within the Kdenlive project file. 
+The current layout is saved within the Kdenlive project file. Use `Managing Layouts`_ to export different layouts (stored in :file:`.JSON` files).
 
 It is good practice and very helpful to have different layouts for the different tasks of post-production. See the :ref:`ui-workspace_layouts` chapter for more details.
 
@@ -174,6 +174,8 @@ Loading a Layout
 
 You can load a layout either by selecting it from :menuselection:`Menu --> View --> Load Layout`, or by clicking on the desired one listed in the :ref:`menu bar <menubar>` (top-right hand corner of the screen).
 
+Use `Managing Layouts`_ to import different layouts (stored in :file:`.JSON` files).
+
 
 .. _ui-manage_layouts:
 
@@ -182,9 +184,8 @@ Managing Layouts
 
 Kdenlive displays only eight saved layouts when selecting :menuselection:`Menu --> View --> Load Layout`, and in the :ref:`menu bar <menubar>` only four are displayed. But you can have many more.
 
-.. figure::  /images/user_interface/kdenlive2304_ui-manage_layouts.webp
+.. figure::  /images/user_interface/ui-manage_layouts-2612.webp
    :align: left
-   :width: 250px
    :figwidth: 250px
    
    List of available layouts

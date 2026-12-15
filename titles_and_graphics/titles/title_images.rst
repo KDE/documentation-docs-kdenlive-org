@@ -41,9 +41,13 @@ The image properties can be set in the **Properties** tab.
 
 .. rst-class:: clear-both
 
-:Preserve aspect ratio: Set by default, it keeps the image's aspect ratio. Deselect this, if you need to distort the image using the :guilabel:`W` and :guilabel:`H` parameters.
+:Preserve aspect ratio: Set by default, it keeps the image's aspect ratio. Deselect this if you need to distort the image using the :guilabel:`W` and :guilabel:`H` parameters.
 
-An image can be scaled by entering values for the :guilabel:`W` and :guilabel:`H` parameters, or by using the :guilabel:`Zoom` parameter. You can grab the edges or the corners with the :kbd:`LMB` and adjust the size of the image. Center resize with :kbd:`Shift+Drag`. Click into the image with the :kbd:`LMB` and you can drag the image around. 
+An image can be scaled by entering values for the :guilabel:`W` and :guilabel:`H` parameters, or by using the :guilabel:`Zoom` parameter.
+
+You can grab the edges or the corners with the :kbd:`LMB` and adjust the size of the image. Center resize with :kbd:`Shift+Drag`.
+
+Click into the image with the :kbd:`LMB` and you can drag the image around while keeping :kbd:`LMB` pressed. 
 
 
 .. rubric:: Object Zooming and Rotating
@@ -77,3 +81,5 @@ Alignment to the project dimensions is possible using the icons in the toolbar:
 * |align-horizontal-left| :guilabel:`Align left` or |align-horizontal-right| :guilabel:`Align right` moves the selected object towards the left or right edge stopping at the edges of each of the safety boxes with each click on the icon.
 * |align-vertical-top| :guilabel:`Align top` or |align-vertical-bottom| :guilabel:`Align bottom` moves the selected object towards the top or bottom edge stopping at the edges of each of the safety boxes with each click on the icon.
 * |align-horizontal-center| :guilabel:`Align center horizontally` or |align-vertical-center| :guilabel:`Align center vertically` centers the selected object on the vertical or horizontal center axis of the outermost box.
+
+When moving an object around yellow snap lines appear when the object's edges align with edges of other objects or the geometry of the project settings (like center or safe-zone lines).

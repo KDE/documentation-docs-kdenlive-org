@@ -46,6 +46,8 @@ Dynamic Text
 
 This effect allows you to overlay specific keywords to the image source, for example the timecode that counts up relative to the start of the clip or the track it is applied to, respectively. It can be :ref:`controlled directly on the monitor <ui-monitors_effect_direct_control>`.
 
+This effect can also be used as an alternative to a :doc:`title clip </titles_and_graphics/titles/titles>` because you can enter any text into the text field. For it to work, it needs at least a color clip.
+
 .. rubric:: Parameters
 
 .. list-table::
@@ -126,6 +128,9 @@ The following keywords are available:
    * - Frame number
      - #frame#
      - Frame number of the frame
+   * - Frame number + 1
+     - #frame+1#
+     - Frame number of the frame plus one
    * - File name
      - #filename#
      - Name of the file including the file suffix (e.g. :file:`my_video.mp4`)

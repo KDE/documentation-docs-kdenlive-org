@@ -66,6 +66,11 @@ The main advantage of using the Media Browser is the ability to drag clips not o
      - :guilabel:`Ignore subfolder structure` enables importing video footage or audio recording folders while automatically ignoring any sub-folder structures created by some devices, such as the Sony XDCam, Panasonic P2, Canon camcorders, or Zoom audio recorders.
 
 
+.. note:: When changing the :guilabel:`Filter` to **User Files** the option *Show preview panel F11* is not available and the |view-preview|\ :guilabel:`Show Preview` button will not work.
+
+.. tip:: Use the :guilabel:`Name` field to enter parts of the filename you are looking for, and Kdenlive will show a list of all files with that pattern (3-character minimum).
+
+
 .. rubric:: The Media Browser in Action
 
 .. figure:: /images/Media-browser.gif

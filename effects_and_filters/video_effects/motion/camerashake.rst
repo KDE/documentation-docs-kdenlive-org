@@ -81,6 +81,8 @@ This effect/filter simulates a hand-held camera.
      - Selection
      - Background color for exposed borders. Alpha channel is **not** supported.
 
+.. note::
+   Using motion blur slows down the effect preview significantly depending on your system specification.
 
-.. note:: 
-   Using motion blur slows down the shake effect significantly.
+.. seealso::
+   :doc:`/effects_and_filters/video_effects/motion/camerashake` for a smoother and more controlled oscillating effect.

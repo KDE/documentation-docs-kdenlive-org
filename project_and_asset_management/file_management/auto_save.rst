@@ -30,13 +30,16 @@ Creating a backup file is offered the first time after you open the project agai
 
 Auto-save files are stored in the stalefiles folder:
 
-.. list-table::
-   :header-rows: 1
-   :width: 60%
-   :widths: 100
-   :class: table-wrap
+| |linux|: :file:`~/.cache/stalefiles/kdenlive/`
+| |windows|: :file:`%LocalAppData%\\stalefiles\\kdenlive\\`
+| |apple|: :file:`~/Library/Caches/stalefiles/kdenlive/`
 
-   * - File / Folder
-   * - | |linux|: :file:`~/.cache/stalefiles/kdenlive/`
-       | |windows|: :file:`%LocalAppData%\\stalefiles\\kdenlive\\`
-       | |apple|: :file:`~/Library/Caches/stalefiles/kdenlive/`
+
+.. |fosslinux| raw:: html
+
+   <a href="https://www.fosslinux.com/163873/recover-unsaved-kdenlive-project.htm" target="_blank">FOSS|Linux</a>
+
+.. |link-ext| image:: /images/icons/globe.svg
+      :width: 14px
+
+.. seealso:: There is a great article about the differences between recovery and backups on |fosslinux|\ |link-ext|.

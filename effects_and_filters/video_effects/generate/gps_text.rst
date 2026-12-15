@@ -109,52 +109,103 @@ The following keywords are available:
 
 .. list-table::
    :width: 100%
-   :widths: 30 70
+   :widths: 20 20 60
    :class: table-wrap
 
    * - GPS latitude
-     - the GPS latitude value
+     - #gps_lat#
+     - Displays the GPS latitude value
    * - GPS longitude
-     - the GPS longitude value
+     - #gps_lon#
+     - Displays the GPS longitude value
    * - GPS altitude
-     - the GPS altitude or elevation value
+     - #gps_elev#
+     - Displays the GPS altitude or elevation value
    * - GPS speed
-     - GPS speed
-   * - distance so far
-     - Total distance so far
-   * - date and time of current GPS point
-     - date and time of current GPS point shown
-   * - date and time of current frame in video file
-     - date and time of current frame in video file
-   * - heart rate
-     - heart rate (if present in GPS file)
-   * - current GPS_bearing
-     - current GPS bearing (degrees 0-360)
-   * - current GPS direction
-     - current GPS direction (8 divisions: N, NE, E, etc)
+     - #gps_speed#
+     - Displays the GPS speed
+   * - Distance so far
+     - #gps_dist#
+     - Displays the total distance so far
+   * - Date and time of current GPS point
+     - #gps_datetime_now#
+     - Displays the date and time of current GPS point shown
+   * - Date and time of current frame in video file
+     - #file_datetime_now#
+     - Displays the date and time of current frame in video file
+   * - Heart rate
+     - #gps_hr#
+     - Displays the heart rate (if present in GPS file)
+   * - Current GPS_bearing
+     - #gps_bearing#
+     - Displays the current GPS bearing in degrees from 0 to 360
+   * - Current GPS direction
+     - #gps_compass#
+     - Displays the current GPS direction (8 divisions: N, NE, E, etc)
    * - GPS altitude gain so far
-     - total GPS altitude gain so far
+     - #gps_vdist_up#
+     - Displays the total GPS altitude gain so far
    * - GPS altitude loss so far
-     - total GPS altitude loss so far
-   * - distance travelled uphill
-     - total distance travelled uphill so far
-   * - distance travelled downhill
-     - total distance travelled downhill so far
-   * - distance travelled on flat area
-     - total distance travelled on flat area so far
+     - #gps_vdist_down#
+     - Displays the total GPS altitude loss so far
+   * - Distance travelled uphill
+     - #gps_dist_uphill#
+     - Displays the total distance travelled uphill so far
+   * - Distance travelled downhill
+     - #gps_dist_downhill#
+     - Displays the total distance travelled downhill so far
+   * - Distance travelled on flat area
+     - #gps_dist_flat#
+     - Displays the total distance travelled on flat area so far
+   * - (bike) cadence (rpm)
+     - #gps_cadence#
+     - Displays the bike cadence (in revolutions per minute)
+   * - Ambient temperature
+     - #gps_temperature#
+     - Displays the ambient temperature (<atemp> in :file:`.gpx`)
+   * - Power in Watts
+     - #gps_power#
+     - Displays the power in Watts
+   * - Gradient of GPS track
+     - #gps_grade_percentage#
+     - Displays the gradient of GPS track (computed from GPS and #gps_elev#)
+   * - Gradient of GPS track in degrees
+     - #gps_grade_degrees#
+     - Same as above but converted to degrees
 
-Time-based keywords can include a ``strftime``\ [#]_ format string to customize the output and a number (representing seconds) preceded by '+' or '-' which will offset the actual time. For example, ``#gps_datetime_now %I:%M:%S %p +3600#`` shows only the time in 12-hour format, offset by 1 hour.
 
-Speed and distance keywords may include an extra format keyword to convert the value to metric/imperial units. Default is meters and km/h respectively.
+.. .. versionadded:: 26.12 Additonal formatting options
 
-Supported formats:
+**Additional formatting options:**
+
+* Time-based keywords can include a ``strftime``\ [#]_ format string to customize the output and a number (representing seconds) preceded by '+' or '-' which will offset the actual time. For example, ``#gps_datetime_now %I:%M:%S %p +3600#`` shows only the time in 12-hour format, offset by 1 hour.
+
+* Speed and distance keywords may include an extra format keyword to convert the value to metric/imperial units. Default is meters and km/h respectively.
+
+* An extra word "RAW" (uppercase!) can be added to the keyword to display the unchanged value from the file. If a keyword cannot produce valid data, it will print "--".
+
+* Keywords returning numeric values can use the extra word "decimals" to forcefully set a specific number of decimals (0-9). Example: #gps_speed decimals 3#.
+
+* Time-based keywords can include a *strftime* format string to customize the output and a number (representing seconds) preceded by '+' or '-' which will offset the actual time. For example,  "#gps_datetime_now %I:%M:%S %p +3600#" shows only the time in 12-hour format, offset by 1 hour.
+
+* The :code:`speed` keyword can have an extra "vertical" or "3D" word as a format to show vertical speed, and 3D speed (takes into account altitude).
+
+* Speed and distance keywords may include an extra format keyword to convert the value to metric/imperial units. Default is meters and km/h respectively.
+
+* Computed values are calculated since beginning of GPS file or since "gps_processing_start_time" property, if set.
+
+* Temperature can include the extra uppercase letter "F" or "K" to convert degrees Celsius (default) to Fahrenheit or Kelvin respectively.
+
+* The '#' may be escaped with '\\'.
+
+
+**Supported formats:**
 
 * Distance: **m**\|\ **meter**, **km**\|\ **kilometer**, **mi**\|\ **mile**, **ft**\|\ **feet**, **nm**\|\ **nautical**
 * Speed: **ms**\|\ **m/s**\|\ **meters**, **km**\|\ **km/h**\|\ **kilo**, **mih**\|\ **mi/h**\|\ **mileh**, **fts**\|\ **ft/s**\|\ **feet**, **kn**\|\ **nm/h**\|\ **knots**.
 
 .. from the mlt filter page: Computed values are calculated since beginning of GPS file or since "gps_processing_start_time" property, if set.
 
-The '#' may be escaped with '\\'.
 
 
 ----

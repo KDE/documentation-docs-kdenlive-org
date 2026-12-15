@@ -11,11 +11,16 @@
 
 
    +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
-   This page lists the major releases and what features where introduced, changed or deprecated
+   This page lists the major  releases and what  features where introduced,  changed or deprecated
 
    Unless a maintenance release (e.g. 23.08.1) introduces a lot or significantly new functionality
    any new features of the .x release should be listed under the respective main release
+
+   The release nomenclature is  yy.mm.x,  where yy is the year,  mm the month,  and x a sequential
+   number indicating the maintenance release (max. 3 per release)
    +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+.. _26.12: https://kdenlive.org/news/releases/26.12.0/
 
 .. _26.08: https://kdenlive.org/news/releases/26.08.0/
 
@@ -69,6 +74,47 @@
 ==========
 What's New
 ==========
+
+.. versionadded:: 26.12 (see 26.12_ release notes)
+
+   * Added several new effects: :doc:`/effects_and_filters/video_effects/stylize/pixels0rt`, :doc:`/effects_and_filters/video_effects/transform_distort_perspective/3dperspective`, :doc:`/effects_and_filters/video_effects/generate/flarefx`, :doc:`/effects_and_filters/video_effects/motion/harris0r`, :doc:`/effects_and_filters/video_effects/transform_distort_perspective/whirlpinch0r`, :doc:`/effects_and_filters/video_effects/stylize/slitscan0r`, :doc:`/effects_and_filters/video_effects/motion/motiondiff0r`, :doc:`/effects_and_filters/video_effects/motion/shake0scillate`, :doc:`/effects_and_filters/video_effects/motion/camerashake`, :doc:`/effects_and_filters/video_effects/stylize/squigglevision`, :doc:`/effects_and_filters/video_effects/generate/shadert0y`, :doc:`/effects_and_filters/video_effects/grain_and_noise/hqdn3d_avfilter`
+   * Added keyframe types and an interpolation curve to the :ref:`Time Remapping <effects-time_remapping>` function
+   * Added more detailed explanation how to :ref:`reverse a sequence <effects-timeremap-sequence>`
+   * Fixed and updated :doc:`/effects_and_filters/video_effects/stylize/typewriter`
+   * Added keyword :guilabel:`frame+1` to :doc:`/effects_and_filters/video_effects/generate/dynamic_text`
+   * Added the ability to :ref:`autoduck <audio-autoduck>` audio clips
+   * Project profile selections now have a visual aspect ratio and orientation :ref:`preview <project_defaults_settings>`
+   * :kbd:`Ctrl+F` focuses on the search field in the effects and composition widgets (:ref:`effects-effects_tab`)
+   * Added a warning when trying to render with audio when :ref:`master audio is muted <rendering-master_mute_warning>` in the Audio Mixer
+   * Added the option to turn off warnings during rendering about low memory and set a warning threshold (:doc:`Settings Environment</getting_started/configure_kdenlive/configuration_environment>`)
+   * Improved :ref:`delayed rendering <rendering-batch_mode>` and rendering scripts
+   * Changed the icon for the Render button (:doc:`/exporting`, :doc:`/exporting/render`)
+   * Updated the :ref:`subtitle import/export <subtitle-import_export>` section
+   * Added the option to display clip FPS in the project bin (:ref:`changing_the_view`, :doc:`/project_and_asset_management/project_bin/project_bin_use_sorting`)
+   * Added undo function :kbd:`Ctrl+Z` to the Title Editor
+   * Added the option for :doc:`rich text formatting </titles_and_graphics/titles/title_text>` in the Title Editor
+   * Refactored the :doc:`Projects Defaults </getting_started/configure_kdenlive/configuration_project_defaults>` section in the Settings
+   * Changed the way folders can be specified for each project, including using relative paths
+   * Added a lock file for a project to :doc:`warn when a project is already open </project_and_asset_management/file_management/collaboration_work>`
+   * Improved how :ref:`resizing of multiple clips <resizing_multiple_timeline_items>` works
+   * Updated the :ref:`Time Remapping <effects-time_remapping>` feature with per-keyframe interpolation types (easing modes) and an easing curve visualization
+   * Added the option to :ref:`select all clips in the current track <right-click-menu-track_header>`
+   * Improved the :ref:`column display and sizing <changing_the_view>` in the project bin
+   * Improved the :ref:`Multicam Tool <multicam_tool>` and :ref:`display <multitrack_view>` in the project monitor
+   * Added a feature to add clips to the selected folder by :doc:`double-clicking anywhere in the folder row </project_and_asset_management/project_bin/project_bin_use_folders>`
+   * Improved the Replace Clip :ref:`cancellation behavior <resizing_multiple_timeline_items>`
+   * Added the ability to :doc:`drag the splash screen around </user_interface/welcome_and_splash_screen>`
+   * Added a notification when speech recognition finished
+   * Added modifier :kbd:`Alt` to allow playhead snapping to edit points while dragging
+   * Added ability to :ref:`create missing audio tracks <splitav>` when dragging a clip to the timeline
+   * Added :ref:`additional warnings <replace_clip>` when replacing clips and the ability to :ref:`cancel the replacement <replace_clip>` process at any time
+   * Added new features to the **Edit Duration** function when changing the :ref:`duration of multiple clips <resizing_multiple_timeline_items>`
+   * Removed the ScreenGrab function because it didn't really work and there are better tools out there for that (:doc:`Configure Capture </getting_started/configure_kdenlive/configuration_capture>`)
+   * Updated :ref:`macOS requirements <kdenlive_macos>`
+
+..   27.04 * Added :ref:`preview skimming <editing-timeline-seeking>`
+
+
 
 .. versionadded:: 26.08 (see 26.08_ release notes)
 
@@ -192,7 +238,7 @@ What's New
    * Introduced :ref:`subtitles translation using SeamlessM4T engine <Translate_with_SeamlessM4T>`
    * Added ability :ref:`to set maximum character per subtitle <Translate_with_SeamlessM4T>`
    * Added an :ref:`output log when subtitles are generated <Translate_with_SeamlessM4T>`
-   * Added :doc:`the possibility to customizing camcorder proxy files </getting_started/configure_kdenlive/configuration_proxy_clips>`
+   * Added :ref:`the possibility to customizing camcorder proxy files <project_defaults_proxy>`
    * Introduced :ref:`configurable behavior to change all effects in a group <grouped_clips_effect>`
    * Added ability :ref:`for multi-format rendering <rendering-more_options>`
    * Revamped and :doc:`improved multiple project bin </project_and_asset_management/project_bin/project_bin_use_multiple_bins>`

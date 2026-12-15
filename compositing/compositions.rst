@@ -25,9 +25,12 @@ Compositions Tab
 ================
 
 .. .. versionchanged:: 24.12
-.. .. versionchanged:: 26.04 Add animated transition preview support
+   .. versionchanged:: 26.04 Add animated transition preview support
+   .. versionchanged:: 26.12 Focus on Search field and Ctrl+F to position cursor there
 
 Make the Compositions widget visible in :menuselection:`Menu --> View --> Compositions`.
+
+When you select the Compositions widget, the cursor is active in the :guilabel:`Search` field so that you can immediately start searching for a composition. You can also use :kbd:`Ctr+F` to position the cursor there.
 
 The Compositions widget has four control icons that show or hide the different effect categories:
 

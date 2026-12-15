@@ -58,7 +58,7 @@ The main toolbar can be configured in :menuselection:`Settings --> Configure Too
 Extra Toolbar
 -------------
 
-.. figure:: /images/Kdenlive_extra_toolbar.png
+.. figure:: /images/user_interface/extra_toolbar-2612.webp
 
 The extra toolbar contains by default the **Render** button. The extra toolbar can be configured in :menuselection:`Settings --> Configure Toolbars` or right-click on the toolbar and choose :guilabel:`Configure Toolbars...`. It can be switched on/off in :menuselection:`Settings --> Toolbars Shown`.
 

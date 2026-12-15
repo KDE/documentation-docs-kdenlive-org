@@ -218,12 +218,16 @@ These are the menu items that are available when you right-click in the Project 
 Multitrack View
 ~~~~~~~~~~~~~~~
 
-.. figure:: /images/user_interface/kdenlive_ui-monitors_pm_multitrack.webp
+.. figure:: /images/cutting_and_assembling/multicam_view-monitor-2612.webp
    :width: 350px
    :figwidth: 350px
    :align: left
 
-Selecting this allows you to view all the video tracks at once in a split screen in the project monitor. Kdenlive starts with video track #1 in the top left corner and displays the other tracks sequentially. Hidden tracks are not displayed.
+Selecting this allows you to view all the video tracks at once in a split screen in the project monitor. Kdenlive starts with video track #1 in the top left corner and displays the other tracks sequentially. Hidden tracks are not displayed (V13 in this example).
+
+.. ..version-added:: 26.12 Dynamic scaling of viewports depending on number of tracks now accommodates more than 9 tracks
+
+The number of viewports adjusts dynamically depending on the number of (visible) video tracks in the timeline.
 
 For more details about how to use this in Editing refer to the :ref:`multicam_tool` chapter.
 

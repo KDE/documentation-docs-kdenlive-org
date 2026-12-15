@@ -81,7 +81,7 @@ Please see the details below
 
 **RAM:** At least 4 GB for SD video, 8 GB for HD video, and 16 GB for 4K video.
 
-.. tip:: If your computer is at the lower end of CPU and RAM requirements, you should use the :ref:`Preview Resolution <ui-monitors_preview_resolution>`, :doc:`Proxy </getting_started/configure_kdenlive/configuration_proxy_clips>` and :doc:`/tips_and_tricks/tips_and_tricks/timeline_preview_rendering` features to help reduce preview lag.
+.. tip:: If your computer is at the lower end of CPU and RAM requirements, you should use the :ref:`Preview Resolution <ui-monitors_preview_resolution>`, :ref:`Proxy <project_defaults_proxy>` and :doc:`/tips_and_tricks/tips_and_tricks/timeline_preview_rendering` features to help reduce preview lag.
    
 .. note:: Video editing is in general relying heavily on CPU power. While Kdenlive has render profiles with GPU support, timeline playback uses the CPU. Therefore, the more powerful your CPU the better the playback performance of Kdenlive. More and better GPU support is on the near-term roadmap.
    
@@ -174,14 +174,20 @@ Also make sure no GPO is blocking the access to these folders.
 Kdenlive on macOS
 -----------------
 
-Kdenlive runs with Intel-based Macs on macOS 12 (Monterey)\ [1]_ or newer and on Silicon M-Series (available on the |download_page|).
+.. ..versionchanged: 26.12 macOS 14.4 or newer
+
+Kdenlive runs with Intel-based Macs on macOS 14.4 (Sonoma)\ [1]_ or newer (available on the |download_page|).
 
 .. .. versionadded:: 22.04.0
 .. Kdenlive is running with Intel based Macs not older than macOS 10.15 (Catalina)\ [1]_ and on M1.
 
-Last version for macOS 10.13 (High Sierra) (Kdenlive 23.08.5) can `be downloaded from the attic <https://download.kde.org/Attic/kdenlive/23.08/macOS/>`__.
+Last version for macOS 10.13 (High Sierra) is 23.08.5 and can be `downloaded from the attic <https://download.kde.org/Attic/kdenlive/23.08/macOS/>`__.
 
-Last version for macOS 11 (Big Sur) (Kdenlive 24.08.1) `can be downloaded from the attic <https://download.kde.org/Attic/kdenlive/24.08/macOS/>`__.
+Last version for macOS 11 (Big Sur) is 24.08.1 and can be `downloaded from the attic <https://download.kde.org/Attic/kdenlive/24.08/macOS/>`__.
+
+Last version for macOS 12 (Monterey) is 25.04.0 and can be `downloaded from the attic <https://download.kde.org/Attic/kdenlive/25.04/macOS/>`__.
+
+Last version for macOS 13 (Ventura) is 26.08.3 and can be `downloaded from the stable release folder <https://cdn.kde.org/ci-builds/multimedia/kdenlive/release-26.08/>`__.
 
 
 Installation Procedure

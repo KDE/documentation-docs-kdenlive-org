@@ -19,7 +19,7 @@
 
 # Version number. Used to build with build with version numbers in different places.
 # The version number has to be entered only here once.
-kdenlive_version = "26.08"
+kdenlive_version = "26.12"
 
 
 # -- Project information -----------------------------------------------------
@@ -199,11 +199,11 @@ rst_epilog = """
    :width: 22px
    :class: no-scaled-link
 
-.. |document-save-all| image:: /images/icons/document-save-all.svg
+.. |document-save-as-template| image:: /images/icons/document-save-as-template.svg
    :width: 22px
    :class: no-scaled-link
 
-.. |document-save-as-template| image:: /images/icons/document-save-as-template.svg
+.. |document-save-all| image:: /images/icons/document-save-all.svg
    :width: 22px
    :class: no-scaled-link
 
@@ -304,6 +304,10 @@ rst_epilog = """
    :class: no-scaled-link
 
 .. |format-text-underline| image:: /images/icons/format-text-underline.svg
+   :width: 22px
+   :class: no-scaled-link
+
+.. |globe| image:: /images/icons/globe.svg
    :width: 22px
    :class: no-scaled-link
 
@@ -692,6 +696,10 @@ rst_epilog = """
    :class: no-scaled-link
 
 .. |window-close| image:: /images/icons/window-close.svg
+   :width: 22px
+   :class: no-scaled-link
+
+.. |window-new| image:: /images/icons/window-new.svg
    :width: 22px
    :class: no-scaled-link
 

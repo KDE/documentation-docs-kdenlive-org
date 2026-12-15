@@ -30,6 +30,7 @@ File Management
 .. toctree:: 
    :hidden:
 
+   file_management/collaboration_work
    file_management/auto_save
    file_management/backup
    file_management/archiving

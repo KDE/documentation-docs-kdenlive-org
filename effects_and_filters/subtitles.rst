@@ -24,6 +24,14 @@
 
    :license: Creative Commons License SA 4.0
 
+.. |ass-ffg| raw:: html
+
+   <a href="<https://github.com/libass/libass/wiki/ASS-File-Format-Guide>" target="_blank">ASS File Format Guide</a>
+
+.. |aegisub| raw:: html
+
+   <a href="<https://aegisub.org/docs/latest/>" target="_blank">Aegisub's Documentation</a>
+
 
 .. _effects-subtitles:
 
@@ -39,46 +47,37 @@ The subtitling tool allows you to add and edit subtitles directly in the timelin
 
 Kdenlive allows multiple subtitle files in the subtitle track (only one subtitle file loaded at a time). You can create, duplicate, and delete subtitle files and manage its components with the :ref:`subtitle-manager`.
 
-
-
 .. figure:: /images/subtitle-timeline-1.gif
 
-
 .. tip::
-   Kdenlive stores subtitles as .ass files, which means you might be interested in exploring some advanced ASS features. For more details, check out the `ASS File Format Guide <https://github.com/libass/libass/wiki/ASS-File-Format-Guide>`__ and `Aegisub's Documentation <https://aegisub.org/docs/latest/>`__.
+   Kdenlive stores subtitles as :file:`.ass` files, which means you might be interested in exploring some advanced ASS features. For more details, check out the |ass-ffg| and |aegisub|.
+
 
 Add Subtitles
 -------------
 
-* **Menu**
+There are several ways to add subtitles to your timeline and video:
 
-  * :menuselection:`Sequence --> Subtitles --> Add Subtitle`
+:Menu: :menuselection:`Sequence --> Subtitle --> Add Subtitle`
 
-* **Keyboard**
+:Keyboard: :kbd:`Shift + S` adds a subtitle.
 
-  * :kbd:`Shift + S` adds a subtitle.
-
-* **Icon and Mouse**
-
-  * Click :guilabel:`Add Subtitle` icon in the :ref:`timeline_toolbar` to open the subtitle track in the timeline.
+:Icon and Mouse: * Click :guilabel:`Add Subtitle` icon in the :ref:`timeline_toolbar` to open the subtitle track in the timeline.
   * Double-click in the subtitle track to add a subtitle.
   * Click :guilabel:`Add Subtitle` in the :ref:`timeline ruler <timeline_ruler>` context menu.
 
-* **Import**
+:Import: Import subtitles with the :ref:`import function <subtitle-import_export>`.
 
-  * Import subtitles with the :ref:`import function <subtitle-import_export>`.
 
 Edit Subtitles
 --------------
 
-You can add or editing text either directly into the subtitle clip or in the subtitle window.
-
-.. _subtitle-spell_check:
+You can add or edit text either directly into the subtitle clip or in the subtitle window.
 
 
 .. _split_subtitle_after_first_line:
 
-Split subtitle after first line
+Split Subtitle After First Line
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. tip::
@@ -113,12 +112,13 @@ This makes it easier to split up subtitles, where you have a transcription with 
 
 2. You are adding subtitles to a song that you have the lyrics for
 
+
 Resize
 ~~~~~~
 
 Grab the end of a subtitle with the mouse and lengthen or shorten it as needed.
 
-Set subtitle in/out can be achieved with the same shortcut as to set clip in/out (left/right parenthesis shortcut).
+Set subtitle in/out can be achieved with the same shortcut as to set clip in/out (:kbd:`(` and :kbd:`)` shortcuts).
 
 
 Style Subtitles
@@ -132,7 +132,8 @@ Creating, duplicating, deleting, and editing subtitle styles can be managed thro
 
 Additionally, you can edit the assigned style directly using the edit button in the :ref:`subtitle-window`.
 
-Create a style
+
+Create a Style
 ~~~~~~~~~~~~~~
 
 Subtitle styles can be created either within each subtitle file or globally.
@@ -143,8 +144,9 @@ Subtitle styles can be created either within each subtitle file or globally.
 
 3. Enter the properties in the :ref:`subtitle-style-editor`.
 
-Move/Copy a style
-~~~~~~~~~~~~~~~~~
+
+Move or Copy a Style
+~~~~~~~~~~~~~~~~~~~~
 
 .. figure:: /images/effects_and_compositions/subtitle-move_styles.gif
 
@@ -153,12 +155,14 @@ In the style section of the :ref:`subtitle-manager`, drag a style to the desired
 .. note::
    You cannot move or delete the style **Default**.
 
-Assign a style to a subtitle
+
+Assign a Style to a Subtitle
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 You can assign a style to the subtitle you are currently editing using the :guilabel:`Style` combobox in the :ref:`subtitle-window`. This style will be applied to **the entire subtitle**.
 
-Override style with tags
+
+Override Style With Tags
 ~~~~~~~~~~~~~~~~~~~~~~~~
 
 Kdenlive supports using ASS override tags to style **specific parts of the subtitle text**.
@@ -178,6 +182,7 @@ Kdenlive supports using ASS override tags to style **specific parts of the subti
 
 * Additionally, you can use '\\r<style>' to reset the style of the subtitle after the tag.
 
+
 .. _subtitle-multi-layer_subtitling:
 
 Multi-layer Subtitling
@@ -193,7 +198,8 @@ A new subtitle layer can also be created by :kbd:`Shift+drag` an existing subtit
 
 Subtitles with a lower Layer value are placed behind those with a higher value.
 
-Set the layer of a subtitle
+
+Set the Layer of a Subtitle
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 When you create a new subtitle by double-clicking on the timeline, the subtitle will be placed on the layer under your cursor.
@@ -204,7 +210,8 @@ You can change a subtitle's layer value using the :guilabel:`Layer` indicator in
 
 If you set the layer value higher than the current maximum, Kdenlive will automatically add a new layer.
 
-Copy/Move layer between files
+
+Copy/Move Layer Between Files
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 You can copy and move layers between different subtitle files using the :ref:`subtitle-manager`.
@@ -213,8 +220,9 @@ In the :guilabel:`Layer` tab, Simply drag a layer to the desired file in the sid
 
 .. figure:: /images/effects_and_compositions/subtitle-move_layer.gif
 
-Default style of layer
-~~~~~~~~~~~~~~~~~~~~~~
+
+Default Style of a Layer
+~~~~~~~~~~~~~~~~~~~~~~~~
 
 You can assign each subtitle layer a default style. Any new subtitles created on that layer will automatically be assigned this style.
 
@@ -225,12 +233,15 @@ This feature is particularly useful when working with multiple speakers in a sub
 
 .. .. versionadded:: 26.08 detect embedded subtitle streams in MKV files
 
+
 .. _subtitle-mkv:
 
 MKV Subtitles
 -------------
 
-When loading an MKV file you see in the tab :guilabel:`Clip Properties` how many :guilabel:`Subtitle Streams` are available in that file.
+The Matroska container format (MKV) is the only format than can have embedded subtitles. When loading an MKV file you see in the tab :guilabel:`Clip Properties` how many :guilabel:`Subtitle Streams` are available in that file.
+
+When exporting your video using the MKV container format you have the option to embed the subtitle tracks rather than burning them in. All other container formats, such as MP4 or Webm or MOV, will have burned-in subtitles. See the section :ref:`render-more_options_other_options` in the :doc:`/exporting/render` chapter.
 
 
 .. _subtitle-import_export:
@@ -238,24 +249,53 @@ When loading an MKV file you see in the tab :guilabel:`Clip Properties` how many
 Import and Export Subtitles
 ---------------------------
 
-.. .. versionadded:: 22.08
+.. .. versionadded:: 22.08 Allows importing .vtt (Web Video Text Tracks) and .sbv (YouTube) files.
 
-  Allows importing .vtt (Web Video Text Tracks) and .sbv (YouTube) files.
+Kdenlive can import the following subtitle file formats:
 
-Importing **SRT**, **ASS**, **VTT** and **SBV** subtitle file: :menuselection:`Menu --> Sequence --> Subtitles --> Import Subtitle File`
+:SRT: The global standard for general-purpose videos, social media, and online players.
 
-Exporting **ASS** or **SRT** subtitles: :menuselection:`Menu --> Sequence --> Subtitles --> Export Subtitle File`
+:ASS: Advanced SubStation Alpha, widely preferred in the anime community and custom media player environments (like Plex) for complex typesetting and karaoke effects.
+
+:VTT: An HTML5-compliant standard used for web video players and HLS streaming, supporting styling and positioning.
+
+:SBV: Plain-text subtitle and closed-caption format primarily associated with YouTube Studio. SBV does not support font styling, colors, or positioning tags.
+
+Kdenlive can export only **SRT** and **ASS** formats.
+
+Importing
+~~~~~~~~~
+
+To import a subtitle file use :menuselection:`Menu --> Sequence --> Subtitles --> Import Subtitle File`
 
 .. .. versionadded:: 23.04
 
-.. figure:: /images/kdenlive2402_import_subtitle.webp
-   :scale: 75%
+.. figure:: /images/import_subtitle-2612.webp
+   :scale: 60%
+   :align: left
 
 :guilabel:`Encoding`: Allow overriding of detected codecs through a list of available codecs, and show a preview to make choice easier.
 
+:guilabel:`Import at timeline cursor position`: The subtitles will be added to the timeline at the playhead position. Otherwise, the subtitles will be added at the beginning of the timeline (@ 00:00:00:00)
+
+:guilabel:`Transform framerate`: Allows you to change the framerate in case the subtitle file was created for a different one.
+
 .. .. versionadded:: 24.02
 
-:guilabel:`Create New Subtitle Track`: Importing an :file:`.srt` file in the project, you can create a new subtitle track (an entry in the subtitles combo list) instead of overwriting the current subtitle track.
+:guilabel:`Create New Subtitle Track`: Importing an :file:`.srt` file in the project, you can create a new subtitle track. Otherwise, the current subtitle track will be overwritten.
+
+Exporting
+~~~~~~~~~
+
+To export subtitles as a file use :menuselection:`Menu --> Sequence --> Subtitles --> Export Subtitle File`
+
+If there are no subtitle tracks or no subtitles in any subtitle tracks, a warning message will be displayed in the status bar.
+
+.. figure:: /images/export_subtitle_warning-2612.webp
+   :align: left
+
+.. rst-class:: clear-both
+
 
 .. _subtitle-window:
 
@@ -275,13 +315,14 @@ The subtitles window allows easier editing and also makes it possible to easily 
   Let's say your subtitle text is too long and you want to make it two different subtitles. Put the cursor in the text widget where you want to cut and click the scissors, it will split the text between two different subtitle items. 
 
 .. tip::
-  The scissors only works when the playhead is positioned over the subtitle itself.
+  The scissors only work when the playhead is positioned over the subtitle itself.
 
 * **Apply changes** by clicking the check-mark button, or by pressing :kbd:`Enter`
 
+
 .. _subtitle-char_count_and_zoom:
 
-Character count and zoom
+Character Count and Zoom
 ~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. .. versionadded:: 23.08
@@ -298,30 +339,46 @@ Character count and zoom
 
 :kbd:`Alt+Arrow`: jumps from subtitle to subtitle.
 
-Spell check
+
+.. _subtitle-spell_check:
+
+Spell Check
 ~~~~~~~~~~~
 
 .. .. versionadded:: 21.04.0
 
-A spell check for subtitle is integrated and shows incorrect words by a red wiggly line. Right-click on the word and you get a list of possible words you can then choose by clicking on it.
+.. container::
 
-To enable spell check, right-click the subtitle text widget in the :ref:`subtitle-window` and check the :guilabel:`Auto Spell Check` option.
+   .. figure:: /images/Speech-to-text_Spell-Check-2612.webp
+      :align: left
+
+   A spell check for subtitles is integrated and shows incorrect words by a red wiggly line. Right-click on the word and you get a list of possible words you can then choose by clicking on it.
+
+.. rst-class:: clear-both
+
+.. container::
+
+   .. figure:: /images/Speech-to-text_Spell-Check_enable-2612.webp
+      :align: left
+      :height: 250
+
+   To enable spell check, right-click the subtitle text widget in the :ref:`subtitle-window` and check the :guilabel:`Auto Spell Check` option.
+
+.. rst-class:: clear-both
+
 
 .. warning::
    Please note that this feature conflicts with the ASS tag highlighter. To re-enable the highlighter, uncheck the :guilabel:`Auto Spell Check` option.
 
-.. figure:: /images/Speech-to-text_Spell-Check.png
-   :align: left
 
-.. rst-class:: clear-both
-
-Simple editor
+Simple Editor
 ~~~~~~~~~~~~~
 
 A simple text editor that syncs with the normal editor, hides ASS override tag blocks, and translates '\N' into a new line.
 
 .. warning::
-   Due to the complexities of ASS tag rules, style editing in the Simple Editor can sometimes behave unpredictably. So it's best suited for simpler use cases before or after editing styles.
+   Due to the complexities of ASS tag rules, style editing in the Simple Editor can sometimes behave unpredictably. So it is best suited for simpler use cases before or after editing styles.
+
 
 Scrolling
 ~~~~~~~~~
@@ -340,6 +397,7 @@ You can configure subtitle scrolling using the following options:
 
 * **For vertical scrolling only**, set the :guilabel:`Upper Bound` and :guilabel:`Lower Bound` values to clip the text at the top and bottom of the screen.
 
+
 .. _subtitle-manager:
 
 Subtitle Manager
@@ -347,7 +405,7 @@ Subtitle Manager
 
 .. .. versionadded:: 24.02
 
-You can create, duplicate, and delete subtitle files and manage its components with the subtitle manager: :menuselection:`Menu --> Sequence --> Subtitles --> Manage Subtitles` or on the timeline as drop-down menu in the subtitle track.
+You can create, duplicate, and delete subtitle files and manage their components with the subtitle manager: :menuselection:`Menu --> Sequence --> Subtitles --> Manage Subtitles` or on the timeline as drop-down menu in the subtitle track.
 
 .. figure:: /images/kdenlive2402_drop-down_subtitle-manager.webp
    :align: left
@@ -367,7 +425,7 @@ Only one subtitle file can be active. So, rendering will always render using the
 
 .. _subtitle-style-editor:
 
-Style editor
+Style Editor
 ------------
 
 .. figure:: /images/effects_and_compositions/subtitle-style_editor.png

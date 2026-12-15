@@ -38,7 +38,11 @@ When starting Kdenlive a welcome screen appears with the following functions:
 
 :9: Shows the Kdenlive version
 
-If a project is opened from command line or file browser, instead of the welcome screen the splash screen is showing up.
+.. ..versionadded:: 26.12
+
+The welcome screen can be moved by dragging its banner in case you need to move it out of the way.
+
+If a project is opened from command line or file browser, instead of the welcome screen the splash screen is displayed.
 
 .. figure:: /images/user_interface/ui-splash_screen_2512.webp
    :scale: 77%

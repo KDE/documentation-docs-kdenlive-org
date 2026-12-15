@@ -118,6 +118,10 @@ The subtitle is created and inserted automatically.
 
 Remark to step **4**: The default is to analyze only the :guilabel:`Timeline zone (all tracks)` (**2** in the screenshot above). Set the timeline zone to what you want to analyze (use :kbd:`I` and :kbd:`O` to set in and out points). :guilabel:`Selected clips` option analyses the selected clip only.
 
+.. ..version-added:: 26.12 Issue notification event for failed speech recognition
+
+.. tip:: Kdenlive issues a notification event, so you can configure your OS notification settings to inform you when the process is finished or was aborted due to an error.
+
 
 Creating Subtitles using WHISPER Speech Recognition
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -169,6 +173,10 @@ If not yet created, add a subtitle track by clicking on the |add-subtitle|\ :gui
 The subtitle is created and inserted automatically.
 
 Remark to step **4**: The default is to analyze only the :guilabel:`Timeline zone (all tracks)` (**2** in the screenshot above). Set the timeline zone to what you want to analyze (use :kbd:`I` and :kbd:`O` to set in and out points). :guilabel:`Selected clips` option analyses the selected clip only.
+
+.. ..version-added:: 26.12 Issue notification event for failed speech recognition
+
+.. tip:: Kdenlive issues a notification event, so you can configure your OS notification settings to inform you when the process is finished or was aborted due to an error.
 
 
 .. _Translate_with_SeamlessM4T:
@@ -280,6 +288,10 @@ Select the clip in the **Project Bin** and open the speech editor window (:menus
 Click on |application-menu|:guilabel:`Hamburger Menu` and choose the model for your language. If the right model is not listed, click on :guilabel:`Configure Speech Recognition`. For details about how to add models for the *VOSK* engine refer to the chapter about :doc:`/getting_started/configure_kdenlive/configuration_plugins`.
 
 Then click :guilabel:`Start Recognition` button.
+
+.. ..version-added:: 26.12 Issue notification event for failed speech recognition
+
+.. tip:: Kdenlive issues a notification event, so you can configure your OS notification settings to inform you when the process is finished or was aborted due to an error.
 
 Once this is done, choose under point 6 from above to :guilabel:`Remove non speech zones` at once. Or click on the time-code where "No speech" is indicated (hold :kbd:`Ctrl` to select several items at once) and just hit the :kbd:`Delete` key. 
 

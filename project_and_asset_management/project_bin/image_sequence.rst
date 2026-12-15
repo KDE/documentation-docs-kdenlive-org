@@ -19,12 +19,35 @@
 
    :license: Creative Commons License SA 4.0
 
+.. |name| replace:: :guilabel:`Name`
+
+.. |mime_type| replace:: :guilabel:`MIME Type`
+
+.. |filename_pattern| replace:: :guilabel:`Filename pattern`
+
+.. |folder| replace:: :guilabel:`Folder`
+
+.. |frame_duration| replace:: :guilabel:`Frame Duration`
+
+.. |loop| replace:: :guilabel:`Loop`
+
+.. |center_crop| replace:: :guilabel:`Center Crop`
+
+.. |dissolve| replace:: :guilabel:`Dissolve`
+
+.. |animation| replace:: :guilabel:`Animation`
      
 
 Image Sequence
 ==============
 
 Image sequence clips are clips created from a series of still images. The feature can be used to make an animation from a collection of still images or to create a slideshow of still images. To create the former, use a short frame duration; to create the latter, use a long frame duration.
+
+
+.. note:: The term is used differently in the professional environment where there are situations when a clip is exported frame by frame into individual images for further processing. These frames need to be imported back into a video editor using the image sequence option.
+
+   Therefore, you need to pay attention to the settings for :doc:`default durations </getting_started/configure_kdenlive/configuration_misc>` and the difference between an image clip and an :term:`image sequence`.
+
 
 Right-click on empty space in the project bin, or click the |kdenlive-add-clip|\ |go-down|\ :guilabel:`Add Clip` icon on the project bin toolbar, and select :guilabel:`Add Image Sequence`.
 
@@ -50,27 +73,37 @@ Right-click on empty space in the project bin, or click the |kdenlive-add-clip|\
    
       Image sequence details
 
+   |name|:
+       Enter the name of the image sequence. You can change it later from within the project bin.
+
+   |mime_type|:
+        When enabled, the images get imported in ascending order using a simple alphabetic sorting method. It is recommended to get the images into the right order before adding the image sequence. 
+
+   |filename_pattern|:
+       When enabled, you can point to the first image you like to import. The remaining images get imported in ascending order.
+
+   |folder|:
+       Browse to the location of the images which will make up your image sequence and select the first image. The subsequent images that are to be used in the slide show will be selected based on some sort of filename algorithm that predicts what the next image file name should be.
+
 .. rst-class:: clear-both
 
-:guilabel:`Name`: Enter the name of the image sequence. You can change it later from within the project bin.
+|frame_duration|:
+   Enter the duration for each image to be displayed. Select the format you want to use from the drop-down list. By default, the :abbr:`hh:mm:ss:ff(hours:minutes:seconds:frames)` format is used; alternatively you can use frames.
 
-:guilabel:`MIME Type`: When enabled, the images get imported in ascending order using a simple alphabetic sorting method. It is recommended to get the images into the right order before adding the image sequence. 
+|loop|:
+   When enabled, you can lengthen the image sequence clip in the timeline by dragging. Otherwise the image sequence clip is only as long as the number of images times the frame duration.
 
-:guilabel:`Filename pattern`:  When enabled, you can point to the first image you like to import. The remaining images get imported in ascending order.
+|center_crop|:
+   When enabled, it automatically fills the output video frame with the images while maintaining their aspect ratio by zooming the image and cropping equal amounts from each edge until they fill the full frame. Without this option, the images will not be zoomed, but black bars will appear when the photo orientation or aspect ratio does not match the project settings.
 
-:guilabel:`Folder`: Browse to the location of the images which will make up your image sequence and select the first image. The subsequent images that are to be used in the slide show will be selected based on some sort of filename algorithm that predicts what the next image file name should be.
+|dissolve|:
+   When enabled, you can adjust the length of the dissolve (format depends on the selection of format at :guilabel:`Frame duration`), choose the type of :guilabel:`Wipe`, and adjust it with the :guilabel:`Softness` slider.
 
-:guilabel:`Frame Duration`: Enter the duration for each image to be displayed. Select the format you want to use from the drop-down list. By default, the :abbr:`hh:mm:ss:ff(hours:minutes:seconds:frames)` format is used; alternatively you can use frames.
+|animation|:
+   When enabled, it adds preset slow smooth pan and zoom effects also known as the Ken Burns Effect\ [1]_. You can choose :guilabel:`None` (no animation), :guilabel:`Pan`, :guilabel:`Pan and Zoom`, or :guilabel:`Zoom`. Each option also has a low pass filter to reduce the noise in the images that may occur during this operation. Low pass filtering is much slower, so you should preview without it, and then enable it for the final render.
 
-:guilabel:`Loop`: When enabled, you can lengthen the image sequence clip in the timeline by dragging. Otherwise the image sequence clip is only as long as the number of images times the frame duration.
 
-:guilabel:`Center Crop`: When enabled, it automatically fills the output video frame with the images while maintaining their aspect ratio by zooming the image and cropping equal amounts from each edge until they fill the full frame. Without this option, the images will not be zoomed, but black bars will appear when the photo orientation or aspect ratio does not match the project settings.
-
-:guilabel:`Dissolve`: When enabled, you can adjust the length of the dissolve (format depends on the selection of format at :guilabel:`Frame duration`), choose the type of :guilabel:`Wipe`, and adjust it with the :guilabel:`Softness` slider.
-
-:guilabel:`Animation`: When enabled, it adds preset slow smooth pan and zoom effects also known as the Ken Burns Effect\ [1]_. You can choose :guilabel:`None` (no animation), :guilabel:`Pan`, :guilabel:`Pan and Zoom`, or :guilabel:`Zoom`. Each option also has a low pass filter to reduce the noise in the images that may occur during this operation. Low pass filtering is much slower, so you should preview without it, and then enable it for the final render.
-
-The box a the bottom of the window shows the files that will be included in the image sequence. Check :guilabel:`Show thumbnails` to switch on thumbnails for the files.
+The box at the bottom of the window shows the files that will be included in the image sequence. Check :guilabel:`Show thumbnails` to switch on thumbnails for the files.
 
 When you press :guilabel:`OK`, a video file made up of all the images you selected will be added to the project bin.
 

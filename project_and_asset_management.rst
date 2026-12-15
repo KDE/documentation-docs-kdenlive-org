@@ -46,3 +46,5 @@ Kdenlive offers limited :doc:`video </project_and_asset_management/capturing_vid
 You can :doc:`take notes </project_and_asset_management/project_notes>` for your project that capture timestamps for easy reference during the editing process. This is very useful for big and complex projects or productions.
 
 Kdenlive has an :doc:`auto-save feature </project_and_asset_management/file_management/auto_save>`, creates :doc:`backups </project_and_asset_management/file_management/backup>` in the background, and allows to :doc:`archive a project </project_and_asset_management/file_management/archiving>` with all the assets included.
+
+For working collaboratively on projects Kdenlive uses a simple :file:`.lock` mechanism to :doc:`warn </project_and_asset_management/file_management/collaboration_work>` about a project file being open already before opening it (again). For non-concurrent work on projects across multiple editing platforms, Kdenlive supports the :ref:`OpenTimelineIO <file_opentimelineio_import>` format.

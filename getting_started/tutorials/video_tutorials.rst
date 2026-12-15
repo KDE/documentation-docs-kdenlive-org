@@ -45,6 +45,23 @@ Video Tutorials
 
 .. note:: More videos can be found using a |yt_search| and on the |vimeo_kdenlive_tutorial_channel|.
 
+.. _tutorials-eonshade:
+
+.. container::
+   
+   .. |yt_220| raw:: html
+
+      <a href="https://www.youtube.com/playlist?list=PL16zhnOMI5EaKvsuwXsN-ARnv0IUtZ3Ap" target="_blank">series of tutorials</a>
+
+   .. figure:: /images/tutorials/eonshade-kdenlive_tutorials.webp
+      :width: 123px
+      :align: left
+
+   A whole |yt_220| by Eon Shade. The playlist is growing regularly.
+
+   .. rst-class:: clear-both
+
+
 .. _tutorials-transparency:
 
 .. container::

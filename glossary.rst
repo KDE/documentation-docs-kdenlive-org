@@ -53,6 +53,10 @@
 
    <a href="https://en.wikipedia.org/wiki/Interlaced_video" target="_blank">Interlaced Video</a>
 
+.. |kerning| raw:: html
+
+   <a href="https://en.wikipedia.org/wiki/Kerning" target="_blank">Kerning</a>
+
 .. |techsmith| raw:: html
 
    <a href="https://www.techsmith.com/blog/frame-rate-beginners-guide/" target="_blank">techsmith.com</a>
@@ -181,6 +185,15 @@ Glossary
    Icon
       A graphical representation of an action, function, option or status.
 
+   Image Clip
+      A clip consisting of a still image. The default duration is set at 5 seconds and can be changed in :menuselection:`Help --> Configure Kdenlive --> Misc`.
+
+   Image Sequence
+      A sequence of images created by joining individual image files based on a filename pattern (e.g. :file:`image_*.jpg`) or file suffix (e.g. :file:`png`). The default duration is 1 frame and can be changed in :menuselection:`Help --> Configure Kdenlive --> Misc`.
+      
+      Note that **Image Sequence** is a term used differently in professional environments where it means a standard video clip based on a sequence of frames stored as images. One example is the DCP for cinema projection that actually is a sequence of jpeg2000 images wrapped as mxf.
+      So each image should be of 1 frame length. The speed of the clip depends on the framerate it was recorded but when open in a project the default playback speed is the current one for the project except if you specify in the property a different framerate.
+
    Interlaced
    Interleave
       A technique for doubling the perceived frame rate of a video without using extra bandwidth. Compare :term:`progressive`. See this Wikipedia article about |interlaced_video|.
@@ -193,6 +206,9 @@ Glossary
 
    KDE Store
       An online app |store| where users can upload files like lumas for :doc:`wipes </compositing/transitions/wipe>`, :ref:`presets <exporting>` for rendering, title templates, library clips and even project files. See :ref:`effects-effects_tab` icon #7.
+
+   Kerning
+      The adjustment of the horizontal space between selected pairs of glyphs in a typeface. Allows overlapping of adjacent characters. See this Wikipedia article about |kerning|.
 
    Kelvin
       Kelvin is the base unit of temperature in the International System of Units (SI). It is also used as a measure of the color temperature of light sources. True story: A physicist cooled himself to -273.15C. He was 0K.

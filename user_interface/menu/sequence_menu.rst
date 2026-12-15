@@ -108,7 +108,7 @@ The purpose of this sub-menu is to allow you to select multiple clips or transit
 Select Clip
 ~~~~~~~~~~~
 
-This type of selection is useful if you work with the keyboard only. With :kbd:`alt + arrow left/right` you can jump from clip to clip.  
+This type of selection is useful if you work with the keyboard only. With :kbd:`Alt+arrow left/right` you can jump from clip to clip.  
 
 The following illustrations show how clips can be selected and a simple move to another track is be performed.
 
@@ -161,7 +161,7 @@ Selecting multiple transitions works just like selecting clips. Click on the fir
 Add Transition To Selection
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-With :kbd:`Alt + shift +` you can add additional transitions which are under the playhead. 
+With :kbd:`Alt+Shift +` you can add additional transitions which are under the playhead. 
 
 
 .. _sequence_deselect_transition:
@@ -169,7 +169,7 @@ With :kbd:`Alt + shift +` you can add additional transitions which are under the
 Deselect Transition
 ~~~~~~~~~~~~~~~~~~~
 
-With :kbd:`Shift + -` you can deselect transitions which are under the playhead. 
+With :kbd:`Shift+-` you can deselect transitions which are under the playhead. 
 
 
 .. _sequence_adjust_timeline_zone_to_selection:
@@ -177,7 +177,7 @@ With :kbd:`Shift + -` you can deselect transitions which are under the playhead.
 Adjust Timeline Zone to Selection
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-With :kbd:`Shift + z` the :ref:`timeline zone <timeline_ruler>` get adjusted to the selection. It takes into account the first and the most right selection.
+With :kbd:`Shift+Z` the :ref:`timeline zone <timeline_ruler>` get adjusted to the selection. It takes into account the first and the most right selection.
 
 
 .. _sequence_current_item:
@@ -589,7 +589,7 @@ This menu item opens a flyout with the following functions:
 
 ----
 
-* **Select All in Current Track**: Selects all items in the current track
+* **Select All in Current Track**: Selects all items in the current track. This is also available in the :ref:`right-click menu <right-click-menu-track_header>` of the respective track.
 
 * **Select All**: Selects all items in all tracks. Default shortcut: :kbd:`Ctrl+A`
 

@@ -51,21 +51,21 @@ User Interface
    * - **2**
      - |edit-delete|\ :guilabel:`Delete clip or folder` deletes the currently selected clip or folder from the bin
    * - **3**
-     - |tag|\ :guilabel:`Tags Panel` toggles the :doc:`tags <project_bin_use_tags>` panel
+     - |tag|\ :guilabel:`Tags Panel` toggles the :doc:`tags </project_and_asset_management/project_bin/project_bin_use_tags>` panel
    * - **4**
-     - |application-menu|\ :guilabel:`Options` opens a pop-window with more `options` including the option to :ref:`scale <scaling_the_view>` the view
+     - |application-menu|\ :guilabel:`Options` opens a pop-window with more :ref:`options <changing_the_view>` including a slider to :ref:`scale <scaling_the_view>` the view
    * - **5**
-     - |view-filter|\ :guilabel:`Filter` switches a :doc:`filter <project_bin_use_filters>` on or off
+     - |view-filter|\ :guilabel:`Filter` switches a :doc:`filter </project_and_asset_management/project_bin/project_bin_use_filters>` on or off
    * - 
-     - |go-down|\ :guilabel:`Filter` opens a pop-up window to :doc:`set filter <project_bin_use_filters>` parameters
+     - |go-down|\ :guilabel:`Filter` opens a pop-up window to :doc:`set filter </project_and_asset_management/project_bin/project_bin_use_filters>` parameters
    * - **6**
-     - Search field to :doc:`search for assets <project_bin_use_searching>` in the bin
+     - Search field to :doc:`search for assets </project_and_asset_management/project_bin/project_bin_use_searching>` in the bin
    * - **7**
      - |go-up|\ :guilabel:`Sort` Toggles between sorting ascending and descending
    * - **8**
      - The folder with all the sequences. It is there even if you did not :doc:`create a sequence </project_and_asset_management/project_bin/sequence>`.
    * - **9**
-     - Folders created by the user (for illustration purposes only). You can turn folders into :doc:`individual bins <project_bin_use_multiple_bins>` that can be added to your workspace and docked.
+     - Folders created by the user (for illustration purposes only). You can turn folders into :doc:`individual bins </project_and_asset_management/project_bin/project_bin_use_multiple_bins>` that can be added to your workspace and docked.
    * - **10**
      - |kdenlive-audio| indicates a file with an audio stream
    * - 
@@ -83,7 +83,7 @@ You can zoom the project bin view in and out.
 
 .. container:: clear-both
 
-   .. figure:: /images/project_and_asset_management/project_bin_scale_view.gif
+   .. figure:: /images/project_and_asset_management/project_bin-scale_view-2612.gif
       :width: 360px
       :figwidth: 360px
       :align: left
@@ -92,8 +92,12 @@ You can zoom the project bin view in and out.
 
    Click on the |application-menu|\ :guilabel:`Options` icon and use the slider or the buttons to the left or right of it to increase or decrease the zoom level.
 
+   You can also hold :kbd:`Ctrl` while using the mouse wheel to zoom the view while hovering the mouse anywhere over the project bin.
+
 .. rst-class:: clear-both
 
+
+.. _changing_the_view:
 
 Changing the View
 ~~~~~~~~~~~~~~~~~
@@ -102,7 +106,7 @@ You can switch the project bin view from Tree View to Icon View, change the sort
 
 .. container:: clear-both
 
-   .. figure:: /images/project_and_asset_management/project_bin_options.webp
+   .. figure:: /images/project_and_asset_management/project_bin_folder_options-2612.webp
       :width: 360px
       :figwidth: 360px
       :align: left
@@ -115,22 +119,40 @@ You can switch the project bin view from Tree View to Icon View, change the sort
 
 .. rst-class:: clear-both
 
+.. ..version-added:: 26.12 Columns have borders
+
+.. container:: clear-both
+
+   .. figure:: /images/project_and_asset_management/project_bin-size_columns-2612.gif
+      :width: 360px
+      :figwidth: 360px
+      :align: left
+   
+      Changing the project bin view
+
+   Columns have borders for better visibility and can be resized and rearranged to accommodate your workflow. The project bin configuration is saved with the project.
+
+.. rst-class:: clear-both
+
+
+.. _thumbnail_video_preview:
 
 Thumbnail Video Preview
 ~~~~~~~~~~~~~~~~~~~~~~~
 
-A neat feature is to have a preview in the thumbnails for video files. This allows scrubbing in the thumbnail to quickly check whether that particular clip has the scene or footage you are looking for. 
+A neat feature is to have a preview in the thumbnails for video files. This allows scrubbing in the thumbnail to quickly check whether that particular clip has the scene or footage you are looking for. Simply move the mouse pointer across the video clip thumbnail to skim through the clip.
 
 .. container:: clear-both
 
-   .. figure:: /images/project_and_asset_management/project_bin_options_video_preview.webp
-      :width: 301px
+   .. figure:: /images/project_and_asset_management/project_bin_options_video_preview-2612.webp
       :figwidth: 301px
       :align: left
    
       Scaling the project bin view
 
    Check the :guilabel:`Show Video Preview in Thumbnails` to enable the feature.
+
+   It is recommended to zoom the bin for better visibility. See :ref:`the previous chapter <changing_the_view>`.
 
 .. rst-class:: clear-both
 

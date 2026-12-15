@@ -23,6 +23,14 @@
 .. |KDE_store| raw:: html
 
    <a href="https://www.pling.com/browse?cat=333&amp;ord=latest" target="_blank">KDE Store</a>
+
+.. |pexels| raw:: html
+
+   <a href="https://www.pexels.com" target="_blank">Pexels</a>
+   
+.. |pixabay| raw:: html
+
+   <a href="https://www.pixabay.com" target="_blank">Pixabay</a>
    
    
 .. _view_menu:
@@ -86,7 +94,7 @@ Load Layout
 
 This function lets you switch to a previously saved custom workspace layout. More details are available in the :ref:`ui-workspace_layouts` section of this documentation.
 
-.. figure:: /images/user_interface/menu_reference/kdenlive_load_layout01.webp
+.. figure:: /images/user_interface/menu_reference/view-load_layout_1-2612.webp
   :align: left
   
   Loading a workspace layout
@@ -107,19 +115,17 @@ This function allows you to save the workspace layout.
    Kdenlive allows a great deal of freedom to customize screen layout. You can choose which windows to display and where to position them.  You can resize them or undock them and move them to a second monitor.  Any changes you make to the layout will be automatically saved so that the next time you start Kdenlive, things will look as you left them.  This is fine if you have one layout that works for all your projects.  However, you may want to have different layouts for different types of projects and be able to switch between them as needed.  
 
 
-.. figure:: /images/user_interface/menu_reference/kdenlive_save_layout01.webp
+.. figure:: /images/user_interface/menu_reference/view-save_layout_1-2612.webp
   :align: left
   :width: 290px
   
   Saving the current workspace layout
 
-In the example shown, no custom layouts have been saved yet so they are just labeled 1 through 4. Click :menuselection:`Save Layout As` and then choose one of the four choices presented.
-
 .. rst-class:: clear-both	 
 
 .. container:: clear-both
 
-   .. figure:: /images/user_interface/menu_reference/kdenlive_save_layout02.webp
+   .. figure:: /images/user_interface/menu_reference/view-save_layout_2-2612.webp
       :align: left
       :width: 190px
       
@@ -137,13 +143,13 @@ Manage Layouts
 
 This function allows you to manage the saved workspace layouts.
 
-.. figure:: /images/user_interface/menu_reference/kdenlive2304_manage_layouts.webp
+.. figure:: /images/project_and_asset_management/workspace-layouts_editing-layout_2612.webp
    :align: left
    :width: 250px
    
    Kdenlive Manage Layouts function
    
-You can delete, re-arrange, reset, import and export the saved layouts.
+You can delete, re-arrange, reset, import and export the saved layouts. See :ref:`ui-manage_layouts` for more details.
 
 .. rst-class:: clear-both	 
 
@@ -193,7 +199,7 @@ Audio Mixer
 
 Switches the Audio Mixer :term:`widget` on or off.
 
-.. figure:: /images/user_interface/menu_reference/kdenlive2304_audio_mixer.webp
+.. figure:: /images/user_interface/menu_reference/ui-audio_mixer-2612.webp
    :align: left
    :height: 400px
    
@@ -345,7 +351,7 @@ Switches the Online Resources :term:`widget` on or off.
    
    Kdenlive Online Resources widget
 
-The Online Resources :term:`widget` allows you to include assets from various online media providers like Pixabay or Pexels in your project.
+The Online Resources :term:`widget` allows you to include assets from various online media providers like |pixabay| or |pexels| in your project.
 
 See also the :doc:`Online Resources </project_and_asset_management/project_bin/online_resources>` section of this documentation.
 

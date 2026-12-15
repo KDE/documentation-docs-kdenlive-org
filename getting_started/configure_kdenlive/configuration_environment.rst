@@ -18,6 +18,10 @@
 
    :license: Creative Commons License SA 4.0
 
+
+.. |link-ext| image:: /images/icons/globe.svg
+   :width: 14px
+
 .. |mediainfo| raw:: html
 
    <a href="https://mediaarea.net/en/MediaInfo" target="_blank">MediaInfo</a>
@@ -38,20 +42,22 @@
 
    <a href="https://gyroflow.xyz/" target="_blank">Gyroflow</a>
 
+
 Environment
 -----------
 
-.. .. versionadded:: 22.08 Use lower CPU priority for proxy and transcode tasks
-.. .. versionadded:: 22.12 Warn if cache data exceeds
-.. .. versionadded:: 24.02 Check for Updates
-.. .. versionremoved:: 25.04 Python tab
-.. .. versionadded:: 25.08 Prevent sleep when playing and rendering
-.. .. versionadded:: 25.12 Show welcome screen at startup
+.. ..versionadded:: 22.08 Use lower CPU priority for proxy and transcode tasks
+   ..versionadded:: 22.12 Warn if cache data exceeds
+   ..versionadded:: 24.02 Check for Updates
+   ..versionremoved:: 25.04 Python tab
+   ..versionadded:: 25.08 Prevent sleep when playing and rendering
+   ..versionadded:: 25.12 Show welcome screen at startup
+   ..versionadded:: 26.12 Set low memory warning threshold
 
 
 This section defines some of the most important settings for Kdenlive.
 
-.. figure:: /images/getting_started/configure_environment_2512.webp
+.. figure:: /images/getting_started/configure_environment_2612.webp
    :width: 700px
    :figwidth: 700px
    
@@ -69,7 +75,13 @@ This section defines some of the most important settings for Kdenlive.
 
 :6: :guilabel:`Prevent sleep when playing and rendering`. If checked, Kdenlive disables the system's power management to avoid sleep mode and screen locking during playback and rendering.
 
-:7: Tabs for the different environment settings.
+:7: :guilabel:`Warn when free memory during rendering is below` You can define the memory threshold for low memory warnings during rendering. Set the threshold to 0 (zero) to turn off the warning altogether.
+
+   .. warning:: Please note that values set too low may lead to renderings being aborted without warning.
+
+:8: :guilabel:`Drag window from titlebar only` If set, you need to enable titlebars for the widgets to :ref:`move them around <ui-moving_widgets>`. This is only available for non-KDE platforms.
+
+:9: Tabs for the different environment settings.
 
 
 .. _configure_environment_mlt:
@@ -201,13 +213,13 @@ These settings control which external application opens when you choose :ref:`ed
    
    Settings for default apps
 
-:guilabel:`Image editing`: A free software would be |krita|.
+:guilabel:`Image editing`: A free software would be |krita|\ |link-ext|.
 
-:guilabel:`Audio editing`: A free software would be |audacity|.
+:guilabel:`Audio editing`: A free software would be |audacity|\ |link-ext|.
 
-:guilabel:`Animation editing`: Kdenlive integrates nicely with and updates files automatically which are saved in |glaxnimate| which is available from its homepage for Linux, Windows, and MacOS.
+:guilabel:`Animation editing`: Kdenlive integrates nicely with and updates files automatically which are saved in |glaxnimate|\ |link-ext| which is available from its homepage for Linux, Windows, and MacOS.
 
-:guilabel:`Video editing`: Specially to be used with other programs like |gyroflow|.
+:guilabel:`Video editing`: Specially to be used with other programs like |gyroflow|\ |link-ext|.
 
 .. note:: **Mac user:** See these :ref:`instructions <kdenlive_macos>` how to install and run :file:`dmg` files.
 
@@ -224,15 +236,24 @@ These settings control which external application opens when you choose :ref:`ed
 Mime types
 ~~~~~~~~~~
 
-Specifies the Media Types (formerly known as MIME types) which Kdenlive can work with.
+Specifies the file extension which Kdenlive can work with. You can add additional file extensions but you have to make sure they specify a media\ [1]_ type Kdenlive can understand.
 
 .. figure:: /images/getting_started/configure_environment_mime_types_2412.webp
    :width: 500px
    :figwidth: 500px
    
-   Supported MIME Types
+   Supported File Types
 
 .. .. versionadded:: 22.08
    Added file type: `AVIF`, `HEIF` and `JPEG XL`
    Added animation file type: `Json` (Lottie animations) and `rawr` (Glaxnimate animation)
 
+
+----
+
+.. |rfc6838| raw:: html
+
+   <a href="https://datatracker.ietf.org/doc/html/rfc6838" target="_blank">RFC 6838</a>
+
+
+.. [1] A media type (formerly known as a Multipurpose Internet Mail Extensions or MIME type) indicates the nature and format of a document, file, or assortment of bytes. MIME types are defined and standardized in IETF's |rfc6838|\ |link-ext|.

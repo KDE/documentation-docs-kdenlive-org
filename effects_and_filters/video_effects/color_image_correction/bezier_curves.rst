@@ -21,7 +21,7 @@
 Bezier Curves
 =============
 
-.. figure:: /images/effects_and_compositions/effects-bezier_curves-2504.webp
+.. figure:: /images/effects_and_compositions/effects-bezier_curves-2612.webp
    :width: 365px
    :figwidth: 365px
    :align: left
@@ -55,6 +55,10 @@ This effect is used to adjust the color levels similar to the :doc:`/effects_and
 
 Click anywhere on the graph paper to insert a node. Use the extended handles on the node to adjust the steepness of the curve leading to and leaving the point.
 
+.. ..versionadded: 26.12 Open curve editor as separate resizable window
+
+You can open the curve editor in a separate resizable window by clicking on the |window-new| icon.
+
 
 .. rubric:: Parameters
 
@@ -83,15 +87,22 @@ The following selection items are available:
    :widths: 20 80
    :class: table-simple
 
-   * - | RGB
-       | Red
-       | Green
-       | Blue
-       | Alpha
-       | Luma
-       | Hue
-       | Saturation
-     - Default is RGB (all color channels)
+   * - RGB
+     - Default (all color channels)
+   * - Red
+     - 
+   * - Green
+     - 
+   * - Blue
+     - 
+   * - Alpha
+     - 
+   * - :term:`Luma`
+     - 
+   * - :term:`Hue`
+     - 
+   * - Saturation
+     - 
 
 :guilabel:`Luma formula`
 

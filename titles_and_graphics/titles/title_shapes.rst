@@ -30,9 +30,11 @@ Click on |kdenlive-insert-rect|, or use the keyboard shortcut :kbd:`Alt+R`, then
 
 Click on |draw-ellipse|, or use the keyboard shortcut :kbd:`Alt+E`, then drag the mouse across the main workspace to create a new ellipse. If you need a circle, enter :guilabel:`W` and :guilabel:`H` values that are identical.
 
+Hold :kbd:`Shift` when dragging any edge or corner to size the object around the center point.
+
 The shape properties can be set in the **Properties** tab.
 
-.. figure:: /images/titles_and_graphics/title-shape_properties.webp
+.. figure:: /images/titles_and_graphics/title-shape_properties-2612.webp
    :width: 360px
    :figwidth: 360px
 
@@ -50,19 +52,20 @@ The shape properties can be set in the **Properties** tab.
 
 :Border width: A value of zero (0) means no border; higher values create a border (measured in pixel).
 
+:Corner radius: Only for rectangles. Sets the radius in pixel for rounded corners. A value of zero (0) means no rounding; higher values create a more rounded corner.
+
 .. .. versionadded:: 26.08 rounded corners on rectangles
 
 .. rubric:: Rounded Corners on Rectangles
 
 Select a rectangle, move the mouse towards the top left corner, and the mouse icon changes to a pointing finger. Now you can pull in the corner creating a rounded corner.
 
-.. figure:: /images/titles_and_graphics/title-rounded_corners-2608.webp
-   :width: 450px
+.. figure:: /images/titles_and_graphics/title-rounded_corners-2612.webp
+   :width: 360px
    :figwidth: 450px
 
    Pull in the corner to create a rounded corner
 
-:Corner Radius: Enter a value for the radius of the rounded corner. A value of zero (0) means no rounding; higher values create a more rounded corner.
 
 .. rubric:: Object Zooming and Rotating
 
@@ -95,3 +98,5 @@ Alignment to the project dimensions is possible using the icons in the toolbar:
 * |align-horizontal-left| :guilabel:`Align left` or |align-horizontal-right| :guilabel:`Align right` moves the selected object towards the left or right edge stopping at the edges of each of the safety boxes with each click on the icon.
 * |align-vertical-top| :guilabel:`Align top` or |align-vertical-bottom| :guilabel:`Align bottom` moves the selected object towards the top or bottom edge stopping at the edges of each of the safety boxes with each click on the icon.
 * |align-horizontal-center| :guilabel:`Align center horizontally` or |align-vertical-center| :guilabel:`Align center vertically` centers the selected object on the vertical or horizontal center axis of the outermost box.
+
+When moving an object around yellow snap lines appear when the object's edges align with edges of other objects or the geometry of the project settings (like center or safe-zone lines).

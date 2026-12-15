@@ -11,7 +11,7 @@
 Curves (frei0r)
 ===============
 
-.. figure:: /images/effects_and_compositions/effects-curves_frei0r-2504.webp
+.. figure:: /images/effects_and_compositions/effects-curves_frei0r-2612.webp
    :width: 365px
    :figwidth: 365px
    :align: left
@@ -39,6 +39,10 @@ Curves (frei0r)
 .. rubric:: Description
 
 This effect/filter adjusts shadows, midtones and highlights of an image using curves. It is similar to the :doc:`/effects_and_filters/video_effects/color_image_correction/color_levels` or :doc:`/effects_and_filters/video_effects/color_image_correction/levels` effects but with the option to create additional points along the curve allowing for pinpoint accuracy when adjusting brightness values.
+
+.. ..versionadded: 26.12 Open curve editor as separate resizable window
+
+You can open the curve editor in a separate resizable window by clicking on the |window-new| icon.
 
 
 .. rubric:: Parameters

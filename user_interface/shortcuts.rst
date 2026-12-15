@@ -115,10 +115,6 @@ General
    * - Kdenlive Handbook
      - :kbd:`F1`
      -
-   * - Switch Monitor Fullscreen
-     - | :kbd:`F11` or
-       | double-click
-     - Monitor
    * - Paste
      - | :kbd:`Ctrl+V` or
        | :kbd:`Shift+Ins`
@@ -133,6 +129,9 @@ General
      - :kbd:`Ctrl+M`
      - | Show :ref:`Menu Bar <toolbars>`
        | Shows the menu bar again after it has been hidden
+   * - Search / Focus on search field
+     - :kbd:`Ctrl+F`
+     - :ref:`Effects <effects-effects_tab>` and :ref:`Composition <compositions-effects_tab>` widgets
    * - Select All
      - :kbd:`Ctrl+A`
      - Works in:
@@ -140,6 +139,10 @@ General
        - :term:`Timeline`
        - :term:`Project Bin`
        - Titler
+   * - Switch Monitor Fullscreen
+     - | :kbd:`F11` or
+       | double-click
+     - Project Monitor
    * - Undo
      - :kbd:`Ctrl+Z`
      -
@@ -634,8 +637,8 @@ Timeline
 
 .. _ui-shortcuts_titler:
 
-Titler
-------
+Title Editor
+------------
 
 .. list-table::
    :width: 100%

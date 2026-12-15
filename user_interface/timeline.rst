@@ -109,6 +109,7 @@ Before (above) and after (below)
 
 .. rst-class:: clear-both
 
+
 .. _splitAV:
 
 Split Audio/Video
@@ -122,6 +123,14 @@ The way timeline tracks work has changed. Each track is now either audio or vide
 
 The separation of audio/video is important for implementing :ref:`same-track-transitions <same_track_transition>`.
 
+.. figure:: /images/cutting_and_assembling/timeline-adding_missing_audio_tracks-2612.webp
+   :align: left
+
+If there are not enough audio tracks available to insert a clip with an audio stream, Kdenlive will prompt you to create the required number of audio tracks or a custom number of tracks.
+
+.. rst-class:: clear-both
+
+
 .. _timeline_cursor:
 
 Timeline Cursor/Position Caret/Playhead
@@ -130,12 +139,15 @@ Timeline Cursor/Position Caret/Playhead
 .. container:: clear-both
 
    .. figure:: /images/kdenlive_timeline_playhead.png
-      :width: 450px
+      :width: 360px
+      :figwidth: 360px
       :align: left
       
-      This indicates the position we are displaying in the :ref:`ui-monitors`. You can scroll the position by dragging the Timeline cursor (a.k.a Position Caret or Playhead).
+   This indicates the position we are displaying in the :ref:`ui-monitors`. You can scroll the position by dragging the Timeline cursor (a.k.a Position Caret or Playhead).
 
-.. ..   Beginning with version 0.9.4, dragging the timeline cursor will play the audio of the clip (a.k.a. Audio Scrubbing).  This feature only works if you have checked :menuselection:`Use Open GL for video display` in :doc:`Configure Kdenlive</getting_started/configuration>`.
+   The playhead can snap to editing points by holding :kbd:`Alt` while dragging the playhead.
+
+.. rst-class:: clear-both
 
 .. .. versionadded:: 26.04 fixed centered playhead
 
@@ -144,7 +156,6 @@ A fixed centered playhead can be enabled in :menuselection:`Settings --> Configu
 .. .. versionadded:: 26.8 Return playhead to start position on stop
 
 A playhead return to the position where playback has started can be enabled in :menuselection:`Settings --> Configure Kdenlive --> Timeline` :guilabel:`Return playhead to start position on stop`. When enabled, the playhead will return to the position where playback has started when playback is stopped. This is useful for previewing a specific section of your project without losing your place in the timeline.
-
 
 .. rst-class:: clear-both
 
@@ -334,14 +345,16 @@ This area shows some options for a track:
 Track Right-Click Menu
 ~~~~~~~~~~~~~~~~~~~~~~
 
-.. .. versionadded:: 19.04.0
-.. .. versionadded:: 26.08 Add timeline range marker at gaps between clips
+.. ..versionadded:: 19.04.0
+   ..versionadded:: 26.08 Add timeline range marker at gaps between clips
+   ..versionadded:: 26.12 Add Select All in Current Track
+
 
 .. rubric:: Video Track
 
-.. figure:: /images/timeline-video_track_right_click-2608.webp
+.. figure:: /images/user_interface/timeline-video_track_right_click-2612.webp
+   :align: left
 
-   
 :guilabel:`Insert Track` see :ref:`adding_tracks` for more details.
 
 :guilabel:`Delete Track` see :ref:`deleting_tracks` for more details.
@@ -350,15 +363,15 @@ Track Right-Click Menu
 
 :guilabel:`Fit all Tracks in View` see :ref:`fit_tracks_to_view_height` for more details.
 
-:guilabel:`Identify Track` see :ref:`identify_timeline_gaps` for more details.
+:guilabel:`Identify Gaps` see :ref:`identify_timeline_gaps` for more details.
 
 :guilabel:`Thumbnails` you can either show the :guilabel:`In Frame`, the :guilabel:`In/Out Frames`, :guilabel:`All Frames`, or :guilabel:`No Thumbnails` (for how to change the colors, see :ref:`Configure Clip Colors <configure_clip_colors>`).
 
 
 .. rubric:: Audio Track
 
-.. figure:: /images/timeline-audio_track_right_click-2608.webp
-
+.. figure:: /images/user_interface/timeline-audio_track_right_click-2612.webp
+   :align: left
 
 :guilabel:`Insert Track` see :ref:`adding_tracks` for more details.
 
@@ -368,13 +381,13 @@ Track Right-Click Menu
 
 :guilabel:`Fit all Tracks in View` see :ref:`fit_tracks_to_view_height` for more details.
    
-:guilabel:`Show Record Controls` to record audio direct into the track. More details see :ref:`audio-recording`.
+:guilabel:`Show Record Controls` to record audio directly into the track. More details see :ref:`audio-recording`.
    
 :guilabel:`Separate Channels` to see each channel of an audio track (i.e stereo, 5.1)
    
 :guilabel:`Normalize Audio Thumbnails` maximize the audio level peak to -3dB.
 
-:guilabel:`Identify Track` see :ref:`identify_timeline_gaps` for more details.
+:guilabel:`Identify Gaps` see :ref:`identify_timeline_gaps` for more details.
 
 .. rst-class:: clear-both
 

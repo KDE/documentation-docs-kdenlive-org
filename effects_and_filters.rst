@@ -29,11 +29,6 @@ Effects and Filters are very important components in video editing. In Kdenlive,
 
 Effects are used to change the appearance of or manipulate a clip. For example, the **Transform** effect allows to scale and move the clip; the **Brightness** effect changes the brightness of the clip; effects in the *Alpha, Mask and Keying* category provide very specific filters for masking or rotoscoping.
 
-.. ==============================================================================================
-   This text has moved to its own section "Compositing"
-   Compositions are used to combine several visual elements from different sources into a single video. In Kdenlive, you put the different sources into tracks in the Timeline and use compositions to tell Kdenlive how to combine them. For example, the **Dissolve** composition fades out one clip while fading in another over a certain number of frames. That is why Compositions are often referred to as Transitions. Keep in mind that while Compositions are very often used to transition from one video to another they can be used to create artistic and aesthetic effects when combining several clips (e.g. Darken, Dodge, Burn).
-   ==============================================================================================
-
 Kdenlive has two groups of effects: :ref:`Video Effects <effects-video_effects>` and :ref:`Audio Effects <effects-audio_effects>`.
 
 There are several ways to apply effects:
@@ -101,8 +96,11 @@ Effects Tab
 ===========
 
 .. .. versionchanged:: 24.12
+   .. versionchanged:: 26.12 Focus on Search field and Ctrl+F to position cursor there
 
 Make the Effects widget visible in :menuselection:`Menu --> View --> Effects`.
+
+When you select the Effects widget, the cursor is active in the :guilabel:`Search` field so that you can immediately start searching for an effect. You can also use :kbd:`Ctr+F` to position the cursor there.
 
 The Effects widget has eight control icons that show or hide the different effect categories:
 
@@ -609,20 +607,6 @@ Using Rotoscoping (mask) to apply the Saturation effect in one specific region o
 
 You can apply more than one mask per clip by following the same three-step process.
 
-.. the following section is obsolete but I don't know since what version
-   Seek To Active Frame
-   --------------------
-
-   Some keyframe controls have a *seek to active frame* button
-
-   .. image:: /images/kdenlive_Seek_to_Active_frame_button.png
-      :align: left
-   
-   (Labeled 1 in screenshot A below). When *seek to active frame* is toggled on and you click on one of the keyframes in the keyframe list, Kdenlive will scroll the preview window to that keyframe. In the example of the screenshot, we have selected the keyframe at 9:20 in A and the clip position caret (highlighted in red box) shows the location of this keyframe. Clicking the keyframe at 10:00 in B shows how the clip position has moved.
-
-   .. image:: /images/Kdenlive_Seek_to_active_frame.png
-      :align: right
-   
 
 .. _effects-video_effects:
 
@@ -675,23 +659,6 @@ These :file:`.xml` files contain the default values for the effects parameters. 
 See also :doc:`here <effects_and_filters/effects_and_filters_list>` for an alphabetical list of effects and filters.
 
 
-.. ====================================================================================================
-   This section has moved to its own chapter
-
-   .. _effects-compositions:
-
-   Compositions
-   ============
-
-   .. toctree::
-      :maxdepth: 1
-      :glob:
-
-      effects_and_compositions/transitions
-   ====================================================================================================
-
-.. .. _effects-effects_and_transitions_list:
-
 Alphabetical List of all Effects and Filters
 ============================================
 
@@ -723,12 +690,77 @@ Time Remapping
 
 The Time Remap feature allows to keyframe the speed of a clip to achieve effects like speed ramping.
 
-.. figure:: /images/timeremap.gif
+.. figure:: /images/effects_and_compositions/effects-timeremap-2612.webp
+   :width: 360px
+   :figwidth: 360px
+   :align: left
+
+The Time Remapping feature has its own :term:`widget` due to the more complex user interface.
+
+The source clip and the output have their own timeline: Source clip at the top, Output at the bottom. This is to better understand and visualize the relationship between original and speed-changed clip.
+
+You can create keyframes and move the keyframe handles around. For simple speed changes you can simply enter a value for the :guilabel:`Speed after` parameter.
+
+Use :guilabel:`Pitch compensation` to preserve audio pitch (important for voice unless you are shooting for a Mickey Mouse-ish sound) when speeding up a clip (compressing it).
+
+:guilabel:`Frame blending` helps smoothing out when going for a slo-mo effect (stretching the clip)
+
+When :guilabel:`Preserve speed of next keyframes` is enabled, moving a keyframe drags the following keyframes with it.
+
+.. rst-class:: clear-both
+
+.. figure:: /images/effects_and_compositions/effects-timeremap_keyframe_type_1-2612.webp
+   :width: 360px
+   :figwidth: 360px
+   :align: left
+
+Like with other effects with keyframes, several easing types are available. See :ref:`this section <effects-keyframe-types-interpolation>` for the different interpolation methods.
+
+A blue line is drawn as a visualization of the selected keyframe (or easing) type.
+
+.. rst-class:: clear-both
+
+.. container::
+
+   .. figure:: /images/effects_and_compositions/effects-timeremap_keyframe_type_2-2612.webp
+      :width: 360px
+      :figwidth: 360px
+      :align: left
+
+   Note the change of the blue curve when selecting a different keyframe type (:guilabel:`Bounce In` in this example).
+
+.. rst-class:: clear-both
+
+
+.. _effects-timeremap-sequence:
+
+.. container::
+
+   .. figure:: /images/effects_and_compositions/effects-timeremap_sequence-2612.webp
+      :width: 360px
+      :figwidth: 360px
+      :align: left
+
+      Time remapping of a reversed sequence.
+
+   Using the Time Remapping function is the only way to reverse a :term:`Sequence`. You essentially swap the beginning and end points.
+
+   When moving the start and end points, switch off :guilabel:`Preserve speed of next keyframes`.
+
+   Note that you can only use the method of moving the circle around - entering values in to :guilabel:`Source time`, :guilabel:`Output time`, :guilabel:`Speed before`, or :guilabel:`Speed after` does not work properly.
+
+.. rst-class:: clear-both
+
+
+.. rubric:: Example
+
+.. figure:: /images/effects_and_compositions/effects-timeremap_example.gif
    :width: 80%
 
    Example of using Time remapping for speed ramping
 
-See also :ref:`this tutorial <tutorials-time_remapping>`.
+See also :ref:`this tutorial <tutorials-time_remapping>` for speed ramping.
+
 
 
 .. .. _effects-speech_to_text:
@@ -753,18 +785,6 @@ Subtitles
    :glob:
 
    effects_and_filters/subtitles
-
-
-.. .. _effects-titles:
-
-..   Titles
-   ======
-
-   .. toctree::
-   :maxdepth: 1
-   :glob:
-
-   effects_and_filters/titles
 
 
 .. _effects-effects_demos:

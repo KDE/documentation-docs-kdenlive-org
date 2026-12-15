@@ -322,7 +322,7 @@ Select a clip which has running jobs, details of the jobs will appear in the cli
 Automatic Scene Split
 ~~~~~~~~~~~~~~~~~~~~~
 
-.. figure:: /images/user_interface/menu_reference/clip_job-scene_split-2512.webp
+.. figure:: /images/user_interface/menu_reference/clip_job-scene_split-2612.webp
    :align: left
    :scale: 77%
 
@@ -330,14 +330,14 @@ Automatic Scene Split
    
 This job detects scene changes in the clip and creates markers and/or range marker and/or cuts the clip into sub-clips. The :guilabel:`Change threshold` determines the difference in the video stream to be considered a scene change. You may need to experiment with this parameter to get satisfactory results for your specific situation and source material.
 
-If you want Kdenlive to create sub-clips for each scene check the :guilabel:`Cut scenes`.
+If you want Kdenlive to create sub-clips for each scene, check :guilabel:`Cut scenes`.
 
-.. figure:: /images/user_interface/menu_reference/kdenlive2104_clip_job-scene_split_markers.webp
+.. figure:: /images/user_interface/menu_reference/clip_job-scene_split_markers-2104.webp
    :align: left
       
    Automatic Scene Detection with markers
 
-.. figure:: /images/user_interface/menu_reference/kdenlive2104_clip_job-scene_split_cuts.webp
+.. figure:: /images/user_interface/menu_reference/clip_job-scene_split_cuts-2104.webp
    :align: left
      
    Automatic Scene Detection with cuts
@@ -377,10 +377,12 @@ Stabilize
    
 This feature applies image stabilization algorithms to the clip which can reduce the shakiness of a bit of footage. It is also available via the right-click menu of the clip in the Project Bin.
 
-.. figure:: /images/user_interface/menu_reference/kdenlive2112_clip_job-stabilize_dialog.webp
+.. figure:: /images/user_interface/menu_reference/clip_job-stabilize-2612.webp
+   :width: 300px
+   :figwidth: 300px
    :align: left
       
-   Stabilize Clip dialog in version 21.12
+   Stabilize Clip dialog
 
 Based on the tooltips from this screen and |vid.stab| this is what all the options mean:
 
@@ -430,6 +432,58 @@ Show fields
 
 Tripod
    Virtual tripod mode (=relative=0, smoothing=0)
+
+|adjustlevels|
+   Click here to save the current settings as a preset or load one
+
+|configure|
+   Click here to manage the stabilizing clip job
+
+:guilabel:`Ok`
+   Starts the stabilizatuon process. Depending on the parameter settings and the source this can take a while.
+
+:guilabel:`Abort`
+   Closes the dialog window without saving any of the parameters
+
+:guilabel:`Help`
+   Opens a browser with this page of the documentation
+
+.. rst-class:: clear-both
+
+.. figure:: /images/user_interface/menu_reference/clip_job-stabilize_presets-2612.webp
+   :width: 200px
+   :figwidth: 200px
+   :align: left
+
+|view-refresh| Resets the parameters to their default values
+
+|document-save-as-template| Saves the current parameter settings as a new preset or updates the previously loaded preset with the current parameters
+
+|edit-delete| Deletes the current preset
+
+A list of all available preset is available. Click on the radio button to load the selected preset.
+
+|document-save| This saves the current parameters as the new default values for the stabilize clip function.
+
+.. rst-class:: clear-both
+
+.. figure:: /images/user_interface/menu_reference/clip_job-stabilize_details-2612.webp
+   :width: 400px
+   :figwidth: 400px
+   :align: left
+
+This window allows you to manage clip jobs. By default, it focuses on the Stabilize function. But you can manage other clip jobs as well. It also greys out parameters not relevant for the clip job you are managing.
+
+For the stabilize feature select :guilabel:`Video` or leave it blank as that is really the only reasonable stream to work with here.
+
+.. rst-class:: clear-both
+
+Select what you want to do with the stabilized clip:
+   * Replace original with result
+   * Put resulting clip in a folder in the bin
+   * Select the folder level to put it in
+   * Choose whether to use a subfolder
+   * Enter a name for the subfolder
 
 Here are examples of the effect of running stabilize - transcoded by the original author - Georg Martius.
 
@@ -488,7 +542,7 @@ Configure Clip Jobs
 
 .. .. versionchanged:: 23.08
 
-.. figure:: /images/user_interface/menu_reference/kdenlive2308_clip_jobs.webp
+.. figure:: /images/user_interface/menu_reference/clip_jobs-2612.webp
    :align: left
    :width: 400px
       
@@ -603,22 +657,38 @@ This function is also available via the right-click menu of a clip selected in t
 Replace Clip
 ------------
 
-Replace Clip will allow you to select a different file but keep all of the uses on the Timeline. This can be useful if you work  with placeholder clips (e.g. low resolution or in project templates) and at the end, before rendering, you replace the clip with the final clip.
-
-.. .. versionadded:: 24.02
-
-If you select an audio file only, Kdenlive ask you if you want to change the audio part of the clip only (or vice versa). This is helpful if you have optimized the audio with an external program and you will update the video clip.
-
-.. figure:: /images/user_interface/menu_reference/kdenlive2402_replace_clip_question.webp
-   :align: left
-   
-   Question if you only want to change the audio part of your clip
-
-.. rst-class:: clear-both
+Replace Clip will allow you to select a different file but keep all of the uses on the Timeline. This can be useful if you work with placeholder clips (e.g. low resolution or in project templates) and at the end, before rendering, you replace the clip with the final clip.
 
 This function is also available via the right-click menu of a clip selected in the Project Bin.
 
-.. note:: Make sure the clip replacement is at least of the same length/duration. Otherwise it may lead to unwanted gaps in the Timeline. If effects are used on these clips the replacement clips should have the same dimensions to avoid unwanted behaviour of effects.
+Select all the files to be replaced in the bin, then select :guilabel:`Replace Clip` from the Media menu or right-click any of the selected files and select :guilabel:`Replace Clip` from the context menu.
+
+Kdenlive opens a file browser window where you can select the replacement file(s). You are being asked to select a new replacement file for each file you selected in the bin. Note the dialog window title bar contains the file name of the clip that will be replaced.
+
+.. ..versionadded:: 26.12
+
+.. figure:: /images/user_interface/menu_reference/media-replace_clip_cancel_all_question-2612.webp
+   :width: 360px
+   :align: left
+
+If you selected more than one file in the project bin and cancel the Open Replacement at any time during the process but still have files to be replaced, Kdenlive asks whether you want to cancel the replacement process for the remaining files. Select :guilabel:`No` if you want to cancel the replacement only for the current file. Select :guilabel:`Yes, cancel all actions` if you want to abort the replacement process. Note that all files already replaced will stay replaced. You can only use the :ref:`Undo <edit_undo>` function to revert back to the original files one by one. 
+
+.. ..versionadded:: 24.02
+
+.. figure:: /images/user_interface/menu_reference/media-replace_clip_no_video_warning-2612.webp
+   :width: 360px
+   :align: left
+
+If you select an audio file only, Kdenlive asks you if you want to change the audio part of the clip only (or vice versa). This is helpful if you have optimized the audio with an external program and you will update the video clip.
+
+.. rst-class:: clear-both
+
+.. note::
+   Make sure the clip replacement is at least of the same length/duration. Otherwise it may lead to unwanted gaps in the Timeline. If effects are used on these clips the replacement clips should have the same dimensions to avoid unwanted behaviour of effects.
+
+   .. figure:: /images/user_interface/menu_reference/media-replace_clip_shorter_warning-2612.webp
+      :width: 460px
+      :align: center
 
 
 .. _replace_clip_in_timeline:

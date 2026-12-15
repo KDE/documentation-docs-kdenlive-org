@@ -22,30 +22,32 @@
 Capture
 -------
 
-This section configures the capturing of audio and video. Kdenlive allows to capture video using :doc:`ScreenGrab </project_and_asset_management/capturing_video>` and a |blackmagic| |decklink| card, and :doc:`audio </project_and_asset_management/capturing_audio>` with the devices available on your system.
+This section configures the capturing of audio and video. Kdenlive allows to capture video using a |blackmagic| |decklink| card and :doc:`audio </project_and_asset_management/capturing_audio>` with the devices available on your system.
 
-.. _configure_capture_screengrab:
+.. ..versionremoved:: 26.12
 
-ScreenGrab
-~~~~~~~~~~
+   .. _configure_capture_screengrab:
 
-.. figure:: /images/getting_started/configure_capture_screengrab_2412.webp
-   :width: 700px
-   :figwidth: 700px
-   
-   Configure section Capture: ScreenGrab with Rectangular Region selected
+   ScreenGrab
+   ~~~~~~~~~~
 
-:1: :guilabel:`Region to Capture`. Default is **Full screen**. Selecting **Rectangular Region** opens a panel with additional parameters (as shown in the figure above).
+   .. figure:: /images/getting_started/configure_capture_screengrab_2412.webp
+      :width: 700px
+      :figwidth: 700px
 
-:2: :guilabel:`Follow mouse`. If checked, the defined rectangular follows the mouse. :guilabel:`Hide Frame`. If checked, makes the frame defined by the parameters below invisible.
+      Configure section Capture: ScreenGrab with Rectangular Region selected
 
-:3: :guilabel:`Offset` - Distance along the x (first parameter) and y axis (second parameter) from the top left corner of the screen. :guilabel:`Size` - Width (first parameter) and height (second parameter) of the rectangle.
+   :1: :guilabel:`Region to Capture`. Default is **Full screen**. Selecting **Rectangular Region** opens a panel with additional parameters (as shown in the figure above).
 
-:4: :guilabel:`Mouse cursor`. If checked, the mouse pointer will not be recorded.
+   :2: :guilabel:`Follow mouse`. If checked, the defined rectangular follows the mouse. :guilabel:`Hide Frame`. If checked, makes the frame defined by the parameters below invisible.
 
-:5: :guilabel:`Frame rate`. Set the frame rate (fps) for the recording.
+   :3: :guilabel:`Offset` - Distance along the x (first parameter) and y axis (second parameter) from the top left corner of the screen. :guilabel:`Size` - Width (first parameter) and height (second parameter) of the rectangle.
 
-:6: :guilabel:`Encoding profile`. Clicking on |configure|\ :guilabel:`Show profile parameters` opens the **Manage Encoding profiles** dialog window (see yellow arrow) to manage the available profiles. Click on |help-about| to display the ffmpeg parameters used in the selected profile.
+   :4: :guilabel:`Mouse cursor`. If checked, the mouse pointer will not be recorded.
+
+   :5: :guilabel:`Frame rate`. Set the frame rate (fps) for the recording.
+
+   :6: :guilabel:`Encoding profile`. Clicking on |configure|\ :guilabel:`Show profile parameters` opens the **Manage Encoding profiles** dialog window (see yellow arrow) to manage the available profiles. Click on |help-about| to display the ffmpeg parameters used in the selected profile.
 
 
 .. _configure_capture_blackmagic:
@@ -55,7 +57,9 @@ Blackmagic
 
 If you have a |blackmagic| |decklink| video capture card you can set here the import parameter.
 
-.. figure:: /images/getting_started/configure_capture_blackmagic_2412.webp
+.. .. figure:: /images/getting_started/configure_capture_blackmagic_2412.webp
+
+.. figure:: /images/getting_started/configure-capture_blackmagic-2612.webp
    :width: 700px
    :figwidth: 700px
    
@@ -85,7 +89,9 @@ Audio
 
 These settings are for configuring the audio device that is used during screen recording and for recording of voice overs. See the chapter about :doc:`Capturing Audio </project_and_asset_management/capturing_audio>`.
 
-.. figure:: /images/getting_started/configure_capture_audio_2604.webp
+.. .. figure:: /images/getting_started/configure_capture_audio_2604.webp
+
+.. figure:: /images/getting_started/configure-capture_audio-2612.webp
    :width: 700px
    :figwidth: 700px
    

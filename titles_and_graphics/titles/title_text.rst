@@ -26,6 +26,17 @@ Text
 
 Click on |insert-text|, or use the keyboard shortcut :kbd:`Alt+T`, then click in the main workspace to create a new text field with the default word *Text* in it. It is already selected, so you can start typing and overwrite it.
 
+.. .. versionadded:: 26.12 style mix within one text object
+
+.. figure:: /images/titles_and_graphics/title-styles_mix-2612.webp
+   :width: 360px
+   :figwidth: 360px
+   :align: left
+
+It is possible to mix different styles within one text object. Just select the character, word, or line and then change the properties.
+
+.. rst-class:: clear-both
+
 The text properties can be set in the **Properties** tab.
 
 .. container:: clear-both
@@ -38,6 +49,12 @@ The text properties can be set in the **Properties** tab.
       The text properties tab
 
    **Note**: The width of the font drop-down list field is dynamically adjusted based on the longest name of your installed fonts. In case you do not see the down arrow for the font parameter, check whether there is a horizontal scroll bar at the bottom of the properties area.
+
+   .. .. versionadded:: 26.12 individual font attributes for selected text
+
+   You can assign font attributes to individually selected text allowing you to have a mix of colors, sizes, bold/italic/underline, outline or shadow effect within one text object.
+
+   Note that you can still change attributes for the text object as a whole overwriting attributes set individually per character.
 
 .. rst-class:: clear-both
 
@@ -67,11 +84,12 @@ The text properties can be set in the **Properties** tab.
 
 :Outline color: Click this color button to select the color for the outline
 
-.. figure:: /images/titles_and_graphics/title-text_shadow.webp
-   :width: 360px
-   :figwidth: 360px
-
 :Shadow: Create a drop shadow around the text
+
+   .. figure:: /images/titles_and_graphics/title-text_shadow.webp
+      :width: 360px
+      :figwidth: 360px
+
 
 :Blur: Set the blur amount (default is 3)
 
@@ -79,15 +97,12 @@ The text properties can be set in the **Properties** tab.
 
 :Offset: Enter the offset for the drop shadow in pixels for X and Y. Positive values create a drop shadow below and to the right of the text; negative values create the drop shadow above and to the left.
 
-.. container:: clear-both
+:Align: Click the icon for left |format-justify-left|, centered |format-justify-center|, or right |format-justify-right| justified. If you select just parts of the text, the align applies only to the entire line of the selected text; if the text box is selected, the align applies to entire text.
 
    .. figure:: /images/titles_and_graphics/title-text_align.webp
-
-.. rst-class:: clear-both
    
-:Align: Click the icon for left |format-justify-left|, centered |format-justify-center|, or right |format-justify-right| justified. If you select just parts of the text, the align applies only to the selected text; if the text box is selected, the align applies to entire text.
 
-:Letter Spacing: This controls the spacing in pixels between the characters. Negative values are possible.
+:Letter Spacing: This controls the spacing in pixels between the characters. Negative values are possible. If applied to an individual character, it allows for a :term:`kerning` effect.
 
 :Line Spacing: This controls the spacing between text lines. Negative values are possible.
 
@@ -95,11 +110,11 @@ The text properties can be set in the **Properties** tab.
 
 .. .. versionadded:: 21.04.0
 
-.. figure:: /images/titles_and_graphics/title-text_typewriter.webp
-   :width: 360px
-   :figwidth: 360px
-
 :Typewriter effect: This special effect expands text character by character, word by word, or line by line.
+
+   .. figure:: /images/titles_and_graphics/title-text_typewriter.webp
+      :width: 360px
+      :figwidth: 360px
 
 :Frame step: Determines how fast the next element will be displayed. The speed is constant over the duration of the title clip and effect period. Possible values are 1 - 240, default is 2.
 
@@ -141,3 +156,5 @@ Alignment to the project dimensions is possible using the icons in the toolbar:
 * |align-horizontal-left| :guilabel:`Align left` or |align-horizontal-right| :guilabel:`Align right` moves the selected object towards the left or right edge stopping at the edges of each of the safety boxes with each click on the icon.
 * |align-vertical-top| :guilabel:`Align top` or |align-vertical-bottom| :guilabel:`Align bottom` moves the selected object towards the top or bottom edge stopping at the edges of each of the safety boxes with each click on the icon.
 * |align-horizontal-center| :guilabel:`Align center horizontally` or |align-vertical-center| :guilabel:`Align center vertically` centers the selected object on the vertical or horizontal center axis of the outermost box.
+
+When moving an object around yellow snap lines appear when the object's edges align with edges of other objects or the geometry of the project settings (like center or safe-zone lines).

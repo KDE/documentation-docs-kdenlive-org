@@ -84,6 +84,3 @@ This effect/filter animates the input image for a smooth and controlled oscillat
      - Switch
      - If selected, mirrors the image if movement or rotation moves it out of bounds. Only useful if scaling is not used and you want to prevent black borders or other clips to show.
 
-
-.. note:: 
-   Using motion blur slows down the shake effect significantly.

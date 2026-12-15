@@ -65,9 +65,9 @@
 .. |track_timecode| replace:: :guilabel:`V2: 00:00:22:15`
 
 
-.. ====================================================================================================
+.. =================================================================================================
    This file is being .. include(d):: in project_bin_use.rst and the chapter title designation follows the structure of the parent file. Hence the use of --- and ~~~ as chapter designation
-   ====================================================================================================
+   =================================================================================================
 
 .. .. versionadded:: 26.08 Insert clips to Timeline using timecode metadata
 

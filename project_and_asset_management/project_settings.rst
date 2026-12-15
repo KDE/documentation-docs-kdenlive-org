@@ -23,7 +23,7 @@ Project Settings
 
 Project Settings define first and foremost the properties of the final video (a rescaling or output format change during the render process notwithstanding). That includes the dimensions (e.g. 1920x1080), aspect ratio (e.g. 16:9 or 9:16 or 4:3), frame rate (e.g. 30fps), color space, and interlaced or progressive rendering.
 
-.. figure::  /images/project_and_asset_management/workspace-layouts_editing-layout_2512.webp
+.. figure::  /images/project_and_asset_management/workspace-layouts_editing-layout_2612.webp
    :align: left
 
 Depending on the project profile you chose, the :ref:`edit layout <ui-workspace_layouts>` automatically switches to horizontal or vertical with the :ref:`safe areas <ui_elements-monitor_icons>` adapting at the same time. 

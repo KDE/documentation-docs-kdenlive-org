@@ -48,6 +48,10 @@ Video Effects
      - |linux|\ |appimage|\ |windows|\ |apple|
      - Grain and Noise
      - Denoise frames using 3D FFT (frequency domain filtering) (|avfilter.fftdnoiz|)
+   * - :doc:`/effects_and_filters/video_effects/transform_distort_perspective/3dperspective` 
+     - |linux|\ |appimage|\ |windows|\ |apple|
+     - Transform, Distort, and Perspective
+     - Simulates a 3D plane rotation with adjustable perspective strength (|frei0r.3dperspective|)
    * - :doc:`/effects_and_filters/video_effects/alpha_mask_keying/alpha_gradient` 
      - |linux|\ |appimage|\ |windows|\ |apple|
      - Alpha, Mask, and Keying
@@ -404,6 +408,10 @@ Video Effects
      - |linux|\ |appimage|\ |windows|\ |apple|
      - Grain and Noise
      - Adds film-like grain and softens the picture. This gives the video an old film look. (|frei0r.filmgrain|)
+   * - :doc:`/effects_and_filters/video_effects/generate/flarefx` 
+     - |linux|\ |appimage|\ |windows|\ |apple|
+     - Generate
+     - Adds a lens flare effect (|frei0r.flarefx|)
    * - :doc:`/effects_and_filters/video_effects/transform_distort_perspective/flip_horizontally` 
      - |linux|\ |appimage|\ |windows|\ |apple|
      - Transform, Distort, and Perspective
@@ -476,6 +484,10 @@ Video Effects
      - |linux|\ |appimage|\ |windows|\ |apple|
      - Color and Image correction
      - Discard color information (|greyscale|)
+   * - :doc:`/effects_and_filters/video_effects/motion/harris0r` 
+     - |linux|\ |appimage|\ |windows|\ |apple|
+     - Motipon
+     - Harris Shutter Effect: RGB split with a delay (|frei0r.harris0r|)
    * - :doc:`/effects_and_filters/video_effects/stylize/heatmap0r` 
      - |linux|\ |appimage|\ |windows|\ |apple|
      - Stylize
@@ -488,6 +500,10 @@ Video Effects
      - |linux|\ |appimage|\ |windows|\ |apple|
      - Color and Image correction
      - This filter applies a global color histogram equalization on a per-frame basis (|avfilter.histeq|)
+   * - :doc:`/effects_and_filters/video_effects/grain_and_noise/hqdn3d_avfilter` 
+     - |linux|\ |appimage|\ |windows|\ |apple|
+     - Grain and Noise
+     - Apply a high-quality 3D denoiser (|avfilter.hqdn3d|)
    * - :doc:`/effects_and_filters/video_effects/image_adjustment/hqx_interpolator` 
      - |linux|\ |appimage|\ |windows|\ |apple|
      - Image Adjustment
@@ -628,6 +644,10 @@ Video Effects
      - |linux|\ |appimage|\ |windows|\ |apple|
      - Color and Image correction
      - Convert video to gray using custom color filter (|avfilter.monochrome|)
+   * - :doc:`/effects_and_filters/video_effects/motion/motiondiff0r` 
+     - |linux|\ |appimage|\ |windows|\ |apple|
+     - Motion
+     - Reveals motion by comparing the current frame with a delayed copy of the stream (|frei0r.motiondiff0r|)
    * - :doc:`/effects_and_filters/video_effects/alpha_mask_keying/motion_tracker` 
      - |linux|\ |appimage|\ |windows|\ |apple|
      - Alpha, Mask, and Keying
@@ -800,10 +820,14 @@ Video Effects
      - |linux|\ |appimage|\ |windows|\ |apple|
      - Image Adjustment
      - Force color range for the output video frame (|avfilter.setrange|)
+   * - :doc:`/effects_and_filters/video_effects/generate/shadert0y` 
+     - |linux|\ |appimage|\ |windows|\ |apple|
+     - Generate
+     - Create smooth and controlled oscillation (|frei0r.shake0scillate|)
    * - :doc:`/effects_and_filters/video_effects/motion/shake0scillate` 
      - |linux|\ |appimage|\ |windows|\ |apple|
      - Motion
-     - Create smooth and controlled oscillation (|frei0r.shake0scillate|)
+     - Use Shadertoy shaders (|frei0r.shadert0y|)
    * - :doc:`/effects_and_filters/video_effects/blur_and_sharpen/shape_adaptive_blur` 
      - |linux|\ |appimage|\ |windows|\ |apple|
      - Blur and Sharpen
@@ -828,6 +852,10 @@ Video Effects
      - |linux|\ |appimage|\ |windows|\ |apple|
      - Stylize
      - Desaturates image and creates a particular look that could be called Stamp, Newspaper, or Photocopy (|frei0r.sigmoidaltransfer|)
+   * - :doc:`/effects_and_filters/video_effects/stylize/slitscan0r` 
+     - |linux|\ |appimage|\ |windows|\ |apple|
+     - Stylize
+     - Slit Scan filter with Scan and Stargate modes. (|frei0r.slitscan0r|)
    * - :doc:`/effects_and_filters/video_effects/blur_and_sharpen/smartblur` 
      - |linux|\ |appimage|\ |windows|\ |apple|
      - Blur and Sharpen
@@ -996,6 +1024,10 @@ Video Effects
      - |linux|\ |appimage|\ |windows|\ |apple|
      - Grain and Noise
      - Wavelet-based denoiser (|avfilter.vaguedenoiser|)
+   * - :doc:`/effects_and_filters/video_effects/transform_distort_perspective/whirlpinch0r` 
+     - |linux|\ |appimage|\ |windows|\ |apple|
+     - Transform, Distort, and Perspective
+     - Creates a whirl or pinch effect (|frei0r.whirlpinch0r|)
    * - :doc:`/effects_and_filters/video_effects/color_image_correction/white_balance` 
      - |linux|\ |appimage|\ |windows|\ |apple|
      - Color and Image correction
@@ -1050,6 +1082,11 @@ Video Effects
 .. |avfilter.fftdnoiz| raw:: html
 
    <a href="https://www.mltframework.org/plugins/FilterAvfilter-fftdnoiz/" target="_blank">avfilter.fftdnoiz</a>
+
+
+.. |frei0r.3dperspective| raw:: html
+
+   <a href="https://mltframework.org/plugins/PluginsFilters/" target="_blank">frei0r.3dperspective</a>
 
 
 .. |frei0r.aech0r| raw:: html
@@ -1547,6 +1584,11 @@ Video Effects
    <a href="https://www.mltframework.org/plugins/FilterFrei0r-filmgrain/" target="_blank">frei0r.filmgrain</a>
 
 
+.. |frei0r.flarefx| raw:: html
+
+   <a href="https://www.mltframework.org/plugins/PluginsFilters/" target="_blank">frei0r.flarefx</a>
+
+
 .. |avfilter.hflip| raw:: html
 
    <a href="https://www.mltframework.org/plugins/FilterAvfilter-hflip/" target="_blank">avfilter.hflip</a>
@@ -1632,6 +1674,11 @@ Video Effects
    <a href="https://www.mltframework.org/plugins/FilterGreyscale/" target="_blank">greyscale</a>
 
 
+.. |frei0r.harris0r| raw:: html
+
+   <a href="https://www.mltframework.org/plugins/PluginsFilters/" target="_blank">frei0r.harris0r</a>
+
+
 .. |frei0r.heatmap0r| raw:: html
 
    <a href="https://www.mltframework.org/plugins/FilterFrei0r-heatmap0r/" target="_blank">frei0r.heatmap0r</a>
@@ -1645,6 +1692,11 @@ Video Effects
 .. |avfilter.histeq| raw:: html
 
    <a href="https://www.mltframework.org/plugins/FilterAvfilter-histeq/" target="_blank">avfilter.histeq</a>
+
+
+.. |avfilter.hqdn3d| raw:: html
+
+   <a href="https://www.mltframework.org/plugins/FilterAvfilter-hqdn3d/" target="_blank">avfilter.hqdn3d</a>
 
 
 .. |avfilter.hqx| raw:: html
@@ -1824,6 +1876,11 @@ Video Effects
 .. |avfilter.monochrome| raw:: html
 
    <a href="https://www.mltframework.org/plugins/FilterAvfilter-monochrome/" target="_blank">avfilter.monochrome</a>
+
+
+.. |frei0r.motiondiff0r| raw:: html
+
+   <a href="https://www.mltframework.org/plugins/PluginsFilters/" target="_blank">frei0r.motiondiff0r</a>
 
 
 .. |opencv.tracker| raw:: html
@@ -2046,6 +2103,11 @@ Video Effects
    <a href="https://www.mltframework.org/plugins/FilterAvfilter-sab/" target="_blank">avfilter.sab</a>
 
 
+.. |frei0r.shadert0y| raw:: html
+
+   <a href="https://github.com/YousufPro67/shadert0y" target="_blank">frei0r.shadert0y</a>
+
+
 .. |frei0r.shake0scillate| raw:: html
 
    <a href="https://www.mltframework.org/plugins/FilterFrei0r-shake0scillate/" target="_blank">frei0r.shake0scillate</a>
@@ -2074,6 +2136,11 @@ Video Effects
 .. |frei0r.sigmoidaltransfer| raw:: html
 
    <a href="https://www.mltframework.org/plugins/FilterFrei0r-sigmoidaltransfer/" target="_blank">frei0r.sigmoidaltransfer</a>
+
+
+.. |frei0r.slitscan0r| raw:: html
+
+   <a href="https://www.mltframework.org/plugins/PluginsFilters/" target="_blank">frei0r.slitscan0r</a>
 
 
 .. |avfilter.siti| raw:: html
@@ -2244,6 +2311,11 @@ Video Effects
 .. |vignette| raw:: html
 
    <a href="https://www.mltframework.org/plugins/FilterVignette/" target="_blank">vignette</a>
+
+
+.. |frei0r.whirlpinch0r| raw:: html
+
+   <a href="https://www.mltframework.org/plugins/PluginsFilters/" target="_blank">frei0r.whirlpinch0r</a>
 
 
 .. |frei0r.bigsh0t_cap| raw:: html

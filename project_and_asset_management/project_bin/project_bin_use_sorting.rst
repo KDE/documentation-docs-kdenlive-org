@@ -28,6 +28,8 @@
 
 .. |rating| replace:: :guilabel:`Rating`
 
+.. |fps| replace:: :guilabel:`FPS`
+
 .. |type| replace:: :guilabel:`Type`
 
 .. |insert_order| replace:: :guilabel:`Insert Order`
@@ -37,9 +39,9 @@
 .. |descending| replace:: :guilabel:`Descending`
 
 
-.. ====================================================================================================
+.. =================================================================================================
    This file is being .. include(d):: in project_bin_use.rst and the chapter title designation follows the structure of the parent file. Hence the use of --- and ~~~ as chapter designation
-   ====================================================================================================
+   =================================================================================================
 
 
 Sorting the Project Bin
@@ -47,10 +49,9 @@ Sorting the Project Bin
 
 You can sort the project bin content by various criteria.
 
-
 .. container:: clear-both
 
-   .. figure:: /images/project_and_asset_management/project_bin_sort_by.webp
+   .. figure:: /images/project_and_asset_management/project_bin_sort_by-2612.webp
       :width: 360px
       :figwidth: 360px
       :align: left
@@ -66,6 +67,8 @@ You can sort the project bin content by various criteria.
 :|duration|: Sort by duration of the clip
 
 :|rating|: Sort by the rating of the clip
+
+:|fps|: Sort by the :term:`FPS` of the clip
 
 :|type|: Sort by the file type
 

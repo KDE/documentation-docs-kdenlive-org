@@ -76,11 +76,16 @@ In the project bin toolbar click the |kdenlive-add-clip|\ :guilabel:`Add Clip or
      - :guilabel:`Ignore subfolder structure` enables importing video footage or audio recording folders while automatically ignoring any sub-folder structures created by some devices, such as the Sony XDCam, Panasonic P2, Canon camcorders, or Zoom audio recorders.
 
 
+.. note:: When changing the :guilabel:`Filter` to **User Files** the option *Show preview panel F11* is not available and the |view-preview|\ :guilabel:`Show Preview` button will not work.
+
+.. tip:: Use the :guilabel:`Name` field to enter parts of the filename you are looking for, and Kdenlive will show a list of all files with that pattern (3-character minimum).
+
+
 .. .. versionadded:: 26.04 Add clips directly to timeline via context menu with smart length detection
 
 .. _add_clips_directly_to_timeline:
 
-Add clips directly to timeline
+Add Clips Directly to Timeline
 ------------------------------
 
 Alternatively, you can right-click on an empty space in the timeline and choose :menuselection:`Add Clip`. This will open a sub-menu to allow you to quickly add clips. The clip will be placed exactly where the mouse cursor was.

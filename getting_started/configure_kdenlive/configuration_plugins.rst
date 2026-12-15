@@ -88,6 +88,11 @@ This section is used for setting up the Speech-to-Text feature of Kdenlive and f
 
 .. warning:: Speech To Text does not work with version 21.04.2 due to `Vosk API <https://github.com/alphacep/vosk-api>`__ issues. Use version 21.04.1 or 21.04.3 and later versions.
 
+.. ..version-added:: 26.12 Issue notification event for failed speech recognition
+
+.. tip:: Kdenlive issues a notification event, so you can configure your OS notification settings to inform you when the speech recognition is finished or was aborted due to an error.
+
+
 
 Speech Engines
 --------------

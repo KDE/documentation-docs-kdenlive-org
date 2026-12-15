@@ -30,23 +30,26 @@ Title Clips
 
 A **Title Clip** is, as the name suggests, a clip that contains a title usually mainly comprised of text. But it is more than that.
 
-Besides text elements, **Title Clips** can contain rectangles, circles, and images. This is useful for creating complex titles, chevrons, lower thirds, call-outs, or other graphical elements to enhance your project. You can create :doc:`template titles </titles_and_graphics/titles/title_template_titles>` with limited wildcard/placeholder functionality to be used for other titles in the same project, and create patterns from selected texts and shapes that can be applied across different title clips.
+Besides text elements, **Title Clips** can contain :doc:`rectangles </titles_and_graphics/titles/title_shapes>`, :doc:`circles </titles_and_graphics/titles/title_shapes>`, and :doc:`images </titles_and_graphics/titles/title_images>`. This is useful for creating complex titles, chevrons, lower thirds, call-outs, or other graphical elements to enhance your project. You can create :doc:`template titles </titles_and_graphics/titles/title_template_titles>` with limited wildcard/placeholder functionality to be used for other titles in the same project, and create :doc:`patterns </titles_and_graphics/titles/title_patterns>` from selected texts and shapes that can be applied across different title clips.
 
 A built-in :doc:`animation function </titles_and_graphics/graphics_and_animations/title_scrolling>` can be used to create scrolling text, for example for closing credits.
 
-You can also save any title for use in other projects as a title template that is then available from the :guilabel:`Template` drop-down list in the title editor. Title templates are also available from the KDE Store and can be installed directly from within the `the title clip app`_.
+You can also save any title for use in other projects as a title template that is then available from the :guilabel:`Template` drop-down list in the title editor. Title templates are also available from the KDE Store and can be installed directly from within the :ref:`Title Editor <title-editor>`.
 
 Title clips behave like any other video or image clips in the timeline, and you can apply any effect to them. In particular keyframes, motion tracking, and transform allow for simple yet interesting animations.
 
 Title clips by default have an alpha channel which makes compositing rather easy. Simply put a title clip on a track above a video or image, and texts and shapes of the title clip will overlay the clips on the tracks below. Of course, you can also use a :doc:`composition </compositing/compositions>` to create other effects.
 
+.. note::
+   The :doc:`Dynamic Text </effects_and_filters/video_effects/generate/dynamic_text>` effect can be used as a light version for text or title clips.
+
 
 .. _title-editor:
 
-The Title Clip App
-==================
+The Title Editor (aka Titler)
+=============================
 
-You create and edit title clips in the **Titler App**. When you select :guilabel:`Add Title Clip` or double-click an existing title clip in the :doc:`Project Bin </project_and_asset_management/project_bin>` or the :doc:`Timeline </user_interface/timeline>`, or right-click a title clip in the :doc:`Project Bin </project_and_asset_management/project_bin>` and select :guilabel:`Edit`, the **Titler App** is opened in a separate window.
+You create and edit title clips in the **Title Editor**, also lovingly referred to as the **Titler**. When you select :guilabel:`Add Title Clip` or double-click an existing title clip in the :doc:`Project Bin </project_and_asset_management/project_bin>` or the :doc:`Timeline </user_interface/timeline>`, or right-click a title clip in the :doc:`Project Bin </project_and_asset_management/project_bin>` and select :guilabel:`Edit`, the **Titler App** is opened in a separate window.
 
 You can size the window as usual but not maximize or minimize it. The focus stays on this window, and you cannot work, for example, on the timeline, or do other things with Kdenlive until you close that window.
 
@@ -62,6 +65,11 @@ The window's layout consists of several areas:
 
 The workspace shows three boxes marked in red indicating safe zones\ [1]_. The outermost box (bright red) shows the project dimensions. Any object outside that area will be shown only partially or not at all.
 The next smaller box (dark red) shows an area considered safe for action. The smallest box (dark red) shows an area considered the focus of the viewport and therefore safe for titles.
+
+
+.. .. versionadded:: 26.12 Ctrl+Z for undo
+
+You can use :kbd:`Ctrl+Z` to undo scene operations (such as adding/removing shapes, moving, aligning, resizing, and property changes) step-by-step.
 
 
 .. toctree:: 
@@ -84,6 +92,8 @@ You create a title clip using one of the following options:
 * Right-click an existing title clip, select :guilabel:`Duplicate clip`, and then double-click the newly created title clip (you may want to rename it first, though)
 
 Kdenlive opens the title editor with a blank workspace (canvas). From here you can start `adding objects <title-add_objects_>`_, open a saved title, or use a title template.
+
+Use :kbd:`Ctrl+Z` to undo changes (such as adding/removing shapes, moving, aligning, resizing, and property changes).
 
 Once you are done adding objects like texts, images, and shapes, click on :guilabel:`Create Title`. Kdenlive closes the window and adds a new title clip to the Project Bin. The name of the title clip is taken from the content of the text field that was created first. If needed, you can change the name of the title clip by double-clicking the name of the title clip in the Project Bin.
 
