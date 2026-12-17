@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Kdenlive Manual 25.12\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 02:27+0000\n"
+"POT-Creation-Date: 2026-12-16 02:40+0000\n"
 "PO-Revision-Date: 2026-04-23 01:30+0100\n"
 "Last-Translator: Gabriel Gazzán <gabcorreo@gmail.com>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -38,11 +38,51 @@ msgstr ""
 "tiempo, documentación, manual de usuario, editor de video, código abierto, "
 "libre, aprender, fácil"
 
-#: ../../effects_and_filters/subtitles.rst:32
+#: ../../effects_and_filters/subtitles.rst:0
+#, fuzzy
+#| msgid "**Menu**"
+msgid "Menu"
+msgstr "**Menú**"
+
+#: ../../effects_and_filters/subtitles.rst:0
+#, fuzzy
+#| msgid "**Keyboard**"
+msgid "Keyboard"
+msgstr "**Teclado**"
+
+#: ../../effects_and_filters/subtitles.rst:0
+#, fuzzy
+#| msgid "**Icon and Mouse**"
+msgid "Icon and Mouse"
+msgstr "**Ícono y ratón**"
+
+#: ../../effects_and_filters/subtitles.rst:0
+#, fuzzy
+#| msgid "**Import**"
+msgid "Import"
+msgstr "**Importación**"
+
+#: ../../effects_and_filters/subtitles.rst:0
+msgid "SRT"
+msgstr ""
+
+#: ../../effects_and_filters/subtitles.rst:0
+msgid "ASS"
+msgstr ""
+
+#: ../../effects_and_filters/subtitles.rst:0
+msgid "VTT"
+msgstr ""
+
+#: ../../effects_and_filters/subtitles.rst:0
+msgid "SBV"
+msgstr ""
+
+#: ../../effects_and_filters/subtitles.rst:40
 msgid "Subtitles"
 msgstr "Subtítulos"
 
-#: ../../effects_and_filters/subtitles.rst:36
+#: ../../effects_and_filters/subtitles.rst:44
 msgid ""
 "The subtitling tool allows you to add and edit subtitles directly in the "
 "timeline on a special subtitle track or by using the :ref:`subtitle-window`. "
@@ -55,7 +95,7 @@ msgstr ""
 "posible importar (**ASS**/**SRT**/**VTT**/**SBV**) y exportar (**ASS**/"
 "**SRT**) subtítulos."
 
-#: ../../effects_and_filters/subtitles.rst:40
+#: ../../effects_and_filters/subtitles.rst:48
 msgid ""
 "Kdenlive allows multiple subtitle files in the subtitle track (only one "
 "subtitle file loaded at a time). You can create, duplicate, and delete "
@@ -66,13 +106,18 @@ msgstr ""
 "duplicar y borrar archivos de subtítulos, así como sus componentes, mediante "
 "el :ref:`subtitle-manager`."
 
-#: ../../effects_and_filters/subtitles.rst:48
+#: ../../effects_and_filters/subtitles.rst:53
+#, fuzzy
+#| msgid ""
+#| "Kdenlive stores subtitles as .ass files, which means you might be "
+#| "interested in exploring some advanced ASS features. For more details, "
+#| "check out the `ASS File Format Guide <https://github.com/libass/libass/"
+#| "wiki/ASS-File-Format-Guide>`__ and `Aegisub's Documentation <https://"
+#| "aegisub.org/docs/latest/>`__."
 msgid ""
-"Kdenlive stores subtitles as .ass files, which means you might be interested "
-"in exploring some advanced ASS features. For more details, check out the "
-"`ASS File Format Guide <https://github.com/libass/libass/wiki/ASS-File-"
-"Format-Guide>`__ and `Aegisub's Documentation <https://aegisub.org/docs/"
-"latest/>`__."
+"Kdenlive stores subtitles as :file:`.ass` files, which means you might be "
+"interested in exploring some advanced ASS features. For more details, check "
+"out the |ass-ffg| and |aegisub|."
 msgstr ""
 "Kdenlive almacena los subtítulos en archivos de formato .ass, lo cual "
 "significa que podría ser útil explorar algunas de las características "
@@ -81,35 +126,27 @@ msgstr ""
 "y `la documentación de Aegisub <https://aegisub.org/docs/latest/>`__ (en "
 "inglés)."
 
-#: ../../effects_and_filters/subtitles.rst:51
+#: ../../effects_and_filters/subtitles.rst:57
 msgid "Add Subtitles"
 msgstr "Adición de subtítulos"
 
-#: ../../effects_and_filters/subtitles.rst:53
-msgid "**Menu**"
-msgstr "**Menú**"
+#: ../../effects_and_filters/subtitles.rst:59
+msgid "There are several ways to add subtitles to your timeline and video:"
+msgstr ""
 
-#: ../../effects_and_filters/subtitles.rst:55
+#: ../../effects_and_filters/subtitles.rst:61
 #, fuzzy
 #| msgid ":menuselection:`Project --> Subtitle --> Add Subtitle`"
-msgid ":menuselection:`Sequence --> Subtitles --> Add Subtitle`"
+msgid ":menuselection:`Sequence --> Subtitle --> Add Subtitle`"
 msgstr ":menuselection:`Secuencia --> Subtítulos --> Agregar subtítulo`"
 
-#: ../../effects_and_filters/subtitles.rst:57
-msgid "**Keyboard**"
-msgstr "**Teclado**"
-
-#: ../../effects_and_filters/subtitles.rst:59
+#: ../../effects_and_filters/subtitles.rst:63
 msgid ":kbd:`Shift + S` adds a subtitle."
 msgstr ""
 ":kbd:`Mayús + S` agrega un subtítulo a la pista de subtítulos de la línea de "
 "tiempo."
 
-#: ../../effects_and_filters/subtitles.rst:61
-msgid "**Icon and Mouse**"
-msgstr "**Ícono y ratón**"
-
-#: ../../effects_and_filters/subtitles.rst:63
+#: ../../effects_and_filters/subtitles.rst:65
 msgid ""
 "Click :guilabel:`Add Subtitle` icon in the :ref:`timeline_toolbar` to open "
 "the subtitle track in the timeline."
@@ -118,23 +155,19 @@ msgstr ""
 "en la :ref:`timeline_toolbar` para abrir la pista de subtítulos en la línea "
 "de tiempo."
 
-#: ../../effects_and_filters/subtitles.rst:64
+#: ../../effects_and_filters/subtitles.rst:66
 msgid "Double-click in the subtitle track to add a subtitle."
 msgstr ""
 "Hacer doble clic en la pista de subtítulos de la Línea de tiempo para "
 "agregar un nuevo subtítulo."
 
-#: ../../effects_and_filters/subtitles.rst:65
+#: ../../effects_and_filters/subtitles.rst:67
 msgid ""
 "Click :guilabel:`Add Subtitle` in the :ref:`timeline ruler <timeline_ruler>` "
 "context menu."
 msgstr ""
 "Hacer clic en la opción :guilabel:`Agregar subtítulo` del menú contextual de "
 "la :ref:`regla de tiempo <timeline_ruler>`."
-
-#: ../../effects_and_filters/subtitles.rst:67
-msgid "**Import**"
-msgstr "**Importación**"
 
 #: ../../effects_and_filters/subtitles.rst:69
 msgid ""
@@ -143,29 +176,35 @@ msgstr ""
 "Importar subtítulos usando la función de :ref:`importación de subtítulos "
 "<subtitle-import_export>`."
 
-#: ../../effects_and_filters/subtitles.rst:72
+#: ../../effects_and_filters/subtitles.rst:73
 msgid "Edit Subtitles"
 msgstr "Edición de subtítulos"
 
-#: ../../effects_and_filters/subtitles.rst:74
+#: ../../effects_and_filters/subtitles.rst:75
+#, fuzzy
+#| msgid ""
+#| "You can add or editing text either directly into the subtitle clip or in "
+#| "the subtitle window."
 msgid ""
-"You can add or editing text either directly into the subtitle clip or in the "
+"You can add or edit text either directly into the subtitle clip or in the "
 "subtitle window."
 msgstr ""
 "Será posible agregar o editar texto, tanto de forma directa en el clip de "
 "subtítulo, como en el panel de subtítulos."
 
-#: ../../effects_and_filters/subtitles.rst:82
-msgid "Split subtitle after first line"
+#: ../../effects_and_filters/subtitles.rst:81
+#, fuzzy
+#| msgid "Split subtitle after first line"
+msgid "Split Subtitle After First Line"
 msgstr "División de un subtítulo después de la primera línea"
 
-#: ../../effects_and_filters/subtitles.rst:85
+#: ../../effects_and_filters/subtitles.rst:84
 msgid "Use the escaped character `\\\\N` to insert a new line in the subtitle."
 msgstr ""
 "Usar el caracter de escape `\\\\N` para insertar una nueva línea en el "
 "subtítulo."
 
-#: ../../effects_and_filters/subtitles.rst:89
+#: ../../effects_and_filters/subtitles.rst:88
 msgid ""
 "With this feature, you can cut the selected subtitle with the Razor Tool "
 "after the first line of the current track position. The first line becomes "
@@ -179,7 +218,7 @@ msgstr ""
 "contendrá el resto del subtítulo original. El clip de subtítulo de la "
 "izquierda quedará seleccionado, luego de la operación."
 
-#: ../../effects_and_filters/subtitles.rst:96
+#: ../../effects_and_filters/subtitles.rst:95
 msgid ""
 "To enable this feature go to :menuselection:`Menu --> Settings --> Configure "
 "Kdenlive -->` :doc:`Tools </getting_started/configure_kdenlive/"
@@ -190,11 +229,11 @@ msgstr ""
 "configure_kdenlive/configuration_tools>` y cambiar la opción a :guilabel:"
 "`Dividir después de la primera línea`"
 
-#: ../../effects_and_filters/subtitles.rst:101
+#: ../../effects_and_filters/subtitles.rst:100
 msgid "Subtitle split with Razor-Tool"
 msgstr "División de un subtítulo con la herramienta Cortar"
 
-#: ../../effects_and_filters/subtitles.rst:103
+#: ../../effects_and_filters/subtitles.rst:102
 msgid ""
 "Select the subtitle in the timeline that contains two lines. Click on the "
 "subtitle with the Razor-Tool :kbd:`X`."
@@ -202,11 +241,11 @@ msgstr ""
 "Seleccionar el subtítulo que contenga dos líneas en la Línea de tiempo. "
 "Hacer clic sobre él con la herramienta Cortar (:kbd:`X`)."
 
-#: ../../effects_and_filters/subtitles.rst:108
+#: ../../effects_and_filters/subtitles.rst:107
 msgid "Subtitle after you have split it with the Razor-Tool"
 msgstr "El subtítulo luego de haber sido cortado con la herramienta Cortar"
 
-#: ../../effects_and_filters/subtitles.rst:110
+#: ../../effects_and_filters/subtitles.rst:109
 msgid ""
 "This makes it easier to split up subtitles, where you have a transcription "
 "with one subtitle per line. This comes from a couple of situations:"
@@ -215,11 +254,11 @@ msgstr ""
 "transcripción con un solo subtítulo por línea. Esta necesidad puede "
 "originarse en un par de situaciones:"
 
-#: ../../effects_and_filters/subtitles.rst:112
+#: ../../effects_and_filters/subtitles.rst:111
 msgid "You have put the audio through an external transcription service"
 msgstr "Se ha procesado el audio mediante un servicio de transcripción externo"
 
-#: ../../effects_and_filters/subtitles.rst:114
+#: ../../effects_and_filters/subtitles.rst:113
 msgid "You are adding subtitles to a song that you have the lyrics for"
 msgstr ""
 "Se están agregando subtítulos a una canción, de la cual se tiene su letra"
@@ -237,9 +276,13 @@ msgstr ""
 "según se necesite."
 
 #: ../../effects_and_filters/subtitles.rst:121
+#, fuzzy
+#| msgid ""
+#| "Set subtitle in/out can be achieved with the same shortcut as to set clip "
+#| "in/out (left/right parenthesis shortcut)."
 msgid ""
 "Set subtitle in/out can be achieved with the same shortcut as to set clip in/"
-"out (left/right parenthesis shortcut)."
+"out (:kbd:`(` and :kbd:`)` shortcuts)."
 msgstr ""
 "La definición de los puntos de entrada/salida de un subtítulo podrá "
 "realizarse mediante los mismos atajos que con cualquier otro clip "
@@ -273,18 +316,20 @@ msgstr ""
 "Adicionalmente, será posible editar de forma directa el estilo asignado "
 "usando el botón *Editar estilo de subtítulo* en el :ref:`subtitle-window`."
 
-#: ../../effects_and_filters/subtitles.rst:136
-msgid "Create a style"
+#: ../../effects_and_filters/subtitles.rst:137
+#, fuzzy
+#| msgid "Create a style"
+msgid "Create a Style"
 msgstr "Creación de un estilo"
 
-#: ../../effects_and_filters/subtitles.rst:138
+#: ../../effects_and_filters/subtitles.rst:139
 msgid ""
 "Subtitle styles can be created either within each subtitle file or globally."
 msgstr ""
 "Los estilos de subtítulos podrán ser creados tanto dentro de cada subtítulo "
 "como de forma global."
 
-#: ../../effects_and_filters/subtitles.rst:140
+#: ../../effects_and_filters/subtitles.rst:141
 msgid ""
 "Choose a subtitle file or the global space from the sidebar as the location "
 "for the new style."
@@ -292,21 +337,23 @@ msgstr ""
 "Escoger un archivo de subtítulo o el espacio global desde la barra lateral "
 "de la izquierda, como ubicación para el nuevo estilo."
 
-#: ../../effects_and_filters/subtitles.rst:142
+#: ../../effects_and_filters/subtitles.rst:143
 msgid "Click :guilabel:`+ Add Style` in the :ref:`subtitle-manager`."
 msgstr ""
 "Hacer clic en el botón :guilabel:`+ Nuevo estilo` en el :ref:`subtitle-"
 "manager`."
 
-#: ../../effects_and_filters/subtitles.rst:144
+#: ../../effects_and_filters/subtitles.rst:145
 msgid "Enter the properties in the :ref:`subtitle-style-editor`."
 msgstr "Introducir las propiedades en el :ref:`subtitle-style-editor`."
 
-#: ../../effects_and_filters/subtitles.rst:147
-msgid "Move/Copy a style"
+#: ../../effects_and_filters/subtitles.rst:149
+#, fuzzy
+#| msgid "Move/Copy a style"
+msgid "Move or Copy a Style"
 msgstr "Mover y copiar estilos"
 
-#: ../../effects_and_filters/subtitles.rst:151
+#: ../../effects_and_filters/subtitles.rst:153
 msgid ""
 "In the style section of the :ref:`subtitle-manager`, drag a style to the "
 "desired item in the sidebar to move or copy it."
@@ -315,16 +362,18 @@ msgstr ""
 "hacia la categoría deseada de la lista de la izquierda, para moverlo o "
 "copiarlo allí ."
 
-#: ../../effects_and_filters/subtitles.rst:154
+#: ../../effects_and_filters/subtitles.rst:156
 msgid "You cannot move or delete the style **Default**."
 msgstr ""
 "No será posible mover o borrar el estilo **Default** (el predeterminado)."
 
-#: ../../effects_and_filters/subtitles.rst:157
-msgid "Assign a style to a subtitle"
+#: ../../effects_and_filters/subtitles.rst:160
+#, fuzzy
+#| msgid "Assign a style to a subtitle"
+msgid "Assign a Style to a Subtitle"
 msgstr "Asignación de un estilo a un subtítulo"
 
-#: ../../effects_and_filters/subtitles.rst:159
+#: ../../effects_and_filters/subtitles.rst:162
 msgid ""
 "You can assign a style to the subtitle you are currently editing using the :"
 "guilabel:`Style` combobox in the :ref:`subtitle-window`. This style will be "
@@ -334,11 +383,13 @@ msgstr ""
 "menú desplegable :guilabel:`Estilo` en el :ref:`subtitle-window`. Este "
 "estilo será aplicado a **todo el subtítulo**."
 
-#: ../../effects_and_filters/subtitles.rst:162
-msgid "Override style with tags"
+#: ../../effects_and_filters/subtitles.rst:166
+#, fuzzy
+#| msgid "Override style with tags"
+msgid "Override Style With Tags"
 msgstr "Redefinición del estilo mediante etiquetas"
 
-#: ../../effects_and_filters/subtitles.rst:164
+#: ../../effects_and_filters/subtitles.rst:168
 msgid ""
 "Kdenlive supports using ASS override tags to style **specific parts of the "
 "subtitle text**."
@@ -346,7 +397,7 @@ msgstr ""
 "Kdenlive soporta el uso de etiquetas de redefinición de ASS para modificar "
 "el estilo de **partes específicas del texto de un subtítulo**."
 
-#: ../../effects_and_filters/subtitles.rst:169
+#: ../../effects_and_filters/subtitles.rst:173
 msgid ""
 "A **highlighter** renders different parts of the tags in distinct styles, "
 "making them more distinguishable."
@@ -354,7 +405,7 @@ msgstr ""
 "Se usará un **resaltado** que mostrará las etiquetas en forma distinta, "
 "haciéndolas más distinguibles."
 
-#: ../../effects_and_filters/subtitles.rst:171
+#: ../../effects_and_filters/subtitles.rst:175
 msgid ""
 "An **auto-completer** automatically lists all valid presets as you start "
 "typing a tag name."
@@ -363,7 +414,7 @@ msgstr ""
 "desplegable de **auto-completado** listará los preajustes de etiqueta "
 "válidos."
 
-#: ../../effects_and_filters/subtitles.rst:173
+#: ../../effects_and_filters/subtitles.rst:177
 msgid ""
 "The buttons above the text editor will automatically add or edit tags when "
 "pressed."
@@ -371,7 +422,7 @@ msgstr ""
 "Los botones de la parte superior del editor de texto permitirán agregar o "
 "editar las etiquetas de forma automática, cuando sean presionados."
 
-#: ../../effects_and_filters/subtitles.rst:175
+#: ../../effects_and_filters/subtitles.rst:179
 msgid ""
 "Tags like \"Set Position,\" which affect the entire subtitle text, will be "
 "added **at the beginning of the subtitle text**."
@@ -379,7 +430,7 @@ msgstr ""
 "Las etiquetas como *Establecer posición*, que afectan a todo el texto de un "
 "subtítulo, serán agregadas siempre **al comienzo del subtítulo**."
 
-#: ../../effects_and_filters/subtitles.rst:177
+#: ../../effects_and_filters/subtitles.rst:181
 msgid ""
 "Tags like \"Toggle Bold,\" which affect only the text following them, will "
 "either be added **at the current cursor position** or **wrap the selected "
@@ -390,7 +441,7 @@ msgstr ""
 "texto**, como **encerrando a todo el texto seleccionado** (en caso de que "
 "hubiera una selección al momento de presionar el botón)."
 
-#: ../../effects_and_filters/subtitles.rst:179
+#: ../../effects_and_filters/subtitles.rst:183
 msgid ""
 "Additionally, you can use '\\\\r<style>' to reset the style of the subtitle "
 "after the tag."
@@ -398,11 +449,11 @@ msgstr ""
 "Adicionalmente, será posible usar la etiqueta '\\\\r<estilo>' para "
 "restablecer el estilo del subtítulo a la derecha de la etiqueta."
 
-#: ../../effects_and_filters/subtitles.rst:184
+#: ../../effects_and_filters/subtitles.rst:189
 msgid "Multi-layer Subtitling"
 msgstr "Subtitulado con múltiples capas"
 
-#: ../../effects_and_filters/subtitles.rst:186
+#: ../../effects_and_filters/subtitles.rst:191
 msgid ""
 "Kdenlive supports multiple subtitle layers. You can create, duplicate, and "
 "delete subtitle layers using the :guilabel:`Layer` tab in :ref:`subtitle-"
@@ -412,7 +463,7 @@ msgstr ""
 "y borrar capas de subtítulos mediante la pestaña :guilabel:`Capas y "
 "contenido` en el :ref:`subtitle-manager`."
 
-#: ../../effects_and_filters/subtitles.rst:190
+#: ../../effects_and_filters/subtitles.rst:195
 msgid ""
 "A new subtitle layer can also be created by :kbd:`Shift+drag` an existing "
 "subtitle down beyond the bottom of the subtitle track or by adjusting the "
@@ -422,7 +473,7 @@ msgstr ""
 "subtítulo existente con :kbd:`Mayús` pulsado, más allá de la pista inferior "
 "o ajustando el indicador de capa en el :ref:`subtitle-window`."
 
-#: ../../effects_and_filters/subtitles.rst:194
+#: ../../effects_and_filters/subtitles.rst:199
 msgid ""
 "Subtitles with a lower Layer value are placed behind those with a higher "
 "value."
@@ -430,11 +481,13 @@ msgstr ""
 "Los subtítulos que se encuentren en capas con un valor más bajo serán "
 "colocados detrás de aquellos en capas con un valor más alto."
 
-#: ../../effects_and_filters/subtitles.rst:197
-msgid "Set the layer of a subtitle"
+#: ../../effects_and_filters/subtitles.rst:203
+#, fuzzy
+#| msgid "Set the layer of a subtitle"
+msgid "Set the Layer of a Subtitle"
 msgstr "Definición de la capa de un subtítulo"
 
-#: ../../effects_and_filters/subtitles.rst:199
+#: ../../effects_and_filters/subtitles.rst:205
 msgid ""
 "When you create a new subtitle by double-clicking on the timeline, the "
 "subtitle will be placed on the layer under your cursor."
@@ -442,7 +495,7 @@ msgstr ""
 "Al crear un nuevo subtítulo, haciendo doble clic en la Línea de tiempo, el "
 "subtítulo será colocado en la capa bajo el puntero del ratón."
 
-#: ../../effects_and_filters/subtitles.rst:201
+#: ../../effects_and_filters/subtitles.rst:207
 msgid ""
 "You can change a subtitle's layer value using the :guilabel:`Layer` "
 "indicator in the :ref:`subtitle-window`, or you can simply drag and drop the "
@@ -452,7 +505,7 @@ msgstr ""
 "de :guilabel:`Capa` en el :ref:`subtitle-window` o podrá simplemente "
 "arrastrarse el clip de una capa a otra en la Línea de tiempo."
 
-#: ../../effects_and_filters/subtitles.rst:205
+#: ../../effects_and_filters/subtitles.rst:211
 msgid ""
 "If you set the layer value higher than the current maximum, Kdenlive will "
 "automatically add a new layer."
@@ -460,11 +513,13 @@ msgstr ""
 "En caso de que se estableciera un valor de capa mayor que el número de capas "
 "actual, Kdenlive agregará automáticamente una nueva capa."
 
-#: ../../effects_and_filters/subtitles.rst:208
-msgid "Copy/Move layer between files"
+#: ../../effects_and_filters/subtitles.rst:215
+#, fuzzy
+#| msgid "Copy/Move layer between files"
+msgid "Copy/Move Layer Between Files"
 msgstr "Copiar/mover capas entre archivos"
 
-#: ../../effects_and_filters/subtitles.rst:210
+#: ../../effects_and_filters/subtitles.rst:217
 msgid ""
 "You can copy and move layers between different subtitle files using the :ref:"
 "`subtitle-manager`."
@@ -472,7 +527,7 @@ msgstr ""
 "Será posible copiar y mover capas entre distintos archivos de subtítulos, "
 "usando el :ref:`subtitle-manager`."
 
-#: ../../effects_and_filters/subtitles.rst:212
+#: ../../effects_and_filters/subtitles.rst:219
 msgid ""
 "In the :guilabel:`Layer` tab, Simply drag a layer to the desired file in the "
 "sidebar. All events within the layer will be copied or moved to the new "
@@ -482,11 +537,13 @@ msgstr ""
 "hacia el archivo deseado en la barra lateral de la izquierda. Todos los "
 "eventos dentro de esa capa serán copiados o movidos a la nueva ubicación."
 
-#: ../../effects_and_filters/subtitles.rst:217
-msgid "Default style of layer"
+#: ../../effects_and_filters/subtitles.rst:225
+#, fuzzy
+#| msgid "Default style of layer"
+msgid "Default Style of a Layer"
 msgstr "Estilo predeterminado de una capa"
 
-#: ../../effects_and_filters/subtitles.rst:219
+#: ../../effects_and_filters/subtitles.rst:227
 msgid ""
 "You can assign each subtitle layer a default style. Any new subtitles "
 "created on that layer will automatically be assigned this style."
@@ -494,7 +551,7 @@ msgstr ""
 "Será posible definir un estilo predeterminado para cada capa. Asignándose "
 "ese estilo a cualquier nuevo subtítulo creado en esa capa."
 
-#: ../../effects_and_filters/subtitles.rst:221
+#: ../../effects_and_filters/subtitles.rst:229
 msgid ""
 "To set this, go to the :guilabel:`Layer` tab in the :ref:`subtitle-manager`. "
 "Click the :guilabel:`Style` column of a layer item and select the desired "
@@ -505,7 +562,7 @@ msgstr ""
 "`Estilo` de un elemento de una capa y seleccionar el estilo deseado desde el "
 "menú desplegable."
 
-#: ../../effects_and_filters/subtitles.rst:223
+#: ../../effects_and_filters/subtitles.rst:231
 msgid ""
 "This feature is particularly useful when working with multiple speakers in a "
 "subtitle file, as it allows each speaker to have a distinct style "
@@ -515,40 +572,86 @@ msgstr ""
 "subtítulos con varios interlocutores, dado que permitirá lograr sin esfuerzo "
 "que cada uno de ellos tenga un estilo distintivo."
 
-#: ../../effects_and_filters/subtitles.rst:231
+#: ../../effects_and_filters/subtitles.rst:240
 #, fuzzy
 #| msgid "Subtitles"
 msgid "MKV Subtitles"
 msgstr "Subtítulos"
 
-#: ../../effects_and_filters/subtitles.rst:233
+#: ../../effects_and_filters/subtitles.rst:242
 msgid ""
-"When loading an MKV file you see in the tab :guilabel:`Clip Properties` how "
-"many :guilabel:`Subtitle Streams` are available in that file."
+"The Matroska container format (MKV) is the only format than can have "
+"embedded subtitles. When loading an MKV file you see in the tab :guilabel:"
+"`Clip Properties` how many :guilabel:`Subtitle Streams` are available in "
+"that file."
 msgstr ""
 
-#: ../../effects_and_filters/subtitles.rst:239
+#: ../../effects_and_filters/subtitles.rst:244
+msgid ""
+"When exporting your video using the MKV container format you have the option "
+"to embed the subtitle tracks rather than burning them in. All other "
+"container formats, such as MP4 or Webm or MOV, will have burned-in "
+"subtitles. See the section :ref:`render-more_options_other_options` in the :"
+"doc:`/exporting/render` chapter."
+msgstr ""
+
+#: ../../effects_and_filters/subtitles.rst:250
 msgid "Import and Export Subtitles"
 msgstr "Importación y exportación de subtítulos"
 
-#: ../../effects_and_filters/subtitles.rst:245
-msgid ""
-"Importing **SRT**, **ASS**, **VTT** and **SBV** subtitle file: :"
-"menuselection:`Menu --> Sequence --> Subtitles --> Import Subtitle File`"
+#: ../../effects_and_filters/subtitles.rst:254
+msgid "Kdenlive can import the following subtitle file formats:"
 msgstr ""
-"Para importar archivos de subtítulos en formatos **SRT**, **ASS**, **VTT** y "
-"**SBV**: :menuselection:`Secuencia --> Subtítulos --> Importar archivo de "
-"subtítulos…`"
 
-#: ../../effects_and_filters/subtitles.rst:247
+#: ../../effects_and_filters/subtitles.rst:256
 msgid ""
-"Exporting **ASS** or **SRT** subtitles: :menuselection:`Menu --> Sequence --"
-"> Subtitles --> Export Subtitle File`"
+"The global standard for general-purpose videos, social media, and online "
+"players."
+msgstr ""
+
+#: ../../effects_and_filters/subtitles.rst:258
+msgid ""
+"Advanced SubStation Alpha, widely preferred in the anime community and "
+"custom media player environments (like Plex) for complex typesetting and "
+"karaoke effects."
+msgstr ""
+
+#: ../../effects_and_filters/subtitles.rst:260
+msgid ""
+"An HTML5-compliant standard used for web video players and HLS streaming, "
+"supporting styling and positioning."
+msgstr ""
+
+#: ../../effects_and_filters/subtitles.rst:262
+msgid ""
+"Plain-text subtitle and closed-caption format primarily associated with "
+"YouTube Studio. SBV does not support font styling, colors, or positioning "
+"tags."
+msgstr ""
+
+#: ../../effects_and_filters/subtitles.rst:264
+msgid "Kdenlive can export only **SRT** and **ASS** formats."
+msgstr ""
+
+#: ../../effects_and_filters/subtitles.rst:267
+#, fuzzy
+#| msgid "**Import**"
+msgid "Importing"
+msgstr "**Importación**"
+
+#: ../../effects_and_filters/subtitles.rst:269
+#, fuzzy
+#| msgid ""
+#| "Exporting **ASS** or **SRT** subtitles: :menuselection:`Menu --> Sequence "
+#| "--> Subtitles --> Export Subtitle File`"
+msgid ""
+"To import a subtitle file use :menuselection:`Menu --> Sequence --> "
+"Subtitles --> Import Subtitle File`"
 msgstr ""
 "Para exportar archivos de subtítulos en formatos **ASS** y **SRT**: :"
 "menuselection:`Secuencia --> Subtítulos --> Exportar archivo de subtítulos…`"
 
-#: ../../effects_and_filters/subtitles.rst:254
+#: ../../effects_and_filters/subtitles.rst:277
 msgid ""
 ":guilabel:`Encoding`: Allow overriding of detected codecs through a list of "
 "available codecs, and show a preview to make choice easier."
@@ -557,22 +660,62 @@ msgstr ""
 "detectada mediante una lista de codificaciones disponibles y mostrar una "
 "previsualización para ayudar en la elección de una codificación apropiada."
 
-#: ../../effects_and_filters/subtitles.rst:258
+#: ../../effects_and_filters/subtitles.rst:279
+msgid ""
+":guilabel:`Import at timeline cursor position`: The subtitles will be added "
+"to the timeline at the playhead position. Otherwise, the subtitles will be "
+"added at the beginning of the timeline (@ 00:00:00:00)"
+msgstr ""
+
+#: ../../effects_and_filters/subtitles.rst:281
+msgid ""
+":guilabel:`Transform framerate`: Allows you to change the framerate in case "
+"the subtitle file was created for a different one."
+msgstr ""
+
+#: ../../effects_and_filters/subtitles.rst:285
+#, fuzzy
+#| msgid ""
+#| ":guilabel:`Create New Subtitle Track`: Importing an :file:`.srt` file in "
+#| "the project, you can create a new subtitle track (an entry in the "
+#| "subtitles combo list) instead of overwriting the current subtitle track."
 msgid ""
 ":guilabel:`Create New Subtitle Track`: Importing an :file:`.srt` file in the "
-"project, you can create a new subtitle track (an entry in the subtitles "
-"combo list) instead of overwriting the current subtitle track."
+"project, you can create a new subtitle track. Otherwise, the current "
+"subtitle track will be overwritten."
 msgstr ""
 ":guilabel:`Crear nueva pista de subtítulos`: Al importar un archivo :file:`."
 "srt` en el proyecto, será posible crear una nueva pista de subtítulos (una "
 "entrada en el menú desplegable de subtítulos) en vez de sobrescribir la "
 "pista actual de subtítulos."
 
-#: ../../effects_and_filters/subtitles.rst:263
+#: ../../effects_and_filters/subtitles.rst:288
+msgid "Exporting"
+msgstr ""
+
+#: ../../effects_and_filters/subtitles.rst:290
+#, fuzzy
+#| msgid ""
+#| "Exporting **ASS** or **SRT** subtitles: :menuselection:`Menu --> Sequence "
+#| "--> Subtitles --> Export Subtitle File`"
+msgid ""
+"To export subtitles as a file use :menuselection:`Menu --> Sequence --> "
+"Subtitles --> Export Subtitle File`"
+msgstr ""
+"Para exportar archivos de subtítulos en formatos **ASS** y **SRT**: :"
+"menuselection:`Secuencia --> Subtítulos --> Exportar archivo de subtítulos…`"
+
+#: ../../effects_and_filters/subtitles.rst:292
+msgid ""
+"If there are no subtitle tracks or no subtitles in any subtitle tracks, a "
+"warning message will be displayed in the status bar."
+msgstr ""
+
+#: ../../effects_and_filters/subtitles.rst:303
 msgid "Subtitle Window"
 msgstr "Panel Subtítulos"
 
-#: ../../effects_and_filters/subtitles.rst:265
+#: ../../effects_and_filters/subtitles.rst:305
 msgid ""
 "The subtitles window allows easier editing and also makes it possible to "
 "easily navigate between subtitles with the :guilabel:`<` and :guilabel:`>` "
@@ -582,19 +725,19 @@ msgstr ""
 "la navegación entre los distintos subtítulos, mediante los botones :guilabel:"
 "`<` y :guilabel:`>`"
 
-#: ../../effects_and_filters/subtitles.rst:269
+#: ../../effects_and_filters/subtitles.rst:309
 msgid "Subtitle window"
 msgstr "El panel Subtítulos"
 
-#: ../../effects_and_filters/subtitles.rst:271
+#: ../../effects_and_filters/subtitles.rst:311
 msgid "**Add subtitles** with the :guilabel:`+` button"
 msgstr "**Agregar subtitulos** mediante el botón :guilabel:`+`"
 
-#: ../../effects_and_filters/subtitles.rst:273
+#: ../../effects_and_filters/subtitles.rst:313
 msgid "**Cut subtitles** with the scissors button"
 msgstr "**Dividir subtítulos** mediante el botón con el ícono de tijeras"
 
-#: ../../effects_and_filters/subtitles.rst:275
+#: ../../effects_and_filters/subtitles.rst:315
 msgid ""
 "Let's say your subtitle text is too long and you want to make it two "
 "different subtitles. Put the cursor in the text widget where you want to cut "
@@ -607,15 +750,19 @@ msgstr ""
 "presionar el botón de las tijeras. El texto será dividido en dos subtítulos "
 "diferentes."
 
-#: ../../effects_and_filters/subtitles.rst:278
+#: ../../effects_and_filters/subtitles.rst:318
+#, fuzzy
+#| msgid ""
+#| "The scissors only works when the playhead is positioned over the subtitle "
+#| "itself."
 msgid ""
-"The scissors only works when the playhead is positioned over the subtitle "
+"The scissors only work when the playhead is positioned over the subtitle "
 "itself."
 msgstr ""
 "Las tijeras solo funcionarán cuando el Cursor de tiempo de la Línea de "
 "tiempo se encuentre posicionado sobre el clip de subtítulo."
 
-#: ../../effects_and_filters/subtitles.rst:280
+#: ../../effects_and_filters/subtitles.rst:320
 msgid ""
 "**Apply changes** by clicking the check-mark button, or by pressing :kbd:"
 "`Enter`"
@@ -623,44 +770,53 @@ msgstr ""
 "**Aplicar los cambios** haciendo clic sobre el botón con el ícono de "
 "verificación o pulsando la tecla :kbd:`Intro`"
 
-#: ../../effects_and_filters/subtitles.rst:285
-msgid "Character count and zoom"
+#: ../../effects_and_filters/subtitles.rst:326
+#, fuzzy
+#| msgid "Character count and zoom"
+msgid "Character Count and Zoom"
 msgstr "Cantidad de caracteres y ampliación"
 
-#: ../../effects_and_filters/subtitles.rst:291
+#: ../../effects_and_filters/subtitles.rst:332
 msgid ":guilabel:`Character`: Character number at cursor position"
 msgstr ""
 ":guilabel:`Cursor`: Muestra el caracter en el que se encuentra el cursor de "
 "texto"
 
-#: ../../effects_and_filters/subtitles.rst:293
+#: ../../effects_and_filters/subtitles.rst:334
 msgid ":guilabel:`Total`: Total number of Character"
 msgstr ""
 ":guilabel:`total`: Muestra la cantidad total de caracteres del subtítulo"
 
-#: ../../effects_and_filters/subtitles.rst:295
+#: ../../effects_and_filters/subtitles.rst:336
 msgid ":guilabel:`Zoom in`: Zoom into the edit window"
 msgstr ""
 ":guilabel:`Aumentar tamaño tipografía del editor`: Permite aumentar el "
 "tamaño de la letra usada en el editor"
 
-#: ../../effects_and_filters/subtitles.rst:297
+#: ../../effects_and_filters/subtitles.rst:338
 msgid ":guilabel:`Zoom out`: Zoom out of the edit window"
 msgstr ""
 ":guilabel:`Disminuir tamaño tipografía del editor`: Permite disminuir el "
 "tamaño de la letra usada en el editor"
 
-#: ../../effects_and_filters/subtitles.rst:299
+#: ../../effects_and_filters/subtitles.rst:340
 msgid ":kbd:`Alt+Arrow`: jumps from subtitle to subtitle."
 msgstr ":kbd:`Alt+flechas` permite saltar de un subtítulo a otro."
 
-#: ../../effects_and_filters/subtitles.rst:302
-msgid "Spell check"
+#: ../../effects_and_filters/subtitles.rst:346
+#, fuzzy
+#| msgid "Spell check"
+msgid "Spell Check"
 msgstr "Comprobación ortográfica"
 
-#: ../../effects_and_filters/subtitles.rst:306
+#: ../../effects_and_filters/subtitles.rst:355
+#, fuzzy
+#| msgid ""
+#| "A spell check for subtitle is integrated and shows incorrect words by a "
+#| "red wiggly line. Right-click on the word and you get a list of possible "
+#| "words you can then choose by clicking on it."
 msgid ""
-"A spell check for subtitle is integrated and shows incorrect words by a red "
+"A spell check for subtitles is integrated and shows incorrect words by a red "
 "wiggly line. Right-click on the word and you get a list of possible words "
 "you can then choose by clicking on it."
 msgstr ""
@@ -670,7 +826,7 @@ msgstr ""
 "los posibles sustitutos para esa palabra, que podrán ser elegidos haciendo "
 "clic sobre uno de ellos."
 
-#: ../../effects_and_filters/subtitles.rst:308
+#: ../../effects_and_filters/subtitles.rst:365
 msgid ""
 "To enable spell check, right-click the subtitle text widget in the :ref:"
 "`subtitle-window` and check the :guilabel:`Auto Spell Check` option."
@@ -679,7 +835,7 @@ msgstr ""
 "texto del subtítulo en el :ref:`subtitle-window` y activar la opción :"
 "guilabel:`Corrector ortográfico automático`."
 
-#: ../../effects_and_filters/subtitles.rst:311
+#: ../../effects_and_filters/subtitles.rst:371
 msgid ""
 "Please note that this feature conflicts with the ASS tag highlighter. To re-"
 "enable the highlighter, uncheck the :guilabel:`Auto Spell Check` option."
@@ -688,11 +844,13 @@ msgstr ""
 "etiquetas de resaltado ASS. Para volver a habilitar el resaltado, desactivar "
 "la opción :guilabel:`Corrector ortográfico automático`."
 
-#: ../../effects_and_filters/subtitles.rst:319
-msgid "Simple editor"
+#: ../../effects_and_filters/subtitles.rst:375
+#, fuzzy
+#| msgid "Simple editor"
+msgid "Simple Editor"
 msgstr "Editor simple"
 
-#: ../../effects_and_filters/subtitles.rst:321
+#: ../../effects_and_filters/subtitles.rst:377
 msgid ""
 "A simple text editor that syncs with the normal editor, hides ASS override "
 "tag blocks, and translates '\\N' into a new line."
@@ -701,10 +859,15 @@ msgstr ""
 "normal, ocultará los bloques de etiquetas de redefinición ASS y transformará "
 "los caracteres de escape '\\N' en nuevas líneas."
 
-#: ../../effects_and_filters/subtitles.rst:324
+#: ../../effects_and_filters/subtitles.rst:380
+#, fuzzy
+#| msgid ""
+#| "Due to the complexities of ASS tag rules, style editing in the Simple "
+#| "Editor can sometimes behave unpredictably. So it's best suited for "
+#| "simpler use cases before or after editing styles."
 msgid ""
 "Due to the complexities of ASS tag rules, style editing in the Simple Editor "
-"can sometimes behave unpredictably. So it's best suited for simpler use "
+"can sometimes behave unpredictably. So it is best suited for simpler use "
 "cases before or after editing styles."
 msgstr ""
 "Debido a las complejidades de las reglas de etiquetado ASS, la edición de "
@@ -712,38 +875,38 @@ msgstr ""
 "Por esto, es más apropiado para casos de uso sencillos, antes o después de "
 "la edición de estilos."
 
-#: ../../effects_and_filters/subtitles.rst:327
+#: ../../effects_and_filters/subtitles.rst:384
 msgid "Scrolling"
 msgstr "Desplazamiento"
 
-#: ../../effects_and_filters/subtitles.rst:329
+#: ../../effects_and_filters/subtitles.rst:386
 msgid "You can configure subtitle scrolling using the following options:"
 msgstr ""
 "Será posible configurar el desplazamiento de los subtítulos, usando las "
 "siguientes opciones:"
 
-#: ../../effects_and_filters/subtitles.rst:331
+#: ../../effects_and_filters/subtitles.rst:388
 msgid ":menuselection:`Subtitle Window --> More Options --> Scroll`"
 msgstr ""
 ":menuselection:`panel Subtítulos --> Opciones adicionales --> Desplazar`"
 
-#: ../../effects_and_filters/subtitles.rst:335
+#: ../../effects_and_filters/subtitles.rst:392
 msgid "Check the :guilabel:`Scrolling` checkbox to enable scrolling."
 msgstr ""
 "Activar la opción :guilabel:`Desplazar` para habilitar el desplazamiento."
 
-#: ../../effects_and_filters/subtitles.rst:337
+#: ../../effects_and_filters/subtitles.rst:394
 msgid "Use the :guilabel:`Direction` combobox to set the scrolling direction."
 msgstr ""
 "Usar el menú desplegable de :guilabel:`Dirección` para establecer la "
 "dirección del desplazamiento."
 
-#: ../../effects_and_filters/subtitles.rst:339
+#: ../../effects_and_filters/subtitles.rst:396
 msgid "Adjust the speed by changing the value of :guilabel:`Speed`."
 msgstr ""
 "Ajustar la velocidad, cambiando el valor de la opción :guilabel:`Velocidad`."
 
-#: ../../effects_and_filters/subtitles.rst:341
+#: ../../effects_and_filters/subtitles.rst:398
 msgid ""
 "**For vertical scrolling only**, set the :guilabel:`Upper Bound` and :"
 "guilabel:`Lower Bound` values to clip the text at the top and bottom of the "
@@ -753,13 +916,19 @@ msgstr ""
 "guilabel:`Límite superior` y :guilabel:`Límite inferior` para recortar el "
 "texto en la parte de arriba y abajo de la pantalla."
 
-#: ../../effects_and_filters/subtitles.rst:346
+#: ../../effects_and_filters/subtitles.rst:404
 msgid "Subtitle Manager"
 msgstr "Administrador de subtítulos"
 
-#: ../../effects_and_filters/subtitles.rst:350
+#: ../../effects_and_filters/subtitles.rst:408
+#, fuzzy
+#| msgid ""
+#| "You can create, duplicate, and delete subtitle files and manage its "
+#| "components with the subtitle manager: :menuselection:`Menu --> Sequence --"
+#| "> Subtitles --> Manage Subtitles` or on the timeline as drop-down menu in "
+#| "the subtitle track."
 msgid ""
-"You can create, duplicate, and delete subtitle files and manage its "
+"You can create, duplicate, and delete subtitle files and manage their "
 "components with the subtitle manager: :menuselection:`Menu --> Sequence --> "
 "Subtitles --> Manage Subtitles` or on the timeline as drop-down menu in the "
 "subtitle track."
@@ -769,17 +938,17 @@ msgstr ""
 "menuselection:`Secuencia --> Subtítulos --> Administrar subtítulos…` o en la "
 "Línea de tiempo, como un menú desplegable en la pista de subtítulos."
 
-#: ../../effects_and_filters/subtitles.rst:355
+#: ../../effects_and_filters/subtitles.rst:413
 msgid "Open the subtitle manager from the drop down menu"
 msgstr ""
 "Abriendo el administrador de subtítulos desde el menú desplegable en la "
 "Línea de tiempo"
 
-#: ../../effects_and_filters/subtitles.rst:360
+#: ../../effects_and_filters/subtitles.rst:418
 msgid "Subtitle manager with 4 subtitle files"
 msgstr "El administrador de subtítulos mostrando 4 archivos de subtítulos"
 
-#: ../../effects_and_filters/subtitles.rst:364
+#: ../../effects_and_filters/subtitles.rst:422
 msgid ""
 "Click on |application-menu|:guilabel:`Options` and select :guilabel:`Import "
 "Subtitle` or :guilabel:`Export Subtitle` to reach :ref:`subtitle-"
@@ -789,7 +958,7 @@ msgstr ""
 "guilabel:`Importar subtítulos` o :guilabel:`Exportar subtítulos` para la :"
 "ref:`subtitle-import_export`."
 
-#: ../../effects_and_filters/subtitles.rst:366
+#: ../../effects_and_filters/subtitles.rst:424
 msgid ""
 "Only one subtitle file can be active. So, rendering will always render using "
 "the active subtitle only."
@@ -798,13 +967,23 @@ msgstr ""
 "Debido a esto, el procesamiento se realizará siempre usando únicamente el "
 "archivo de subtítulos activo."
 
-#: ../../effects_and_filters/subtitles.rst:371
-msgid "Style editor"
+#: ../../effects_and_filters/subtitles.rst:429
+#, fuzzy
+#| msgid "Style editor"
+msgid "Style Editor"
 msgstr "Editor de estilos"
 
-#: ../../effects_and_filters/subtitles.rst:375
+#: ../../effects_and_filters/subtitles.rst:433
 msgid ""
 "An editor that allows you to adjust style properties with a live preview."
 msgstr ""
 "Un editor que permitirá ajustar las propiedades de un estilo, mostrando "
 "opcionalmente una previsualización del mismo."
+
+#~ msgid ""
+#~ "Importing **SRT**, **ASS**, **VTT** and **SBV** subtitle file: :"
+#~ "menuselection:`Menu --> Sequence --> Subtitles --> Import Subtitle File`"
+#~ msgstr ""
+#~ "Para importar archivos de subtítulos en formatos **SRT**, **ASS**, "
+#~ "**VTT** y **SBV**: :menuselection:`Secuencia --> Subtítulos --> Importar "
+#~ "archivo de subtítulos…`"

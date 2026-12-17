@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive ref manual\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 02:27+0000\n"
+"POT-Creation-Date: 2026-12-16 02:40+0000\n"
 "PO-Revision-Date: 2026-04-29 22:48+0200\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -42,11 +42,51 @@ msgstr ""
 "za montažo, video urejevalnik, odprta koda, brezplačno, prosto, učenje, "
 "enostavno"
 
-#: ../../effects_and_filters/subtitles.rst:32
+#: ../../effects_and_filters/subtitles.rst:0
+#, fuzzy
+#| msgid "**Menu**"
+msgid "Menu"
+msgstr "**Meni**"
+
+#: ../../effects_and_filters/subtitles.rst:0
+#, fuzzy
+#| msgid "**Keyboard**"
+msgid "Keyboard"
+msgstr "**Tipkovnica**"
+
+#: ../../effects_and_filters/subtitles.rst:0
+#, fuzzy
+#| msgid "**Icon and Mouse**"
+msgid "Icon and Mouse"
+msgstr "**Ikona in miška**"
+
+#: ../../effects_and_filters/subtitles.rst:0
+#, fuzzy
+#| msgid "**Import**"
+msgid "Import"
+msgstr "**Uvozi**"
+
+#: ../../effects_and_filters/subtitles.rst:0
+msgid "SRT"
+msgstr ""
+
+#: ../../effects_and_filters/subtitles.rst:0
+msgid "ASS"
+msgstr ""
+
+#: ../../effects_and_filters/subtitles.rst:0
+msgid "VTT"
+msgstr ""
+
+#: ../../effects_and_filters/subtitles.rst:0
+msgid "SBV"
+msgstr ""
+
+#: ../../effects_and_filters/subtitles.rst:40
 msgid "Subtitles"
 msgstr "Podnaslovi"
 
-#: ../../effects_and_filters/subtitles.rst:36
+#: ../../effects_and_filters/subtitles.rst:44
 msgid ""
 "The subtitling tool allows you to add and edit subtitles directly in the "
 "timeline on a special subtitle track or by using the :ref:`subtitle-window`. "
@@ -58,7 +98,7 @@ msgstr ""
 "podnaslovov<subtitle-window>`. Uvozite lahko tudi podnaslove (**SRT**/"
 "**ASS**) in izvozite podnaslove (**SRT**)."
 
-#: ../../effects_and_filters/subtitles.rst:40
+#: ../../effects_and_filters/subtitles.rst:48
 msgid ""
 "Kdenlive allows multiple subtitle files in the subtitle track (only one "
 "subtitle file loaded at a time). You can create, duplicate, and delete "
@@ -69,13 +109,18 @@ msgstr ""
 "in izbrišete in upravljate njene komponente z :ref:`upraviteljem podnaslovov "
 "<subtitle-manager>`."
 
-#: ../../effects_and_filters/subtitles.rst:48
+#: ../../effects_and_filters/subtitles.rst:53
+#, fuzzy
+#| msgid ""
+#| "Kdenlive stores subtitles as .ass files, which means you might be "
+#| "interested in exploring some advanced ASS features. For more details, "
+#| "check out the `ASS File Format Guide <https://github.com/libass/libass/"
+#| "wiki/ASS-File-Format-Guide>`__ and `Aegisub's Documentation <https://"
+#| "aegisub.org/docs/latest/>`__."
 msgid ""
-"Kdenlive stores subtitles as .ass files, which means you might be interested "
-"in exploring some advanced ASS features. For more details, check out the "
-"`ASS File Format Guide <https://github.com/libass/libass/wiki/ASS-File-"
-"Format-Guide>`__ and `Aegisub's Documentation <https://aegisub.org/docs/"
-"latest/>`__."
+"Kdenlive stores subtitles as :file:`.ass` files, which means you might be "
+"interested in exploring some advanced ASS features. For more details, check "
+"out the |ass-ffg| and |aegisub|."
 msgstr ""
 "Kdenlive shranjuje podnaslove kot datoteke .ass, kar pomeni, da vas bo morda "
 "zanimalo raziskovanje nekaterih naprednih funkcij ASS. Za več podrobnosti si "
@@ -83,33 +128,25 @@ msgstr ""
 "ASS-File-Format-Guide>`__ in `dokumentacijo programa Aegisub <https://"
 "aegisub.org/docs/latest/>`__."
 
-#: ../../effects_and_filters/subtitles.rst:51
+#: ../../effects_and_filters/subtitles.rst:57
 msgid "Add Subtitles"
 msgstr "Dodaj podnaslove"
 
-#: ../../effects_and_filters/subtitles.rst:53
-msgid "**Menu**"
-msgstr "**Meni**"
+#: ../../effects_and_filters/subtitles.rst:59
+msgid "There are several ways to add subtitles to your timeline and video:"
+msgstr ""
 
-#: ../../effects_and_filters/subtitles.rst:55
+#: ../../effects_and_filters/subtitles.rst:61
 #, fuzzy
 #| msgid ":menuselection:`Project --> Subtitle --> Add Subtitle`"
-msgid ":menuselection:`Sequence --> Subtitles --> Add Subtitle`"
+msgid ":menuselection:`Sequence --> Subtitle --> Add Subtitle`"
 msgstr ":menuselection:`Projekt --> Podnaslov --> Dodaj podnaslov`"
 
-#: ../../effects_and_filters/subtitles.rst:57
-msgid "**Keyboard**"
-msgstr "**Tipkovnica**"
-
-#: ../../effects_and_filters/subtitles.rst:59
+#: ../../effects_and_filters/subtitles.rst:63
 msgid ":kbd:`Shift + S` adds a subtitle."
 msgstr ":kbd:`Dvigalka + S` doda podnaslov."
 
-#: ../../effects_and_filters/subtitles.rst:61
-msgid "**Icon and Mouse**"
-msgstr "**Ikona in miška**"
-
-#: ../../effects_and_filters/subtitles.rst:63
+#: ../../effects_and_filters/subtitles.rst:65
 msgid ""
 "Click :guilabel:`Add Subtitle` icon in the :ref:`timeline_toolbar` to open "
 "the subtitle track in the timeline."
@@ -117,11 +154,11 @@ msgstr ""
 "Kliknite ikono :guilabel:`Dodaj podnaslov` v :ref:`orodni vrstici časovnice "
 "<timeline_toolbar>`, da odprete stezo podnaslovov v časovnici."
 
-#: ../../effects_and_filters/subtitles.rst:64
+#: ../../effects_and_filters/subtitles.rst:66
 msgid "Double-click in the subtitle track to add a subtitle."
 msgstr "Dvokliknite stezo podnaslovov za dodajanje podnaslova."
 
-#: ../../effects_and_filters/subtitles.rst:65
+#: ../../effects_and_filters/subtitles.rst:67
 msgid ""
 "Click :guilabel:`Add Subtitle` in the :ref:`timeline ruler <timeline_ruler>` "
 "context menu."
@@ -129,36 +166,38 @@ msgstr ""
 "Kliknite ikono :guilabel:`Dodaj podnaslov` v :ref:`ravnilu časovnice "
 "<timeline_ruler>`, da odprete stezo podnaslovov v časovnici."
 
-#: ../../effects_and_filters/subtitles.rst:67
-msgid "**Import**"
-msgstr "**Uvozi**"
-
 #: ../../effects_and_filters/subtitles.rst:69
 msgid ""
 "Import subtitles with the :ref:`import function <subtitle-import_export>`."
 msgstr "Uvozite podnaslove s :ref:`funkcijo uvoza <subtitle-import_export>`."
 
-#: ../../effects_and_filters/subtitles.rst:72
+#: ../../effects_and_filters/subtitles.rst:73
 msgid "Edit Subtitles"
 msgstr "Uredi podnaslove"
 
-#: ../../effects_and_filters/subtitles.rst:74
+#: ../../effects_and_filters/subtitles.rst:75
+#, fuzzy
+#| msgid ""
+#| "You can add or editing text either directly into the subtitle clip or in "
+#| "the subtitle window."
 msgid ""
-"You can add or editing text either directly into the subtitle clip or in the "
+"You can add or edit text either directly into the subtitle clip or in the "
 "subtitle window."
 msgstr ""
 "Dodajajte ali uredite besedilo neposredno v posnetku podnaslova ali v oknu "
 "podnaslova."
 
-#: ../../effects_and_filters/subtitles.rst:82
-msgid "Split subtitle after first line"
+#: ../../effects_and_filters/subtitles.rst:81
+#, fuzzy
+#| msgid "Split subtitle after first line"
+msgid "Split Subtitle After First Line"
 msgstr "Razdeli podnaslov po prvi vrstici"
 
-#: ../../effects_and_filters/subtitles.rst:85
+#: ../../effects_and_filters/subtitles.rst:84
 msgid "Use the escaped character `\\\\N` to insert a new line in the subtitle."
 msgstr "Uporabite ubežni znak »\\\\N«, da v podnaslov vstavite novo vrstico."
 
-#: ../../effects_and_filters/subtitles.rst:89
+#: ../../effects_and_filters/subtitles.rst:88
 msgid ""
 "With this feature, you can cut the selected subtitle with the Razor Tool "
 "after the first line of the current track position. The first line becomes "
@@ -170,7 +209,7 @@ msgstr ""
 "položajem na stezi, ostalo pa postane desni podnaslov po položaju na stezi. "
 "Nato izbere podnaslov na desni strani."
 
-#: ../../effects_and_filters/subtitles.rst:96
+#: ../../effects_and_filters/subtitles.rst:95
 msgid ""
 "To enable this feature go to :menuselection:`Menu --> Settings --> Configure "
 "Kdenlive -->` :doc:`Tools </getting_started/configure_kdenlive/"
@@ -181,11 +220,11 @@ msgstr ""
 "configure_kdenlive/configuration_tools>` in preklopite na :guilabel:`Razdeli "
 "po prvi vrstici`."
 
-#: ../../effects_and_filters/subtitles.rst:101
+#: ../../effects_and_filters/subtitles.rst:100
 msgid "Subtitle split with Razor-Tool"
 msgstr "Delitev podnaslovov z rezilom"
 
-#: ../../effects_and_filters/subtitles.rst:103
+#: ../../effects_and_filters/subtitles.rst:102
 msgid ""
 "Select the subtitle in the timeline that contains two lines. Click on the "
 "subtitle with the Razor-Tool :kbd:`X`."
@@ -193,11 +232,11 @@ msgstr ""
 "Izberite podnaslov v časovnici, ki vsebuje dve vrstici. Kliknite podnaslov z "
 "orodjem za rezanje :kbd:`X`."
 
-#: ../../effects_and_filters/subtitles.rst:108
+#: ../../effects_and_filters/subtitles.rst:107
 msgid "Subtitle after you have split it with the Razor-Tool"
 msgstr "Podnaslov po razdelitvi z orodjem rezila"
 
-#: ../../effects_and_filters/subtitles.rst:110
+#: ../../effects_and_filters/subtitles.rst:109
 msgid ""
 "This makes it easier to split up subtitles, where you have a transcription "
 "with one subtitle per line. This comes from a couple of situations:"
@@ -205,11 +244,11 @@ msgstr ""
 "Tako lažje razdelite podnaslove, kjer imate prepis z enim podnaslovom na "
 "vrstico. To izhaja iz nekaj situacij:"
 
-#: ../../effects_and_filters/subtitles.rst:112
+#: ../../effects_and_filters/subtitles.rst:111
 msgid "You have put the audio through an external transcription service"
 msgstr "Zvok ste poslali zunanji storitvi v prepis"
 
-#: ../../effects_and_filters/subtitles.rst:114
+#: ../../effects_and_filters/subtitles.rst:113
 msgid "You are adding subtitles to a song that you have the lyrics for"
 msgstr "Skladbi dodajate podnaslove za besedilo, ki ga imate"
 
@@ -226,9 +265,13 @@ msgstr ""
 "skrajšajte."
 
 #: ../../effects_and_filters/subtitles.rst:121
+#, fuzzy
+#| msgid ""
+#| "Set subtitle in/out can be achieved with the same shortcut as to set clip "
+#| "in/out (left/right parenthesis shortcut)."
 msgid ""
 "Set subtitle in/out can be achieved with the same shortcut as to set clip in/"
-"out (left/right parenthesis shortcut)."
+"out (:kbd:`(` and :kbd:`)` shortcuts)."
 msgstr ""
 "Vhodno/izhodno točko podnaslova določite z enako bližnjico, kot velja za "
 "nastavitev vhodne/izhodne točke posnetka (bližnjica: levi/desni okrogli "
@@ -262,17 +305,19 @@ msgstr ""
 "Poleg tega lahko urejate dodeljeni slog neposredno z gumbom za urejanje v "
 "oknu :ref:`subtitle-window`."
 
-#: ../../effects_and_filters/subtitles.rst:136
-msgid "Create a style"
+#: ../../effects_and_filters/subtitles.rst:137
+#, fuzzy
+#| msgid "Create a style"
+msgid "Create a Style"
 msgstr "Ustvarjanje sloga"
 
-#: ../../effects_and_filters/subtitles.rst:138
+#: ../../effects_and_filters/subtitles.rst:139
 msgid ""
 "Subtitle styles can be created either within each subtitle file or globally."
 msgstr ""
 "Sloge podnaslovov lahko ustvarite v vsaki datoteki podnaslovov ali globalno."
 
-#: ../../effects_and_filters/subtitles.rst:140
+#: ../../effects_and_filters/subtitles.rst:141
 msgid ""
 "Choose a subtitle file or the global space from the sidebar as the location "
 "for the new style."
@@ -280,23 +325,25 @@ msgstr ""
 "Izberite datoteko s podnaslovi ali globalni prostor v stranski vrstici kot "
 "mesto za nov slog."
 
-#: ../../effects_and_filters/subtitles.rst:142
+#: ../../effects_and_filters/subtitles.rst:143
 msgid "Click :guilabel:`+ Add Style` in the :ref:`subtitle-manager`."
 msgstr ""
 "Kliknite ikono :guilabel:`+ Dodaj slog` v :ref:`Upravitelju podnaslovov "
 "<subtitle-manager>`."
 
-#: ../../effects_and_filters/subtitles.rst:144
+#: ../../effects_and_filters/subtitles.rst:145
 msgid "Enter the properties in the :ref:`subtitle-style-editor`."
 msgstr ""
 "Vnesite lastnosti v :ref:`urejevalnik sloga podnapisov<subtitle-style-"
 "editor>`."
 
-#: ../../effects_and_filters/subtitles.rst:147
-msgid "Move/Copy a style"
+#: ../../effects_and_filters/subtitles.rst:149
+#, fuzzy
+#| msgid "Move/Copy a style"
+msgid "Move or Copy a Style"
 msgstr "Premikanje/kopiranje sloga"
 
-#: ../../effects_and_filters/subtitles.rst:151
+#: ../../effects_and_filters/subtitles.rst:153
 msgid ""
 "In the style section of the :ref:`subtitle-manager`, drag a style to the "
 "desired item in the sidebar to move or copy it."
@@ -304,15 +351,17 @@ msgstr ""
 "V razdelku slog v :ref:`upravitelju podnaslovov<subtitle-manager>` povlecite "
 "slog na želeni element v stranski vrstici, da ga premaknete ali kopirate."
 
-#: ../../effects_and_filters/subtitles.rst:154
+#: ../../effects_and_filters/subtitles.rst:156
 msgid "You cannot move or delete the style **Default**."
 msgstr "Sloga **Privzeto** ne morete premakniti/izbrisati."
 
-#: ../../effects_and_filters/subtitles.rst:157
-msgid "Assign a style to a subtitle"
+#: ../../effects_and_filters/subtitles.rst:160
+#, fuzzy
+#| msgid "Assign a style to a subtitle"
+msgid "Assign a Style to a Subtitle"
 msgstr "Dodeljevanje sloga podnaslovu"
 
-#: ../../effects_and_filters/subtitles.rst:159
+#: ../../effects_and_filters/subtitles.rst:162
 msgid ""
 "You can assign a style to the subtitle you are currently editing using the :"
 "guilabel:`Style` combobox in the :ref:`subtitle-window`. This style will be "
@@ -322,11 +371,13 @@ msgstr ""
 "kombiniranega polja :guilabel:`Slog` v oknu :ref:`subtitle-window`. Ta slog "
 "bo uporabljen za **celoten podnaslov**."
 
-#: ../../effects_and_filters/subtitles.rst:162
-msgid "Override style with tags"
+#: ../../effects_and_filters/subtitles.rst:166
+#, fuzzy
+#| msgid "Override style with tags"
+msgid "Override Style With Tags"
 msgstr "Preglasi slog z značkami"
 
-#: ../../effects_and_filters/subtitles.rst:164
+#: ../../effects_and_filters/subtitles.rst:168
 msgid ""
 "Kdenlive supports using ASS override tags to style **specific parts of the "
 "subtitle text**."
@@ -334,7 +385,7 @@ msgstr ""
 "Kdenlive podpira uporabo oznak za preglasitev ASS za slog **določenih delov "
 "besedila podnapisov**."
 
-#: ../../effects_and_filters/subtitles.rst:169
+#: ../../effects_and_filters/subtitles.rst:173
 msgid ""
 "A **highlighter** renders different parts of the tags in distinct styles, "
 "making them more distinguishable."
@@ -342,7 +393,7 @@ msgstr ""
 "**Označevalnik** izriše različne dele značk v različnih slogih, zaradi česar "
 "so bolj razločljive."
 
-#: ../../effects_and_filters/subtitles.rst:171
+#: ../../effects_and_filters/subtitles.rst:175
 msgid ""
 "An **auto-completer** automatically lists all valid presets as you start "
 "typing a tag name."
@@ -350,7 +401,7 @@ msgstr ""
 "**Samodokončevalnik** samodejno navede vse veljavne prednastavitve, ko "
 "začnete vnašati ime značke."
 
-#: ../../effects_and_filters/subtitles.rst:173
+#: ../../effects_and_filters/subtitles.rst:177
 msgid ""
 "The buttons above the text editor will automatically add or edit tags when "
 "pressed."
@@ -358,7 +409,7 @@ msgstr ""
 "Gumbi nad urejevalnikom besedila bodo samodejno dodali ali uredili značke, "
 "ko jih pritisnete."
 
-#: ../../effects_and_filters/subtitles.rst:175
+#: ../../effects_and_filters/subtitles.rst:179
 msgid ""
 "Tags like \"Set Position,\" which affect the entire subtitle text, will be "
 "added **at the beginning of the subtitle text**."
@@ -366,7 +417,7 @@ msgstr ""
 "Značke, kot je »Nastavi položaj«, ki vplivajo na celotno besedilo podnapisa, "
 "bodo dodane **na začetku besedila podnapisa**."
 
-#: ../../effects_and_filters/subtitles.rst:177
+#: ../../effects_and_filters/subtitles.rst:181
 msgid ""
 "Tags like \"Toggle Bold,\" which affect only the text following them, will "
 "either be added **at the current cursor position** or **wrap the selected "
@@ -376,7 +427,7 @@ msgstr ""
 "sledi, bodo dodane **na trenutni položaj kazalca** ali ** zavijte izbrano "
 "besedilo v oznake**, če obstaja izbor."
 
-#: ../../effects_and_filters/subtitles.rst:179
+#: ../../effects_and_filters/subtitles.rst:183
 msgid ""
 "Additionally, you can use '\\\\r<style>' to reset the style of the subtitle "
 "after the tag."
@@ -384,11 +435,11 @@ msgstr ""
 "Poleg tega lahko uporabite `\\\\r<style>`, da ponastavite slog podnaslova po "
 "znački."
 
-#: ../../effects_and_filters/subtitles.rst:184
+#: ../../effects_and_filters/subtitles.rst:189
 msgid "Multi-layer Subtitling"
 msgstr "Večplastno podnaslavljanje"
 
-#: ../../effects_and_filters/subtitles.rst:186
+#: ../../effects_and_filters/subtitles.rst:191
 msgid ""
 "Kdenlive supports multiple subtitle layers. You can create, duplicate, and "
 "delete subtitle layers using the :guilabel:`Layer` tab in :ref:`subtitle-"
@@ -398,7 +449,7 @@ msgstr ""
 "podvojite in izbrišete na zavihku :guilabel:`Plast<Layer>` v :ref:"
 "`upravitelju podnaslovov <subtitle-manager>`."
 
-#: ../../effects_and_filters/subtitles.rst:190
+#: ../../effects_and_filters/subtitles.rst:195
 msgid ""
 "A new subtitle layer can also be created by :kbd:`Shift+drag` an existing "
 "subtitle down beyond the bottom of the subtitle track or by adjusting the "
@@ -408,7 +459,7 @@ msgstr ""
 "povlečete navzdol (:kbd:`dvigalka+povlek`) čez dno steze podnapisov ali "
 "prilagodite indikator plasti v :ref:`oknu podnapisov<subtitle-window>`."
 
-#: ../../effects_and_filters/subtitles.rst:194
+#: ../../effects_and_filters/subtitles.rst:199
 msgid ""
 "Subtitles with a lower Layer value are placed behind those with a higher "
 "value."
@@ -416,11 +467,13 @@ msgstr ""
 "Podnaslovi z nižjo vrednostjo Plast so postavljeni za tistimi z višjo "
 "vrednostjo."
 
-#: ../../effects_and_filters/subtitles.rst:197
-msgid "Set the layer of a subtitle"
+#: ../../effects_and_filters/subtitles.rst:203
+#, fuzzy
+#| msgid "Set the layer of a subtitle"
+msgid "Set the Layer of a Subtitle"
 msgstr "Določite plast podnaslova"
 
-#: ../../effects_and_filters/subtitles.rst:199
+#: ../../effects_and_filters/subtitles.rst:205
 msgid ""
 "When you create a new subtitle by double-clicking on the timeline, the "
 "subtitle will be placed on the layer under your cursor."
@@ -428,7 +481,7 @@ msgstr ""
 "Ko ustvarite nov podnaslov z dvoklikom časovnice, bo podnaslov umeščen na "
 "plast pod kazalcem."
 
-#: ../../effects_and_filters/subtitles.rst:201
+#: ../../effects_and_filters/subtitles.rst:207
 msgid ""
 "You can change a subtitle's layer value using the :guilabel:`Layer` "
 "indicator in the :ref:`subtitle-window`, or you can simply drag and drop the "
@@ -438,7 +491,7 @@ msgstr ""
 "v oknu :ref:`subtitle-window` ali pa preprosto povlečete in spustite "
 "podnaslov iz ene plasti v drugo na časovnici."
 
-#: ../../effects_and_filters/subtitles.rst:205
+#: ../../effects_and_filters/subtitles.rst:211
 msgid ""
 "If you set the layer value higher than the current maximum, Kdenlive will "
 "automatically add a new layer."
@@ -446,11 +499,13 @@ msgstr ""
 "Če nastavite vrednost plasti, ki je višja od trenutne najvišje vrednosti, "
 "Kdenlive samodejno doda novo plast."
 
-#: ../../effects_and_filters/subtitles.rst:208
-msgid "Copy/Move layer between files"
+#: ../../effects_and_filters/subtitles.rst:215
+#, fuzzy
+#| msgid "Copy/Move layer between files"
+msgid "Copy/Move Layer Between Files"
 msgstr "Kopiraj/premakni plast med datotekami"
 
-#: ../../effects_and_filters/subtitles.rst:210
+#: ../../effects_and_filters/subtitles.rst:217
 msgid ""
 "You can copy and move layers between different subtitle files using the :ref:"
 "`subtitle-manager`."
@@ -458,7 +513,7 @@ msgstr ""
 "Plasti lahko kopirate in premikate med različnimi datotekami s podnaslovi z "
 "uporabo :ref:`upravitelja podnaslovov<subtitle-manager>`."
 
-#: ../../effects_and_filters/subtitles.rst:212
+#: ../../effects_and_filters/subtitles.rst:219
 msgid ""
 "In the :guilabel:`Layer` tab, Simply drag a layer to the desired file in the "
 "sidebar. All events within the layer will be copied or moved to the new "
@@ -468,11 +523,13 @@ msgstr ""
 "stranski vrstici. Vsi dogodki v plasti bodo kopirani ali premaknjeni na novo "
 "mesto."
 
-#: ../../effects_and_filters/subtitles.rst:217
-msgid "Default style of layer"
+#: ../../effects_and_filters/subtitles.rst:225
+#, fuzzy
+#| msgid "Default style of layer"
+msgid "Default Style of a Layer"
 msgstr "Privzeti slog plasti"
 
-#: ../../effects_and_filters/subtitles.rst:219
+#: ../../effects_and_filters/subtitles.rst:227
 msgid ""
 "You can assign each subtitle layer a default style. Any new subtitles "
 "created on that layer will automatically be assigned this style."
@@ -480,7 +537,7 @@ msgstr ""
 "Vsaki plasti podnaslovov lahko dodelite privzeti slog. Vsem novim "
 "podnaslovom, ustvarjenim na tej plasti, bo samodejno dodeljen ta slog."
 
-#: ../../effects_and_filters/subtitles.rst:221
+#: ../../effects_and_filters/subtitles.rst:229
 msgid ""
 "To set this, go to the :guilabel:`Layer` tab in the :ref:`subtitle-manager`. "
 "Click the :guilabel:`Style` column of a layer item and select the desired "
@@ -490,7 +547,7 @@ msgstr ""
 "`upravitelju podnaslovov<subtitle-manager>`. Kliknite stolpec :guilabel:"
 "`Slog` elementa plasti in v pojavnem meniju izberite želeni slog."
 
-#: ../../effects_and_filters/subtitles.rst:223
+#: ../../effects_and_filters/subtitles.rst:231
 msgid ""
 "This feature is particularly useful when working with multiple speakers in a "
 "subtitle file, as it allows each speaker to have a distinct style "
@@ -499,40 +556,86 @@ msgstr ""
 "Ta funkcija je še posebej uporabna pri delu z več govorci v datoteki s "
 "podnaslovi, saj omogoča vsakemu govorcu, da ima brez težav poseben slog."
 
-#: ../../effects_and_filters/subtitles.rst:231
+#: ../../effects_and_filters/subtitles.rst:240
 #, fuzzy
 #| msgid "Subtitles"
 msgid "MKV Subtitles"
 msgstr "Podnaslovi"
 
-#: ../../effects_and_filters/subtitles.rst:233
+#: ../../effects_and_filters/subtitles.rst:242
 msgid ""
-"When loading an MKV file you see in the tab :guilabel:`Clip Properties` how "
-"many :guilabel:`Subtitle Streams` are available in that file."
+"The Matroska container format (MKV) is the only format than can have "
+"embedded subtitles. When loading an MKV file you see in the tab :guilabel:"
+"`Clip Properties` how many :guilabel:`Subtitle Streams` are available in "
+"that file."
 msgstr ""
 
-#: ../../effects_and_filters/subtitles.rst:239
+#: ../../effects_and_filters/subtitles.rst:244
+msgid ""
+"When exporting your video using the MKV container format you have the option "
+"to embed the subtitle tracks rather than burning them in. All other "
+"container formats, such as MP4 or Webm or MOV, will have burned-in "
+"subtitles. See the section :ref:`render-more_options_other_options` in the :"
+"doc:`/exporting/render` chapter."
+msgstr ""
+
+#: ../../effects_and_filters/subtitles.rst:250
 msgid "Import and Export Subtitles"
 msgstr "Uvoz in izvoz podnaslovov"
 
-#: ../../effects_and_filters/subtitles.rst:245
-msgid ""
-"Importing **SRT**, **ASS**, **VTT** and **SBV** subtitle file: :"
-"menuselection:`Menu --> Sequence --> Subtitles --> Import Subtitle File`"
+#: ../../effects_and_filters/subtitles.rst:254
+msgid "Kdenlive can import the following subtitle file formats:"
 msgstr ""
-"Uvažanje datoteke podnaslovov **SRT**, **ASS**, *VTT* in *SBV*: :"
-"menuselection:`Meni --> Zaporedje --> Podnaslovi --> Uvozi datoteko "
-"podnaslovov`"
 
-#: ../../effects_and_filters/subtitles.rst:247
+#: ../../effects_and_filters/subtitles.rst:256
 msgid ""
-"Exporting **ASS** or **SRT** subtitles: :menuselection:`Menu --> Sequence --"
-"> Subtitles --> Export Subtitle File`"
+"The global standard for general-purpose videos, social media, and online "
+"players."
+msgstr ""
+
+#: ../../effects_and_filters/subtitles.rst:258
+msgid ""
+"Advanced SubStation Alpha, widely preferred in the anime community and "
+"custom media player environments (like Plex) for complex typesetting and "
+"karaoke effects."
+msgstr ""
+
+#: ../../effects_and_filters/subtitles.rst:260
+msgid ""
+"An HTML5-compliant standard used for web video players and HLS streaming, "
+"supporting styling and positioning."
+msgstr ""
+
+#: ../../effects_and_filters/subtitles.rst:262
+msgid ""
+"Plain-text subtitle and closed-caption format primarily associated with "
+"YouTube Studio. SBV does not support font styling, colors, or positioning "
+"tags."
+msgstr ""
+
+#: ../../effects_and_filters/subtitles.rst:264
+msgid "Kdenlive can export only **SRT** and **ASS** formats."
+msgstr ""
+
+#: ../../effects_and_filters/subtitles.rst:267
+#, fuzzy
+#| msgid "**Import**"
+msgid "Importing"
+msgstr "**Uvozi**"
+
+#: ../../effects_and_filters/subtitles.rst:269
+#, fuzzy
+#| msgid ""
+#| "Exporting **ASS** or **SRT** subtitles: :menuselection:`Menu --> Sequence "
+#| "--> Subtitles --> Export Subtitle File`"
+msgid ""
+"To import a subtitle file use :menuselection:`Menu --> Sequence --> "
+"Subtitles --> Import Subtitle File`"
 msgstr ""
 "Izvažanje podnaslovov **ASS** ali **SRT**: :menuselection:`Meni --> "
 "Zaporedje --> Podnaslovi --> Izvozi datoteko podnaslovov`"
 
-#: ../../effects_and_filters/subtitles.rst:254
+#: ../../effects_and_filters/subtitles.rst:277
 msgid ""
 ":guilabel:`Encoding`: Allow overriding of detected codecs through a list of "
 "available codecs, and show a preview to make choice easier."
@@ -540,22 +643,62 @@ msgstr ""
 ":guilabel:`Kodiranje`: dovolite preglasitev zaznanih kodekov prek seznama "
 "razpoložljivih kodekov in pokažite predogled, da boste lažje izbrali."
 
-#: ../../effects_and_filters/subtitles.rst:258
+#: ../../effects_and_filters/subtitles.rst:279
+msgid ""
+":guilabel:`Import at timeline cursor position`: The subtitles will be added "
+"to the timeline at the playhead position. Otherwise, the subtitles will be "
+"added at the beginning of the timeline (@ 00:00:00:00)"
+msgstr ""
+
+#: ../../effects_and_filters/subtitles.rst:281
+msgid ""
+":guilabel:`Transform framerate`: Allows you to change the framerate in case "
+"the subtitle file was created for a different one."
+msgstr ""
+
+#: ../../effects_and_filters/subtitles.rst:285
+#, fuzzy
+#| msgid ""
+#| ":guilabel:`Create New Subtitle Track`: Importing an :file:`.srt` file in "
+#| "the project, you can create a new subtitle track (an entry in the "
+#| "subtitles combo list) instead of overwriting the current subtitle track."
 msgid ""
 ":guilabel:`Create New Subtitle Track`: Importing an :file:`.srt` file in the "
-"project, you can create a new subtitle track (an entry in the subtitles "
-"combo list) instead of overwriting the current subtitle track."
+"project, you can create a new subtitle track. Otherwise, the current "
+"subtitle track will be overwritten."
 msgstr ""
 ":guilabel:`Ustvari novo stezo s podnaslovi`: če uvozite datoteko :file:`."
 "srt` v projekt, lahko ustvarite novo stezo s podnaslovi (vnos na "
 "kombiniranem seznamu podnaslovov), namesto da prepišete trenutno stezo s "
 "podnaslovi."
 
-#: ../../effects_and_filters/subtitles.rst:263
+#: ../../effects_and_filters/subtitles.rst:288
+msgid "Exporting"
+msgstr ""
+
+#: ../../effects_and_filters/subtitles.rst:290
+#, fuzzy
+#| msgid ""
+#| "Exporting **ASS** or **SRT** subtitles: :menuselection:`Menu --> Sequence "
+#| "--> Subtitles --> Export Subtitle File`"
+msgid ""
+"To export subtitles as a file use :menuselection:`Menu --> Sequence --> "
+"Subtitles --> Export Subtitle File`"
+msgstr ""
+"Izvažanje podnaslovov **ASS** ali **SRT**: :menuselection:`Meni --> "
+"Zaporedje --> Podnaslovi --> Izvozi datoteko podnaslovov`"
+
+#: ../../effects_and_filters/subtitles.rst:292
+msgid ""
+"If there are no subtitle tracks or no subtitles in any subtitle tracks, a "
+"warning message will be displayed in the status bar."
+msgstr ""
+
+#: ../../effects_and_filters/subtitles.rst:303
 msgid "Subtitle Window"
 msgstr "Okno podnaslova"
 
-#: ../../effects_and_filters/subtitles.rst:265
+#: ../../effects_and_filters/subtitles.rst:305
 msgid ""
 "The subtitles window allows easier editing and also makes it possible to "
 "easily navigate between subtitles with the :guilabel:`<` and :guilabel:`>` "
@@ -564,19 +707,19 @@ msgstr ""
 "Okno podnaslovov omogoča lažje urejanje in omogoča enostavno krmarjenje med "
 "podnaslovi z gumboma :guilabel:`<` in :guilabel:`>`."
 
-#: ../../effects_and_filters/subtitles.rst:269
+#: ../../effects_and_filters/subtitles.rst:309
 msgid "Subtitle window"
 msgstr "Okno podnaslovov"
 
-#: ../../effects_and_filters/subtitles.rst:271
+#: ../../effects_and_filters/subtitles.rst:311
 msgid "**Add subtitles** with the :guilabel:`+` button"
 msgstr "**Dodaj podnaslove** z gumbom :guilabel:`+`"
 
-#: ../../effects_and_filters/subtitles.rst:273
+#: ../../effects_and_filters/subtitles.rst:313
 msgid "**Cut subtitles** with the scissors button"
 msgstr "**Izreži podnaslove** z gumbom škarij"
 
-#: ../../effects_and_filters/subtitles.rst:275
+#: ../../effects_and_filters/subtitles.rst:315
 msgid ""
 "Let's say your subtitle text is too long and you want to make it two "
 "different subtitles. Put the cursor in the text widget where you want to cut "
@@ -588,14 +731,18 @@ msgstr ""
 "in kliknite škarje; besedilo se razdeli med dva različna elementa "
 "podnaslovov."
 
-#: ../../effects_and_filters/subtitles.rst:278
+#: ../../effects_and_filters/subtitles.rst:318
+#, fuzzy
+#| msgid ""
+#| "The scissors only works when the playhead is positioned over the subtitle "
+#| "itself."
 msgid ""
-"The scissors only works when the playhead is positioned over the subtitle "
+"The scissors only work when the playhead is positioned over the subtitle "
 "itself."
 msgstr ""
 "Škarje delujejo le, če je predvajalnna glava postavljena nad sam podnaslov."
 
-#: ../../effects_and_filters/subtitles.rst:280
+#: ../../effects_and_filters/subtitles.rst:320
 msgid ""
 "**Apply changes** by clicking the check-mark button, or by pressing :kbd:"
 "`Enter`"
@@ -603,37 +750,46 @@ msgstr ""
 "**Uveljavite spremembe** tako, da kliknete gumb s kljukico ali pritisnete :"
 "kbd:`vnašalko`"
 
-#: ../../effects_and_filters/subtitles.rst:285
-msgid "Character count and zoom"
+#: ../../effects_and_filters/subtitles.rst:326
+#, fuzzy
+#| msgid "Character count and zoom"
+msgid "Character Count and Zoom"
 msgstr "Števec znakov in povečava"
 
-#: ../../effects_and_filters/subtitles.rst:291
+#: ../../effects_and_filters/subtitles.rst:332
 msgid ":guilabel:`Character`: Character number at cursor position"
 msgstr ":guilabel:`Znak:`: število znaka na položaju kazalke"
 
-#: ../../effects_and_filters/subtitles.rst:293
+#: ../../effects_and_filters/subtitles.rst:334
 msgid ":guilabel:`Total`: Total number of Character"
 msgstr ":guilabel:`Skupaj:`: skupno število znakov"
 
-#: ../../effects_and_filters/subtitles.rst:295
+#: ../../effects_and_filters/subtitles.rst:336
 msgid ":guilabel:`Zoom in`: Zoom into the edit window"
 msgstr ":guilabel:`Približaj`: približa pogled v okno urejanja"
 
-#: ../../effects_and_filters/subtitles.rst:297
+#: ../../effects_and_filters/subtitles.rst:338
 msgid ":guilabel:`Zoom out`: Zoom out of the edit window"
 msgstr ":guilabel:`Oddalji`: oddalji pogled iz okna urejanja"
 
-#: ../../effects_and_filters/subtitles.rst:299
+#: ../../effects_and_filters/subtitles.rst:340
 msgid ":kbd:`Alt+Arrow`: jumps from subtitle to subtitle."
 msgstr ":kbd:`Izmenjalka+smerna tipka`: skoči s podnaslova na podnaslov."
 
-#: ../../effects_and_filters/subtitles.rst:302
-msgid "Spell check"
+#: ../../effects_and_filters/subtitles.rst:346
+#, fuzzy
+#| msgid "Spell check"
+msgid "Spell Check"
 msgstr "Preverjanje črkovanja"
 
-#: ../../effects_and_filters/subtitles.rst:306
+#: ../../effects_and_filters/subtitles.rst:355
+#, fuzzy
+#| msgid ""
+#| "A spell check for subtitle is integrated and shows incorrect words by a "
+#| "red wiggly line. Right-click on the word and you get a list of possible "
+#| "words you can then choose by clicking on it."
 msgid ""
-"A spell check for subtitle is integrated and shows incorrect words by a red "
+"A spell check for subtitles is integrated and shows incorrect words by a red "
 "wiggly line. Right-click on the word and you get a list of possible words "
 "you can then choose by clicking on it."
 msgstr ""
@@ -641,7 +797,7 @@ msgstr ""
 "z rdečo vijugavo črto. Z desno tipko miške kliknite besedo in odpre se "
 "seznam možnih nadomestnih besed, ki jih lahko izberete s klikom nanje."
 
-#: ../../effects_and_filters/subtitles.rst:308
+#: ../../effects_and_filters/subtitles.rst:365
 msgid ""
 "To enable spell check, right-click the subtitle text widget in the :ref:"
 "`subtitle-window` and check the :guilabel:`Auto Spell Check` option."
@@ -650,7 +806,7 @@ msgstr ""
 "pripomoček za besedilo podnaslovov v oknu :ref:`subtitle-window` in potrdite "
 "možnost :guilabel:`Samodejno preverjanje črkovanja`."
 
-#: ../../effects_and_filters/subtitles.rst:311
+#: ../../effects_and_filters/subtitles.rst:371
 msgid ""
 "Please note that this feature conflicts with the ASS tag highlighter. To re-"
 "enable the highlighter, uncheck the :guilabel:`Auto Spell Check` option."
@@ -659,11 +815,13 @@ msgstr ""
 "želite znova omogočiti označevalnik, počistite možnost :guilabel:`Samodejno "
 "preverjanje črkovanja`."
 
-#: ../../effects_and_filters/subtitles.rst:319
-msgid "Simple editor"
+#: ../../effects_and_filters/subtitles.rst:375
+#, fuzzy
+#| msgid "Simple editor"
+msgid "Simple Editor"
 msgstr "Enostaven urejevalnik"
 
-#: ../../effects_and_filters/subtitles.rst:321
+#: ../../effects_and_filters/subtitles.rst:377
 msgid ""
 "A simple text editor that syncs with the normal editor, hides ASS override "
 "tag blocks, and translates '\\N' into a new line."
@@ -671,42 +829,47 @@ msgstr ""
 "Preprost urejevalnik besedila, ki se sinhronizira z običajnim urejevalnikom, "
 "skrije bloke značk ASS in prevede »\\N« v novo vrstico."
 
-#: ../../effects_and_filters/subtitles.rst:324
+#: ../../effects_and_filters/subtitles.rst:380
+#, fuzzy
+#| msgid ""
+#| "Due to the complexities of ASS tag rules, style editing in the Simple "
+#| "Editor can sometimes behave unpredictably. So it's best suited for "
+#| "simpler use cases before or after editing styles."
 msgid ""
 "Due to the complexities of ASS tag rules, style editing in the Simple Editor "
-"can sometimes behave unpredictably. So it's best suited for simpler use "
+"can sometimes behave unpredictably. So it is best suited for simpler use "
 "cases before or after editing styles."
 msgstr ""
 "Zaradi zapletenosti pravil značk ASS se lahko urejanje slogov v preprostem "
 "urejevalniku včasih obnaša nepredvidljivo. Zato je najprimernejši za "
 "preprostejše primere uporabe pred ali po urejanju slogov."
 
-#: ../../effects_and_filters/subtitles.rst:327
+#: ../../effects_and_filters/subtitles.rst:384
 msgid "Scrolling"
 msgstr "Drsenje"
 
-#: ../../effects_and_filters/subtitles.rst:329
+#: ../../effects_and_filters/subtitles.rst:386
 msgid "You can configure subtitle scrolling using the following options:"
 msgstr "Pomikanje podnaslovov lahko prilagodite z naslednjimi možnostmi:"
 
-#: ../../effects_and_filters/subtitles.rst:331
+#: ../../effects_and_filters/subtitles.rst:388
 msgid ":menuselection:`Subtitle Window --> More Options --> Scroll`"
 msgstr ":menuselection:`Okno s podnapisi --> Več možnosti --> Drsenje`"
 
-#: ../../effects_and_filters/subtitles.rst:335
+#: ../../effects_and_filters/subtitles.rst:392
 msgid "Check the :guilabel:`Scrolling` checkbox to enable scrolling."
 msgstr "Potrdite polje :guilabel:`Drsenje`, da omogočite drsenje."
 
-#: ../../effects_and_filters/subtitles.rst:337
+#: ../../effects_and_filters/subtitles.rst:394
 msgid "Use the :guilabel:`Direction` combobox to set the scrolling direction."
 msgstr ""
 "Uporabite kombinirano polje :guilabel:`Smer`, da nastavite smer drsenja."
 
-#: ../../effects_and_filters/subtitles.rst:339
+#: ../../effects_and_filters/subtitles.rst:396
 msgid "Adjust the speed by changing the value of :guilabel:`Speed`."
 msgstr "Prilagodite hitrost tako, da spremenite vrednost :guilabel:`Hitrost`."
 
-#: ../../effects_and_filters/subtitles.rst:341
+#: ../../effects_and_filters/subtitles.rst:398
 msgid ""
 "**For vertical scrolling only**, set the :guilabel:`Upper Bound` and :"
 "guilabel:`Lower Bound` values to clip the text at the top and bottom of the "
@@ -715,13 +878,19 @@ msgstr ""
 "**Samo za navpično drsenje** nastavite vrednosti :guilabel:`Zgornja meja` "
 "in :guilabel:`Spodnja meja`, da porežete besedilo na vrhu in dnu zaslona."
 
-#: ../../effects_and_filters/subtitles.rst:346
+#: ../../effects_and_filters/subtitles.rst:404
 msgid "Subtitle Manager"
 msgstr "Upravitelj podnaslovov"
 
-#: ../../effects_and_filters/subtitles.rst:350
+#: ../../effects_and_filters/subtitles.rst:408
+#, fuzzy
+#| msgid ""
+#| "You can create, duplicate, and delete subtitle files and manage its "
+#| "components with the subtitle manager: :menuselection:`Menu --> Sequence --"
+#| "> Subtitles --> Manage Subtitles` or on the timeline as drop-down menu in "
+#| "the subtitle track."
 msgid ""
-"You can create, duplicate, and delete subtitle files and manage its "
+"You can create, duplicate, and delete subtitle files and manage their "
 "components with the subtitle manager: :menuselection:`Menu --> Sequence --> "
 "Subtitles --> Manage Subtitles` or on the timeline as drop-down menu in the "
 "subtitle track."
@@ -731,15 +900,15 @@ msgstr ""
 "Upravljaj podnaslove` ali na časovnici prek spustnega menija steze "
 "podnaslovov."
 
-#: ../../effects_and_filters/subtitles.rst:355
+#: ../../effects_and_filters/subtitles.rst:413
 msgid "Open the subtitle manager from the drop down menu"
 msgstr "Odprite upravitelja podnaslovov v spustnem meniju"
 
-#: ../../effects_and_filters/subtitles.rst:360
+#: ../../effects_and_filters/subtitles.rst:418
 msgid "Subtitle manager with 4 subtitle files"
 msgstr "Upravitelj podnaslovov s štirimi datotekami podnaslovov"
 
-#: ../../effects_and_filters/subtitles.rst:364
+#: ../../effects_and_filters/subtitles.rst:422
 msgid ""
 "Click on |application-menu|:guilabel:`Options` and select :guilabel:`Import "
 "Subtitle` or :guilabel:`Export Subtitle` to reach :ref:`subtitle-"
@@ -749,7 +918,7 @@ msgstr ""
 "podnaslove` ali :guilabel:`Izvozi podnaslove`, da dosežete :ref:`subtitle-"
 "import_export`."
 
-#: ../../effects_and_filters/subtitles.rst:366
+#: ../../effects_and_filters/subtitles.rst:424
 msgid ""
 "Only one subtitle file can be active. So, rendering will always render using "
 "the active subtitle only."
@@ -757,13 +926,23 @@ msgstr ""
 "Aktivna je lahko samo ena datoteka podnaslova. Torej bo izrisovanje vedno "
 "izrisalo samo za aktivni podnaslov."
 
-#: ../../effects_and_filters/subtitles.rst:371
-msgid "Style editor"
+#: ../../effects_and_filters/subtitles.rst:429
+#, fuzzy
+#| msgid "Style editor"
+msgid "Style Editor"
 msgstr "Urejevalnik slogov"
 
-#: ../../effects_and_filters/subtitles.rst:375
+#: ../../effects_and_filters/subtitles.rst:433
 msgid ""
 "An editor that allows you to adjust style properties with a live preview."
 msgstr ""
 "Urejevalnik, ki vam omogoča prilagajanje lastnosti sloga s predogledom v "
 "živo."
+
+#~ msgid ""
+#~ "Importing **SRT**, **ASS**, **VTT** and **SBV** subtitle file: :"
+#~ "menuselection:`Menu --> Sequence --> Subtitles --> Import Subtitle File`"
+#~ msgstr ""
+#~ "Uvažanje datoteke podnaslovov **SRT**, **ASS**, *VTT* in *SBV*: :"
+#~ "menuselection:`Meni --> Zaporedje --> Podnaslovi --> Uvozi datoteko "
+#~ "podnaslovov`"

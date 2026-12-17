@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: docs_kdenlive_org_user_interface___timeline\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-07 02:15+0000\n"
-"PO-Revision-Date: 2026-10-12 07:47+0200\n"
+"POT-Creation-Date: 2026-12-16 02:40+0000\n"
+"PO-Revision-Date: 2026-12-16 08:08+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -22,19 +22,19 @@ msgstr ""
 msgid "audio-volume-muted"
 msgstr "audio-volume-muted"
 
-#: ../../<rst_epilog>:214
+#: ../../<rst_epilog>:218
 msgid "go-down"
 msgstr "go-down"
 
-#: ../../<rst_epilog>:274
+#: ../../<rst_epilog>:278
 msgid "kdenlive-hide-video"
 msgstr "kdenlive-hide-video"
 
-#: ../../<rst_epilog>:286
+#: ../../<rst_epilog>:290
 msgid "kdenlive-lock"
 msgstr "kdenlive-lock"
 
-#: ../../<rst_epilog>:526
+#: ../../<rst_epilog>:530
 msgid "tools-wizard"
 msgstr "tools-wizard"
 
@@ -246,11 +246,11 @@ msgstr ""
 msgid "Before (above) and after (below)"
 msgstr "До (сверху) и после (снизу)"
 
-#: ../../user_interface/timeline.rst:115
+#: ../../user_interface/timeline.rst:116
 msgid "Split Audio/Video"
 msgstr "Разделение звука и видео"
 
-#: ../../user_interface/timeline.rst:121
+#: ../../user_interface/timeline.rst:122
 msgid ""
 "The way timeline tracks work has changed. Each track is now either audio or "
 "video, and will only accept audio and video clips respectively. When "
@@ -264,7 +264,7 @@ msgstr ""
 "корзины проекта на монтажный стол клип автоматически разделяется: видео "
 "попадает на видеодорожку, а звук — на звуковую дорожку."
 
-#: ../../user_interface/timeline.rst:123
+#: ../../user_interface/timeline.rst:124
 msgid ""
 "The separation of audio/video is important for implementing :ref:`same-track-"
 "transitions <same_track_transition>`."
@@ -272,12 +272,22 @@ msgstr ""
 "Разделение звука и видео важно для реализации :ref:`переходов на одной "
 "дорожке <same_track_transition>`."
 
-#: ../../user_interface/timeline.rst:128
+#: ../../user_interface/timeline.rst:129
+msgid ""
+"If there are not enough audio tracks available to insert a clip with an "
+"audio stream, Kdenlive will prompt you to create the required number of "
+"audio tracks or a custom number of tracks."
+msgstr ""
+"Если для вставки клипа со звуковым потоком не хватает звуковых дорожек, "
+"Kdenlive предложит создать нужное число звуковых дорожек или произвольное "
+"число дорожек."
+
+#: ../../user_interface/timeline.rst:137
 msgid "Timeline Cursor/Position Caret/Playhead"
 msgstr ""
 "Курсор монтажного стола / указатель позиции / указатель воспроизведения"
 
-#: ../../user_interface/timeline.rst:136
+#: ../../user_interface/timeline.rst:146
 msgid ""
 "This indicates the position we are displaying in the :ref:`ui-monitors`. You "
 "can scroll the position by dragging the Timeline cursor (a.k.a Position "
@@ -287,7 +297,15 @@ msgstr ""
 "можно прокручивать, перетаскивая курсор монтажного стола (также известный "
 "как указатель позиции или указатель воспроизведения)."
 
-#: ../../user_interface/timeline.rst:142
+#: ../../user_interface/timeline.rst:148
+msgid ""
+"The playhead can snap to editing points by holding :kbd:`Alt` while dragging "
+"the playhead."
+msgstr ""
+"Чтобы указатель воспроизведения привязывался к точкам монтажа, удерживайте "
+":kbd:`Alt` при его перетаскивании."
+
+#: ../../user_interface/timeline.rst:154
 msgid ""
 "A fixed centered playhead can be enabled in :menuselection:`Settings --> "
 "Configure Kdenlive --> Timeline` :guilabel:`Fixed centered playhead`. When "
@@ -302,7 +320,7 @@ msgstr ""
 "стола, а его содержимое плавно прокручивается под ним во время "
 "воспроизведения, прокрутки и поиска позиции."
 
-#: ../../user_interface/timeline.rst:146
+#: ../../user_interface/timeline.rst:158
 msgid ""
 "A playhead return to the position where playback has started can be enabled "
 "in :menuselection:`Settings --> Configure Kdenlive --> Timeline` :guilabel:"
@@ -319,11 +337,11 @@ msgstr ""
 "предпросмотра определённого участка проекта, не теряя место на монтажном "
 "столе."
 
-#: ../../user_interface/timeline.rst:154
+#: ../../user_interface/timeline.rst:165
 msgid "Keyboard Navigation"
 msgstr "Навигация с клавиатуры"
 
-#: ../../user_interface/timeline.rst:158
+#: ../../user_interface/timeline.rst:169
 msgid ""
 "You now have the possibility to move clips and compositions with your "
 "keyboard. To do it, select a clip in the timeline and use the :guilabel:"
@@ -335,11 +353,11 @@ msgstr ""
 "текущий элемент` из меню :menuselection:`Меню --> Последовательность` или "
 "комбинацией клавиш по умолчанию :kbd:`Shift+G`."
 
-#: ../../user_interface/timeline.rst:162
+#: ../../user_interface/timeline.rst:173
 msgid "You can then move the item with the arrow keys."
 msgstr "Затем элемент можно перемещать клавишами со стрелками."
 
-#: ../../user_interface/timeline.rst:164
+#: ../../user_interface/timeline.rst:175
 msgid ""
 "Keyframes can also be moved individually. Just click on a keyframe in the "
 "timeline, then move it :kbd:`Left` or :kbd:`Right`, change its value with :"
@@ -350,16 +368,16 @@ msgstr ""
 "`Left` или :kbd:`Right`, измените его значение с помощью :kbd:`+` и :kbd:`-"
 "`. Для перехода к другому ключевому кадру используйте :kbd:`Alt+arrow`."
 
-#: ../../user_interface/timeline.rst:171
+#: ../../user_interface/timeline.rst:182
 msgid "Keyframe handling"
 msgstr "Работа с ключевыми кадрами"
 
-#: ../../user_interface/timeline.rst:177
+#: ../../user_interface/timeline.rst:188
 msgid "Add a new keyframe by double clicking in timeline."
 msgstr ""
 "Чтобы добавить новый ключевой кадр, дважды щёлкните на монтажном столе."
 
-#: ../../user_interface/timeline.rst:178
+#: ../../user_interface/timeline.rst:189
 msgid ""
 "You can move a keyframe without altering its value by using the vertical "
 "line that appears when you are above or below a keyframe."
@@ -368,29 +386,29 @@ msgstr ""
 "вертикальной линии, которая появляется, когда указатель находится выше или "
 "ниже ключевого кадра."
 
-#: ../../user_interface/timeline.rst:179
+#: ../../user_interface/timeline.rst:190
 msgid "Remove a keyframe by dragging it far above or below the clip limits."
 msgstr ""
 "Чтобы удалить ключевой кадр, перетащите его далеко за верхнюю или нижнюю "
 "границу клипа."
 
-#: ../../user_interface/timeline.rst:185
+#: ../../user_interface/timeline.rst:196
 msgid "Disable/enable effect stack of a clip"
 msgstr "Отключение и включение стека эффектов клипа"
 
-#: ../../user_interface/timeline.rst:189
+#: ../../user_interface/timeline.rst:200
 msgid "Clip stack can be enabled/disabled by clicking on the effect."
 msgstr "Стек эффектов клипа можно включить или отключить, щёлкнув по эффекту."
 
-#: ../../user_interface/timeline.rst:195
+#: ../../user_interface/timeline.rst:206
 msgid "Kdenlive Effect Stack disabled by click on the effect of a clip"
 msgstr "Стек эффектов Kdenlive отключён щелчком по эффекту клипа"
 
-#: ../../user_interface/timeline.rst:205
+#: ../../user_interface/timeline.rst:216
 msgid "Disabling individual clips"
 msgstr "Отключение отдельных клипов"
 
-#: ../../user_interface/timeline.rst:214
+#: ../../user_interface/timeline.rst:225
 msgid ""
 "Individual clips can be disabled while still in the timeline but with no "
 "audio and no video – (works for all clip types). Right-click on the clip and "
@@ -400,29 +418,29 @@ msgstr ""
 "и видео (работает для всех типов клипов). Щёлкните клип правой кнопкой мыши "
 "и выберите :guilabel:`Отключить клипы` или :guilabel:`Включить клипы`."
 
-#: ../../user_interface/timeline.rst:222
+#: ../../user_interface/timeline.rst:233
 msgid "Toggle between sequence tabs"
 msgstr "Переключение между вкладками последовательностей"
 
-#: ../../user_interface/timeline.rst:228
+#: ../../user_interface/timeline.rst:239
 msgid "With following keyboard shortcuts you can toggle between sequence tabs:"
 msgstr ""
 "Следующими комбинациями клавиш можно переключаться между вкладками "
 "последовательностей:"
 
-#: ../../user_interface/timeline.rst:230
+#: ../../user_interface/timeline.rst:241
 msgid "Go to next sequence :kbd:`Ctrl+Tab`"
 msgstr "Переход к следующей последовательности :kbd:`Ctrl+Tab`"
 
-#: ../../user_interface/timeline.rst:232
+#: ../../user_interface/timeline.rst:243
 msgid "Go to previous sequence :kbd:`Ctrl+Shift+Tab`"
 msgstr "Переход к предыдущей последовательности :kbd:`Ctrl+Shift+Tab`"
 
-#: ../../user_interface/timeline.rst:238
+#: ../../user_interface/timeline.rst:249
 msgid "Timeline Ruler"
 msgstr "Линейка монтажного стола"
 
-#: ../../user_interface/timeline.rst:240
+#: ../../user_interface/timeline.rst:251
 msgid ""
 "The timeline ruler shows the timecode information in the notation of hh:mm:"
 "ss:ff (default) or in frames. It displays the currently defined timeline "
@@ -435,7 +453,7 @@ msgstr ""
 "состояние сборки (красный — ещё не собран; жёлтый — собирается; зелёный — "
 "собран)."
 
-#: ../../user_interface/timeline.rst:244
+#: ../../user_interface/timeline.rst:255
 msgid ""
 "The timeline zone can be moved by dragging the square in the middle, and "
 "sized by either dragging the left or right edge or by positioning the "
@@ -449,35 +467,35 @@ msgstr ""
 "для задания начала и конца участка соответственно. Подробнее о предпросмотре "
 "сборки см. в этом разделе документации."
 
-#: ../../user_interface/timeline.rst:250
+#: ../../user_interface/timeline.rst:261
 msgid ""
 "Right click into the timeline ruler opens the context menu and allows you to:"
 msgstr ""
 "Щелчок правой кнопкой мыши по линейке монтажного стола открывает контекстное "
 "меню, в котором можно:"
 
-#: ../../user_interface/timeline.rst:252
+#: ../../user_interface/timeline.rst:263
 msgid ":ref:`Manipulate timeline markers <guides>`"
 msgstr ":ref:`Управление маркерами монтажного стола <guides>`"
 
-#: ../../user_interface/timeline.rst:253
+#: ../../user_interface/timeline.rst:264
 msgid ":term:`Set Zone In/Out <zone>`"
 msgstr ":term:`Установить начало/конец участка <Участок>`"
 
-#: ../../user_interface/timeline.rst:254
+#: ../../user_interface/timeline.rst:265
 msgid ":doc:`Add Project Notes </project_and_asset_management/project_notes>`"
 msgstr ""
 ":doc:`Добавить заметки проекта </project_and_asset_management/project_notes>`"
 
-#: ../../user_interface/timeline.rst:255
+#: ../../user_interface/timeline.rst:266
 msgid ":ref:`Add Subtitle <effects-subtitles>`"
 msgstr ":ref:`Добавить субтитр <effects-subtitles>`"
 
-#: ../../user_interface/timeline.rst:261
+#: ../../user_interface/timeline.rst:272
 msgid "Timeline Toolbar"
 msgstr "Панель инструментов монтажного стола"
 
-#: ../../user_interface/timeline.rst:263
+#: ../../user_interface/timeline.rst:274
 msgid ""
 "The timeline toolbar controls various aspects of the editor. It can be "
 "configured to accommodate your workflow (see :ref:`Configuring the Toolbars "
@@ -487,7 +505,7 @@ msgstr ""
 "редактора. Её можно настроить под свой рабочий процесс (подробнее см. :ref:"
 "`Настройка панелей инструментов <configuring_the_toolbars>`)."
 
-#: ../../user_interface/timeline.rst:268
+#: ../../user_interface/timeline.rst:279
 msgid ""
 "This is a quick overview of the main sections of the toolbar. A more "
 "detailed description can be found in the :ref:`timeline_toolbar3` section of "
@@ -497,7 +515,7 @@ msgstr ""
 "подробное описание приведено в разделе :ref:`timeline_toolbar3` этой "
 "документации."
 
-#: ../../user_interface/timeline.rst:270
+#: ../../user_interface/timeline.rst:281
 msgid ""
 "Enable track compositing and switching split view of audio and video (see :"
 "ref:`layout_modes`)"
@@ -505,7 +523,7 @@ msgstr ""
 "Включение композиции дорожек и переключение раздельного вида звука и видео "
 "(см. :ref:`layout_modes`)"
 
-#: ../../user_interface/timeline.rst:272
+#: ../../user_interface/timeline.rst:283
 msgid ""
 "Selects the editing mode: Normal, Overwrite, Insert (see :ref:"
 "`timeline_edit_modes`)"
@@ -513,7 +531,7 @@ msgstr ""
 "Выбор режима редактирования: Обычный, Заменить, Добавить (см. :ref:"
 "`timeline_edit_modes`)"
 
-#: ../../user_interface/timeline.rst:274
+#: ../../user_interface/timeline.rst:285
 msgid ""
 "Edit Tools: Selection Tool, Razor Tool, Spacer Tool, Slip Tool, Ripple Tool "
 "(see :ref:`timeline_edit_tools`)"
@@ -522,7 +540,7 @@ msgstr ""
 "Редактирование со скольжением, Редактирование со сдвигом (см. :ref:"
 "`timeline_edit_tools`)"
 
-#: ../../user_interface/timeline.rst:276
+#: ../../user_interface/timeline.rst:287
 msgid ""
 "Clip and Zone Tools: Mix Clips, Insert Clip Zone in Timeline, Overwrite Clip "
 "Zone in Timeline, Extract Timeline Zone, Lift Timeline Zone, Expand Clip "
@@ -534,7 +552,7 @@ msgstr ""
 "стола с сохранением пробела, Развернуть клип (см. также :ref:`трёхточечное "
 "редактирование <three_point_editing>`)"
 
-#: ../../user_interface/timeline.rst:278
+#: ../../user_interface/timeline.rst:289
 msgid ""
 "Preview Render Tools - Start/Stop Render, Open Preview Render Options "
 "Dialog, Add Preview Render Zone, Delete All Preview Render Zones"
@@ -543,11 +561,11 @@ msgstr ""
 "параметров предпросмотра сборки, Добавить участок предпросмотра сборки, "
 "Удалить все участки предпросмотра сборки"
 
-#: ../../user_interface/timeline.rst:280
+#: ../../user_interface/timeline.rst:291
 msgid "Toggle Audio Mixer Widget"
 msgstr "Показать/скрыть виджет звукового микшера"
 
-#: ../../user_interface/timeline.rst:282
+#: ../../user_interface/timeline.rst:293
 msgid ""
 "Status Bar icons (in lieu of the status bar which can be switched off in the "
 "View menu)*"
@@ -555,7 +573,7 @@ msgstr ""
 "Значки строки состояния (вместо строки состояния, которую можно отключить в "
 "меню «Вид»)*"
 
-#: ../../user_interface/timeline.rst:284
+#: ../../user_interface/timeline.rst:295
 msgid ""
 "\\* Please note this is a customized version of the timeline toolbar and the "
 "section #7 is not part of the default toolbar"
@@ -563,11 +581,11 @@ msgstr ""
 "\\* Обратите внимание: это изменённая версия панели инструментов монтажного "
 "стола, и раздел №7 не входит в панель инструментов по умолчанию"
 
-#: ../../user_interface/timeline.rst:290
+#: ../../user_interface/timeline.rst:301
 msgid "Tracks"
 msgstr "Дорожки"
 
-#: ../../user_interface/timeline.rst:292
+#: ../../user_interface/timeline.rst:303
 msgid ""
 "The timeline is made of tracks. There are two kinds of tracks: audio and "
 "video. The number of tracks is defined when creating a new project in the :"
@@ -583,15 +601,15 @@ msgstr ""
 "doc:`корзины проекта </project_and_asset_management/project_bin>` или из :"
 "ref:`ui-monitors`."
 
-#: ../../user_interface/timeline.rst:297
+#: ../../user_interface/timeline.rst:308
 msgid "Track Header"
 msgstr "Заголовок дорожки"
 
-#: ../../user_interface/timeline.rst:304
+#: ../../user_interface/timeline.rst:315
 msgid "This area shows some options for a track:"
 msgstr "В этой области показываются некоторые параметры дорожки:"
 
-#: ../../user_interface/timeline.rst:314
+#: ../../user_interface/timeline.rst:325
 msgid ""
 "|go-down| Expand/collapse the track. :kbd:`Shift+LMB` to expand/collapse all "
 "tracks of the same type."
@@ -599,21 +617,21 @@ msgstr ""
 "|go-down| Развернуть или свернуть дорожку. :kbd:`Shift+LMB` — развернуть или "
 "свернуть все дорожки того же типа."
 
-#: ../../user_interface/timeline.rst:316
+#: ../../user_interface/timeline.rst:327
 msgid "Track name. Click on it to enter or change the name of the track."
 msgstr ""
 "Название дорожки. Щёлкните по нему, чтобы ввести или изменить название "
 "дорожки."
 
-#: ../../user_interface/timeline.rst:318
+#: ../../user_interface/timeline.rst:329
 msgid "Track type and track number"
 msgstr "Тип дорожки и номер дорожки"
 
-#: ../../user_interface/timeline.rst:320
+#: ../../user_interface/timeline.rst:331
 msgid "Track control icons. Use them to:"
 msgstr "Значки управления дорожкой. С их помощью можно:"
 
-#: ../../user_interface/timeline.rst:322
+#: ../../user_interface/timeline.rst:333
 msgid ""
 "Lock the track |kdenlive-lock| which will prevent adding clips, removing "
 "clips, or moving of clips on the timeline;"
@@ -621,7 +639,7 @@ msgstr ""
 "Заблокировать дорожку |kdenlive-lock|, что предотвратит добавление, удаление "
 "и перемещение клипов на монтажном столе;"
 
-#: ../../user_interface/timeline.rst:323
+#: ../../user_interface/timeline.rst:334
 msgid ""
 "Mute the track |audio-volume-muted| (audio tracks only) :kbd:`Ctrl+Shift+H`"
 msgstr ""
@@ -629,13 +647,13 @@ msgstr ""
 "kbd:`Ctrl+Shift+H`"
 
 # BUGME: Same shortcut Ctrl+Shift+H as "Mute the track" --ayavorsky 2026-10-12
-#: ../../user_interface/timeline.rst:324
+#: ../../user_interface/timeline.rst:335
 msgid ""
 "Hide video |kdenlive-hide-video| from this track :kbd:`Ctrl+Shift+H`; and,"
 msgstr ""
 "Скрыть видео |kdenlive-hide-video| на этой дорожке :kbd:`Ctrl+Shift+H`; и"
 
-#: ../../user_interface/timeline.rst:325
+#: ../../user_interface/timeline.rst:336
 msgid ""
 "Enable/Disable track effects |tools-wizard| allows you to enable or disable "
 "the effects applied to the track."
@@ -643,27 +661,27 @@ msgstr ""
 "Включение и отключение эффектов дорожки |tools-wizard| позволяет включать и "
 "отключать эффекты, применённые к дорожке."
 
-#: ../../user_interface/timeline.rst:327
+#: ../../user_interface/timeline.rst:338
 msgid ":kbd:`arrow up/down` goes to the next track"
 msgstr ":kbd:`arrow up/down` переходит к следующей дорожке"
 
-#: ../../user_interface/timeline.rst:335
+#: ../../user_interface/timeline.rst:346
 msgid "Track Right-Click Menu"
 msgstr "Контекстное меню дорожки"
 
-#: ../../user_interface/timeline.rst:341
+#: ../../user_interface/timeline.rst:354
 msgid "Video Track"
 msgstr "Видеодорожка"
 
-#: ../../user_interface/timeline.rst:345 ../../user_interface/timeline.rst:363
+#: ../../user_interface/timeline.rst:358 ../../user_interface/timeline.rst:376
 msgid ":guilabel:`Insert Track` see :ref:`adding_tracks` for more details."
 msgstr ":guilabel:`Вставить дорожку`, подробнее см. :ref:`adding_tracks`."
 
-#: ../../user_interface/timeline.rst:347 ../../user_interface/timeline.rst:365
+#: ../../user_interface/timeline.rst:360 ../../user_interface/timeline.rst:378
 msgid ":guilabel:`Delete Track` see :ref:`deleting_tracks` for more details."
 msgstr ":guilabel:`Удалить дорожку`, подробнее см. :ref:`deleting_tracks`."
 
-#: ../../user_interface/timeline.rst:349 ../../user_interface/timeline.rst:367
+#: ../../user_interface/timeline.rst:362 ../../user_interface/timeline.rst:380
 msgid ""
 ":guilabel:`Move Track Up` or :guilabel:`Move Track Down` see :ref:"
 "`reordering_tracks` for more details."
@@ -671,7 +689,7 @@ msgstr ""
 ":guilabel:`Поднять дорожку` или :guilabel:`Опустить дорожку`, подробнее см. :"
 "ref:`reordering_tracks`."
 
-#: ../../user_interface/timeline.rst:351 ../../user_interface/timeline.rst:369
+#: ../../user_interface/timeline.rst:364 ../../user_interface/timeline.rst:382
 msgid ""
 ":guilabel:`Fit all Tracks in View` see :ref:`fit_tracks_to_view_height` for "
 "more details."
@@ -679,14 +697,13 @@ msgstr ""
 ":guilabel:`Вместить все дорожки в область просмотра`, подробнее см. :ref:"
 "`fit_tracks_to_view_height`."
 
-#: ../../user_interface/timeline.rst:353 ../../user_interface/timeline.rst:377
+#: ../../user_interface/timeline.rst:366 ../../user_interface/timeline.rst:390
 msgid ""
-":guilabel:`Identify Track` see :ref:`identify_timeline_gaps` for more "
-"details."
+":guilabel:`Identify Gaps` see :ref:`identify_timeline_gaps` for more details."
 msgstr ""
-":guilabel:`Определить дорожку`, подробнее см. :ref:`identify_timeline_gaps`."
+":guilabel:`Выявить промежутки` — подробнее см. :ref:`identify_timeline_gaps`."
 
-#: ../../user_interface/timeline.rst:355
+#: ../../user_interface/timeline.rst:368
 msgid ""
 ":guilabel:`Thumbnails` you can either show the :guilabel:`In Frame`, the :"
 "guilabel:`In/Out Frames`, :guilabel:`All Frames`, or :guilabel:`No "
@@ -698,19 +715,19 @@ msgstr ""
 "(о том, как изменить цвета, см. :ref:`Настройка цветов клипов "
 "<configure_clip_colors>`)."
 
-#: ../../user_interface/timeline.rst:359
+#: ../../user_interface/timeline.rst:372
 msgid "Audio Track"
 msgstr "Звуковая дорожка"
 
-#: ../../user_interface/timeline.rst:371
+#: ../../user_interface/timeline.rst:384
 msgid ""
-":guilabel:`Show Record Controls` to record audio direct into the track. More "
-"details see :ref:`audio-recording`."
+":guilabel:`Show Record Controls` to record audio directly into the track. "
+"More details see :ref:`audio-recording`."
 msgstr ""
 ":guilabel:`Показать элементы управления записью` — для записи звука "
 "непосредственно на дорожку. Подробнее см. :ref:`audio-recording`."
 
-#: ../../user_interface/timeline.rst:373
+#: ../../user_interface/timeline.rst:386
 msgid ""
 ":guilabel:`Separate Channels` to see each channel of an audio track (i.e "
 "stereo, 5.1)"
@@ -718,18 +735,18 @@ msgstr ""
 ":guilabel:`Разделять каналы` — для показа каждого канала звуковой дорожки "
 "(например, стерео, 5.1)"
 
-#: ../../user_interface/timeline.rst:375
+#: ../../user_interface/timeline.rst:388
 msgid ""
 ":guilabel:`Normalize Audio Thumbnails` maximize the audio level peak to -3dB."
 msgstr ""
 ":guilabel:`Нормализовать звуковые миниатюры` — повышение пикового уровня "
 "звука до -3dB."
 
-#: ../../user_interface/timeline.rst:385
+#: ../../user_interface/timeline.rst:398
 msgid "Adding Tracks"
 msgstr "Добавление дорожек"
 
-#: ../../user_interface/timeline.rst:387
+#: ../../user_interface/timeline.rst:400
 msgid ""
 "In order to add a track, right-click anywhere in the track header area. In "
 "the **Add Track** dialog window specify what type of track, where and how "
@@ -739,7 +756,7 @@ msgstr ""
 "заголовков дорожек. В диалоговом окне **Добавить дорожку** укажите тип "
 "дорожки, место и количество добавляемых дорожек."
 
-#: ../../user_interface/timeline.rst:395
+#: ../../user_interface/timeline.rst:408
 msgid ""
 "You can specify the number of tracks for a new project in :menuselection:"
 "`Menu --> Settings --> Configure Kdenlive` in the :doc:`Project Defaults </"
@@ -750,11 +767,11 @@ msgstr ""
 "умолчанию </getting_started/configure_kdenlive/"
 "configuration_project_defaults>`."
 
-#: ../../user_interface/timeline.rst:405
+#: ../../user_interface/timeline.rst:418
 msgid "Reordering Tracks"
 msgstr "Изменение порядка дорожек"
 
-#: ../../user_interface/timeline.rst:407
+#: ../../user_interface/timeline.rst:420
 msgid ""
 "Tracks can only be reordered between same type (audio or video). To reorder "
 "tracks, right-click anywhere in the track header area and select :guilabel:"
@@ -767,12 +784,12 @@ msgstr ""
 "дорожку` или :guilabel:`Опустить дорожку`. Отменить изменение порядка можно "
 "с помощью :kbd:`Ctrl+Z` или :menuselection:`Меню --> Правка --> Отменить`."
 
-#: ../../user_interface/timeline.rst:411
+#: ../../user_interface/timeline.rst:424
 msgid "Grouped clips are kept together when reordering tracks."
 msgstr ""
 "Сгруппированные клипы сохраняются вместе при изменении порядка дорожек."
 
-#: ../../user_interface/timeline.rst:413
+#: ../../user_interface/timeline.rst:426
 msgid ""
 "Compositions attached to a clip will be moved along with the clip but their "
 "settings will be changed to automatic. If a clip was switched to automatic "
@@ -782,7 +799,7 @@ msgstr ""
 "параметры изменяются на автоматические. Если клип был переключён в "
 "автоматический режим или в режим фона, он остаётся без изменений."
 
-#: ../../user_interface/timeline.rst:420
+#: ../../user_interface/timeline.rst:433
 msgid ""
 "Reordering tracks: Use :guilabel:`Move Track Up` or :guilabel:`Move Track "
 "Down`"
@@ -790,7 +807,7 @@ msgstr ""
 "Изменение порядка дорожек: используйте :guilabel:`Поднять дорожку` или :"
 "guilabel:`Опустить дорожку`"
 
-#: ../../user_interface/timeline.rst:424
+#: ../../user_interface/timeline.rst:437
 msgid ""
 "You can still mix and split tracks by using :ref:`these functions "
 "<timeline_toolbar2>` in the timeline toolbar."
@@ -798,11 +815,11 @@ msgstr ""
 "По-прежнему можно смешивать и разделять дорожки с помощью :ref:`этих функций "
 "<timeline_toolbar2>` на панели инструментов монтажного стола."
 
-#: ../../user_interface/timeline.rst:432
+#: ../../user_interface/timeline.rst:445
 msgid "Deleting Tracks"
 msgstr "Удаление дорожек"
 
-#: ../../user_interface/timeline.rst:434
+#: ../../user_interface/timeline.rst:447
 msgid ""
 "In order to delete a track right-click anywhere in the track header area. In "
 "the **Delete Track** dialog window select the tracks you want to delete. "
@@ -815,11 +832,11 @@ msgstr ""
 "Можно всё равно удалить дорожку вместе со всеми её клипами или отменить "
 "операцию."
 
-#: ../../user_interface/timeline.rst:443
+#: ../../user_interface/timeline.rst:456
 msgid "Resizing Tracks"
 msgstr "Изменение высоты дорожек"
 
-#: ../../user_interface/timeline.rst:447
+#: ../../user_interface/timeline.rst:460
 msgid ""
 "Tracks can be individually resized. Holding down :kbd:`Shift` makes all "
 "video or audio tracks change in height simultaneously."
@@ -827,20 +844,20 @@ msgstr ""
 "Высоту дорожек можно изменять по отдельности. При удержании :kbd:`Shift` "
 "высота всех видеодорожек или всех звуковых дорожек изменяется одновременно."
 
-#: ../../user_interface/timeline.rst:455
+#: ../../user_interface/timeline.rst:468
 msgid "Fit Tracks to view height"
 msgstr "Подгонка дорожек по высоте монтажного стола"
 
-#: ../../user_interface/timeline.rst:459
+#: ../../user_interface/timeline.rst:472
 msgid ""
 "All tracks height can be adjusted following the height of the timeline view."
 msgstr "Высота всех дорожек подстраивается под высоту монтажного стола."
 
-#: ../../user_interface/timeline.rst:467
+#: ../../user_interface/timeline.rst:480
 msgid "Reset track to default height"
 msgstr "Сброс высоты дорожки до значения по умолчанию"
 
-#: ../../user_interface/timeline.rst:471
+#: ../../user_interface/timeline.rst:484
 msgid ""
 ":kbd:`Shift+double-click` on the track divider resets the track back to its "
 "default height."
@@ -848,21 +865,21 @@ msgstr ""
 ":kbd:`Shift+double-click` по разделителю дорожки сбрасывает высоту дорожки "
 "до значения по умолчанию."
 
-#: ../../user_interface/timeline.rst:481
+#: ../../user_interface/timeline.rst:494
 msgid "Switching between mixed or split audio"
 msgstr "Переключение между смешанным и раздельным звуком"
 
-#: ../../user_interface/timeline.rst:483
+#: ../../user_interface/timeline.rst:496
 msgid "Switch live between two different layout modes (Mixed or Split)."
 msgstr ""
 "Переключение на лету между двумя режимами компоновки (смешанным и "
 "раздельным)."
 
-#: ../../user_interface/timeline.rst:492
+#: ../../user_interface/timeline.rst:505
 msgid "Continuously loop playback"
 msgstr "Непрерывное повторение воспроизведения"
 
-#: ../../user_interface/timeline.rst:494
+#: ../../user_interface/timeline.rst:507
 msgid ""
 "Disable :guilabel:`Pause playback when seeking` in :doc:`Configure Timeline "
 "</getting_started/configure_kdenlive/configuration_timeline>` settings (:"
@@ -873,10 +890,10 @@ msgstr ""
 "configure_kdenlive/configuration_timeline>` (:menuselection:`Меню --> "
 "Настройка --> Настроить Kdenlive --> Монтажный стол`)."
 
-#: ../../user_interface/timeline.rst:495
+#: ../../user_interface/timeline.rst:508
 msgid "Make a timeline zone the length you like to loop."
 msgstr "Создайте участок монтажного стола нужной длины для повторения."
 
-#: ../../user_interface/timeline.rst:496
+#: ../../user_interface/timeline.rst:509
 msgid "Loop Zone (:kbd:`Ctrl+Shift+Space`)"
 msgstr "Зациклить участок (:kbd:`Ctrl+Shift+Space`)"

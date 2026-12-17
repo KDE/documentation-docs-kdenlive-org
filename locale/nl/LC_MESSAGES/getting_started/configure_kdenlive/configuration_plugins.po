@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Kdenlive Manual \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-01 02:08+0000\n"
+"POT-Creation-Date: 2026-12-16 02:40+0000\n"
 "PO-Revision-Date: 2026-04-24 11:16+0200\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
@@ -188,10 +188,17 @@ msgstr ""
 "21.04.3 en latere versies."
 
 #: ../../getting_started/configure_kdenlive/configuration_plugins.rst:93
+msgid ""
+"Kdenlive issues a notification event, so you can configure your OS "
+"notification settings to inform you when the speech recognition is finished "
+"or was aborted due to an error."
+msgstr ""
+
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:98
 msgid "Speech Engines"
 msgstr "Spraak-engines"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:95
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:100
 msgid ""
 "There are two speech engines available: *VOSK* and *Whisper*. OpenAI's "
 "*Whisper* is a speech recognition module for general use trained on a large "
@@ -203,7 +210,7 @@ msgstr ""
 "een grote dataset met diverse audio en is in staat tot vertaling van spraak, "
 "en taal-herkenning."
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:97
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:102
 msgid ""
 "*Whisper* is slower than *VOSK* on CPU, but it is more accurate than *VOSK*. "
 "*Whisper* creates sentences with punctuation marks, even in Base mode."
@@ -211,11 +218,11 @@ msgstr ""
 "*Whisper* is langzamer dan *VOSK* op CPU, maar het is accurater dan VOSK. "
 "*Whisper* maakt zinnen met leestekens, zelfs in de basismodus."
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:99
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:104
 msgid "You need to set up the models to be used by these engines."
 msgstr "U moet de modellen instellen die door deze engines worden gebruikt."
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:101
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:106
 msgid ""
 "If you are using the flatpak version of Kdenlive, you may experience "
 "problems with installing the speech models. The sandbox approach of flatpak "
@@ -232,7 +239,7 @@ msgstr ""
 "pip install -U openai-whisper torch`` (met dank aan |veronica_explains|). De "
 "werking bij u kan niet gegarandeerd worden."
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:103
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:108
 msgid ""
 "The other option is to select :guilabel:`Whisper` and then click on :"
 "guilabel:`Install multilingual translation`. This will download and install "
@@ -247,18 +254,18 @@ msgstr ""
 "*Python* en *pip* zij geïnstalleerd. Hierna kunt u de instructies hier voor "
 "het instellen van VOSK en Whisper volgen."
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:106
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:111
 msgid "VOSK"
 msgstr "VOSK"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:112
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:117
 msgid ""
 "Python is working, but VOSK is not yet usable due to missing speech models"
 msgstr ""
 "Python werkt, maar VOSK is nog niet bruikbaar vanwege de ontbrekende "
 "spraakmodellen"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:114
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:119
 msgid ""
 "You need to download a speech model first from the alphacephei\\ [1]_ "
 "download page. Follow the link (**2**) and download the models you need."
@@ -267,22 +274,22 @@ msgstr ""
 "download-pagina. Volg de link (**2**) en download de modellen die u nodig "
 "heeft."
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:116
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:121
 msgid ""
 "By default, the language models are installed into the following folders:"
 msgstr "Standaard worden de taalmodellen geïnstalleerd in de volgende mappen:"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:118
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:225
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:123
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:230
 msgid ":file:`~/.local/share/kdenlive/venv/Lib`"
 msgstr ":file:`~/.local/share/kdenlive/venv/Lib`"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:119
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:226
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:124
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:231
 msgid ":file:`%LocalAppData%\\\\kdenlive\\\\venv\\\\Lib`"
 msgstr ":file:`%LocalAppData%\\\\kdenlive\\\\venv\\\\Lib`"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:121
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:126
 msgid ""
 "If you want to use a specific folder, check :guilabel:`Custom models folder` "
 "(**3**) and specify it in the text field below or click on |document-open|"
@@ -296,7 +303,7 @@ msgstr ""
 "naar de gewenste map te navigeren. Als u de standaard map gebruikt, dan zal "
 "de naam daarvan in het tekstvak ter informatie worden getoond."
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:123
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:128
 msgid ""
 "If you have installed VOSK in an earlier Kdenlive version, and now you have "
 "chosen the :file:`venv` folder for Python, you can delete the previously "
@@ -307,7 +314,7 @@ msgstr ""
 "geïnstalleerde VOSK-bibliotheken verwijderen met het volgende commando in "
 "een terminal:"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:130
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:135
 msgid ""
 "Click on :guilabel:`Add Model` and enter the path to the file(s) you "
 "downloaded."
@@ -315,7 +322,7 @@ msgstr ""
 "Klik op :guilabel:`Model toevoegen` en geef het pad op naar de bestand(en) "
 "die u heeft gedownload."
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:137
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:142
 msgid ""
 "Click on |document-open|\\ :guilabel:`Open file dialog` to open the file "
 "manager of your OS to navigate to where you downloaded the files and select "
@@ -326,7 +333,7 @@ msgstr ""
 "waar uw gedownloade bestanden staan en het bestand te selecteren dat u wilt "
 "toevoegen."
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:148
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:153
 msgid ""
 "Alternatively, drag & drop the language model you want from the alphacephei"
 "\\ [1]_ download page to the model window (**4**), and Kdenlive will "
@@ -337,7 +344,7 @@ msgstr ""
 "download pagina naar het model-venster (**4**) verslepen, waarna Kdenlive "
 "het zal downloaden en in de standaard map of de opgegeven map uitpakken."
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:152
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:157
 msgid ""
 "The models are compressed files (:file:`.zip`) and can be several GB big. "
 "Depending on your internet connection, download times could be long. After "
@@ -352,7 +359,7 @@ msgstr ""
 "nemen. Het kan lijken dat Kdenlive niet meer reageert maar het is op de "
 "achtergrond aan het werk. Wees geduldig."
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:154
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:159
 msgid ""
 "Once models have been installed, Kdenlive displays the size of the model "
 "folder. Click on :guilabel:`Models folder` to open the models folder with "
@@ -362,15 +369,15 @@ msgstr ""
 "modellenmap tonen. Klik op :guilabel:`Modellenmap` om de modellenmap met de "
 "bestandsbeheerder van uw OS te openen."
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:157
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:162
 msgid "Whisper"
 msgstr "Whisper"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:164
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:169
 msgid "Install missing dependencies"
 msgstr "Ontbrekende afhankelijkheden installeren"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:166
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:171
 msgid ""
 "When you switch to Whisper for the first time you have to install the "
 "missing dependencies (about 2GB to download)."
@@ -378,19 +385,19 @@ msgstr ""
 "Als u voor Whisper kiest dan zal eerst de ontbrekende afhankelijkheden "
 "(ongeveer 2GB te downloaden) moeten worden geïnstalleerd."
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:170
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:175
 msgid "After that you need to download one or more speech models."
 msgstr "Hierna zal u een of meer spraakmodellen moeten downloaden."
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:177
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:182
 msgid "Whisper is installed but no speech model has been downloaded"
 msgstr "Whisper is geïnstalleerd maar er is nog geen spraakmodel gedownload"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:181
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:186
 msgid "Whisper is selected for speech recognition"
 msgstr "Whisper is geselecteerd voor de spraakherkenning"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:183
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:188
 msgid ""
 "When left at **Autodetect**, Kdenlive will try to figure out which language "
 "to use for speech recognition. If this gives the wrong results, select the "
@@ -400,7 +407,7 @@ msgstr ""
 "welke taal gebruikt moet worden voor de spraakherkenning. Als dit de "
 "verkeerde resultaten geeft, selecteer dan hier de correcte taal."
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:185
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:190
 msgid ""
 "You can switch between using the **CPU** or your **GPU** for speech "
 "recognition. A GPU supporting CUDA is required for GPU speech recognition."
@@ -409,7 +416,7 @@ msgstr ""
 "**CPU** of uw **GPU**. Een GPU die met CUDA overweg kan is vereist voor GPU "
 "spraakherkenning."
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:187
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:192
 msgid ""
 "Only for GPU. When Kdenlive detects a NVIDIA GTX 16xx graphic card it "
 "disables half precision (FP16) automatically. If you have issues with using "
@@ -420,7 +427,7 @@ msgstr ""
 "Als u bij het gebruik van de GPU problemen ondervindt dan kunt u de halve "
 "precisie uitschakelen."
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:189
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:194
 msgid ""
 "You can have Whisper translate the text to English. If you need translation "
 "to other languages, you need to click on :guilabel:`Install multilingual "
@@ -434,7 +441,7 @@ msgstr ""
 "modellen daarvan (ongeveer 10GB data) downloaden en installeren. Het "
 "verwerken zal vanaf dat moment offline gebeuren."
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:194
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:199
 msgid ""
 "Click on :guilabel:`Manage models` or go with the recommendation of using "
 "the turbo model by clicking on :guilabel:`Download (1.4GB)`. More "
@@ -445,15 +452,15 @@ msgstr ""
 "`Download (1.4GB)`. Meer informatie beschikbare modellen is te vinden op de |"
 "whisper_source|."
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:201
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:206
 msgid "Whisper download and manage models"
 msgstr "Het downloaden van Whisper en het beheer van de modellen"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:203
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:208
 msgid "Kdenlive shows the download process."
 msgstr "Kdenlive toont het download proces."
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:205
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:210
 msgid ""
 "Installed speech models have a solid circle. You can delete them by clicking "
 "on :guilabel:`Uninstall model`"
@@ -461,7 +468,7 @@ msgstr ""
 "Geïnstalleerde spraakmodellen hebben een gevuld rondje. U kunt ze "
 "verwijderen door te klikken op :guilabel:`Spraakmodel verwijderen`"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:207
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:212
 msgid ""
 "Available models have a hollow circle. You can install them by clicking on :"
 "guilabel:`Install model`."
@@ -469,29 +476,29 @@ msgstr ""
 "Beschikbare modellen hebben een leeg rondje. U kunt ze installeren door te "
 "klikken op :guilabel:`Model installeren`."
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:219
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:273
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:224
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:278
 msgid "When all is configured correctly you get this screen: All green!"
 msgstr ""
 "Als alles correct is geconfigureerd dan krijgt u dit scherm: Alles is groen!"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:223
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:228
 msgid "Path where Whisper is installed:"
 msgstr "Pad waar Whisper is geïnstalleerd:"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:228
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:233
 msgid "The Whisper speech models are stored here:"
 msgstr "De Whisper spraakmodellen zijn hier opgeslagen:"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:230
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:235
 msgid ":file:`~/.local/share/kdenlive/opencvmodels`"
 msgstr ":file:`~/.local/share/kdenlive/opencvmodels`"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:231
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:236
 msgid ":file:`%AppData%\\\\kdenlive\\\\opencvmodels`"
 msgstr ":file:`%AppData%\\\\kdenlive\\\\opencvmodels`"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:233
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:238
 msgid ""
 "To download and start subtitle translation :ref:`follow these steps "
 "<Translate_with_SeamlessM4T>`."
@@ -499,14 +506,14 @@ msgstr ""
 "Om de ondertitel vertaling te downloaden en te starten :ref:`volgt u deze "
 "stappen <Translate_with_SeamlessM4T>`."
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:235
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:240
 msgid ""
 "You can check for updates by clicking on :guilabel:`Check configuration`"
 msgstr ""
 "U kunt op bijwerken controleren door te klikken op de knop :guilabel:"
 "`Configuratie controleren`"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:237
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:242
 msgid ""
 "If you have installed Whisper in an earlier Kdenlive version, and now you "
 "have chosen the :file:`venv` folder for Python, you can delete the "
@@ -518,7 +525,7 @@ msgstr ""
 "geïnstalleerde Whisper-bibliotheken verwijderen met het volgende commando in "
 "een terminal:"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:244
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:249
 msgid ""
 "If you get consistent messages during speech recognition about missing model "
 "files, check where clicking on the link next to :guilabel:`Models folder` "
@@ -534,40 +541,40 @@ msgstr ""
 "kopieer dan gewoon deze map naar waar de foutmelding zegt dat ze ontbreken "
 "(meest waarschijnlijk: :file:`~/.var/app/org.kde.kdenlive/cache`)"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:250
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:255
 msgid "Object Detection"
 msgstr "Objectdetectie"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:252
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:257
 msgid "The first time you use object detection the plugin has to be installed."
 msgstr ""
 "De plugin moet geïnstalleerd zijn voordat u de objectdetectie de eerste keer "
 "kan gebruiken"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:261
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:266
 msgid "The plugin gets installed in folder:"
 msgstr "De plugin wordt geïnstalleerd in de map:"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:263
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:268
 msgid ":file:`~/.local/share/kdenlive/venv-sam`"
 msgstr ":file:`~/.local/share/kdenlive/venv-sam`"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:264
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:269
 msgid ":file:`%LocalAppData%\\\\kdenlive\\\\venv-sam`"
 msgstr ":file:`%LocalAppData%\\\\kdenlive\\\\venv-sam`"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:266
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:271
 msgid "If all is properly installed it should look like so:"
 msgstr "Als alles goed is geïnstalleerd dan zou het er zo uit moeten zien:"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:277
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:282
 msgid ""
 ":guilabel:`Model` You can download different models for object detection."
 msgstr ""
 ":guilabel:`Model` U kan verschillende modellen voor objectdetectie "
 "downloaden."
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:279
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:284
 msgid ""
 ":guilabel:`Device` You can switch between using the **CPU** or your **GPU** "
 "for object detection. A GPU supporting CUDA is required for GPU object "
@@ -588,7 +595,7 @@ msgstr ""
 "Als uw Nvidia GPU niet wordt getoond, probeer dan een alternatief te "
 "installeren door :ref:`deze stappen te volgen <gpu-manual_config>`."
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:281
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:286
 msgid ""
 ":guilabel:`Offload video to CPU to save GPU Memory` If you have long clips "
 "on which Kdenlive has to detect objects you may get a crash. If enabled, "
@@ -599,7 +606,7 @@ msgstr ""
 "krijgen. Indien ingeschakeld, dan wordt wat uit het GPU-geheugen verplaatst "
 "naar het RAM."
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:283
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:288
 msgid ""
 ":guilabel:`Use system packages only` When enabled, Kdenlive will use the "
 "SAM2 version installed on your system. For advanced users only, as you will "
@@ -609,7 +616,7 @@ msgstr ""
 "Kdenlive de SAM2 versie gebruiken die geïnstalleerd is op uw systeem. Alleen "
 "voor geavanceerde gebruikers, omdat u zelf alles correct moet instellen."
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:285
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:290
 msgid ""
 ":guilabel:`Models folder` When you click on the link the folder will be "
 "opened where the SAM2 models are stored including the size of this folder. :"
@@ -620,7 +627,7 @@ msgstr ""
 "guilabel:`Alle modellen verwijderen` zal de inhoud van de modellenmap "
 "verwijderen."
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:287
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:292
 msgid ""
 ":guilabel:`Plugin size` When you click on the link the folder will be opened "
 "where the venv-sam Python scripts are stored including the size of this "
@@ -631,11 +638,11 @@ msgstr ""
 "deze map. :guilabel:`Installatie van plug-in ongedaan maken` zal de "
 "installatie van venv-sam Python ongedaan maken."
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:293
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:298
 msgid "GPU manual installation"
 msgstr "GPU handmatige installatie"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:295
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:300
 msgid ""
 "If Kdenlive doesn't detect your NVIDIA GPU automatically you can try to "
 "install it manually."
@@ -643,7 +650,7 @@ msgstr ""
 "Als Kdenlive uw NVIDIA GPU niet automatisch detecteert dan kunt u proberen "
 "om het handmatig te installeren."
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:297
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:302
 msgid ""
 "GPU acceleration only works with CUDA (Compute Unified Device Architecture) "
 "which is a proprietary NVIDIA parallel computing architecture."
@@ -652,11 +659,11 @@ msgstr ""
 "Architecture) wat een bedrijfseigen gesloten NVIDIA parallelle computing "
 "architectuur is."
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:299
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:304
 msgid "Check the CUDA version you have installed:"
 msgstr "Controleer de CUDA-versie die u heeft geïnstalleerd:"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:301
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:306
 msgid ""
 "open a command shell (Windows: :kbd:`Windows+R` enter :kbd:`cmd` and hit "
 "enter)"
@@ -664,43 +671,43 @@ msgstr ""
 "open een commandovenster (Windows: :kbd:`Windows+R` voer in :kbd:`cmd` en "
 "druk op enter)"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:303
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:308
 msgid "Enter :kbd:`nvidia-smi –-version`"
 msgstr "Voer in :kbd:`nvidia-smi –-version`"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:305
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:310
 msgid "You should get something like this:"
 msgstr "U zou iets moeten krijgen wat hierop lijkt:"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:312
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:317
 msgid "Here the CUDA version is 12.8"
 msgstr "De CUDA versie is hier 12.8"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:316
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:321
 msgid "Now click on :guilabel:`GPU Support`"
 msgstr "Klik nu op :guilabel:`GPU ondersteuning`"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:318
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:323
 msgid "You can select a CUDA version equal to or lower than what was detected"
 msgstr ""
 "U kan nu een CUDA versie selecteren die gelijk of lager is aan dat wat is "
 "gedetecteerd"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:325
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:330
 msgid "Select a CUDA version which is lower than what was detected."
 msgstr ""
 "Selecteer een CUDA versie selecteren die gelijk of lager is aan dat wat is "
 "gedetecteerd."
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:329
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:334
 msgid "Click :guilabel:`Apply`"
 msgstr "Klik op :guilabel:`Toepassen`"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:331
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:336
 msgid "On the next window click :guilabel:`Continue`"
 msgstr "Klik in het volgende venster op :guilabel:`Doorgaan`"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:340
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:345
 msgid ""
 "Kdenlive starts downloading all necessary files for using the GPU. Once "
 "finished you should see your GPU under :guilabel:`Device` like so:"
@@ -709,11 +716,11 @@ msgstr ""
 "te kunnen gebruiken. Als dat klaar is dan ou uw GPU onder :guilabel:"
 "`Apparaat` zo moeten kunnen vinden:"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:347
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:352
 msgid "Successfully installed GPU"
 msgstr "Succesvol geïnstalleerde GPU"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:353
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:358
 msgid ""
 "The alphacephei download page with the different language models looks like "
 "this:"
@@ -721,7 +728,7 @@ msgstr ""
 "De download-pagina van alphacephei met de verschillende taalmodellen ziet er "
 "als volgt uit:"
 
-#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:363
+#: ../../getting_started/configure_kdenlive/configuration_plugins.rst:368
 msgid "This is meta's |seamless-m4t-v2-large| model"
 msgstr "Dit is meta's |seamless-m4t-v2-large| model"
 

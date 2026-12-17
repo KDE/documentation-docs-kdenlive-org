@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Kdenlive Manual \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-01 02:08+0000\n"
-"PO-Revision-Date: 2026-05-02 05:00-0300\n"
+"POT-Creation-Date: 2026-12-16 02:40+0000\n"
+"PO-Revision-Date: 2026-12-16 14:12-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.04.0\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: ../../getting_started/configure_kdenlive/configuration_environment.rst:-1
 msgid "Kdenlive Documentation - Configuration Environment"
@@ -59,20 +59,32 @@ msgstr "6"
 msgid "7"
 msgstr "7"
 
-#: ../../getting_started/configure_kdenlive/configuration_environment.rst:42
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:0
+msgid "8"
+msgstr "8"
+
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:0
+msgid "9"
+msgstr "9"
+
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:22
+msgid "link-ext"
+msgstr "link-ext"
+
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:47
 msgid "Environment"
 msgstr "Ambiente"
 
-#: ../../getting_started/configure_kdenlive/configuration_environment.rst:52
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:58
 msgid "This section defines some of the most important settings for Kdenlive."
 msgstr ""
 "Esta seção define algumas das configurações mais importantes do Kdenlive."
 
-#: ../../getting_started/configure_kdenlive/configuration_environment.rst:58
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:64
 msgid "The Environment section"
 msgstr "A seção Ambiente"
 
-#: ../../getting_started/configure_kdenlive/configuration_environment.rst:60
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:66
 msgid ""
 ":guilabel:`Concurrent threads`. Defines the number of threads to use for "
 "proxy clip generation and transcode jobs. Those jobs will run in the "
@@ -93,7 +105,7 @@ msgstr ""
 "multithreading. O multithreading é compatível com MPEG-2, MPEG-4, H.264 e "
 "VP8."
 
-#: ../../getting_started/configure_kdenlive/configuration_environment.rst:62
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:68
 msgid ""
 ":guilabel:`Use lower CPU priority`. This instructs Kdenlive to lower the "
 "priority of the proxy clip generation and transcode jobs. It helps keeping "
@@ -105,7 +117,7 @@ msgstr ""
 "transcodificação. Isso ajuda a manter a interface principal responsiva "
 "quando proxies são criados ou clipes estão sendo transcodificados."
 
-#: ../../getting_started/configure_kdenlive/configuration_environment.rst:64
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:70
 msgid ""
 ":guilabel:`Warn if cached data exceeds`. Add a maximal cache size that "
 "Kdenlive checks every two weeks. Kdenlive issues a warning message if the "
@@ -118,7 +130,7 @@ msgstr ""
 "exceder esse limite. Se precisar limpar o cache, use o recurso :doc:`/"
 "tips_and_tricks/useful_info/manage_cached_data`."
 
-#: ../../getting_started/configure_kdenlive/configuration_environment.rst:66
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:72
 msgid ""
 ":guilabel:`Show welcome screen at startup`. If checked, Kdenlive will show "
 "the :ref:`welcome screen <welcome_and_splash_screen>` on which you can "
@@ -130,7 +142,7 @@ msgstr ""
 "qual você poderá selecionar um projeto. Quando desmarcada, o Kdenlive "
 "exibirá a :ref:`tela de abertura <welcome_and_splash_screen>`."
 
-#: ../../getting_started/configure_kdenlive/configuration_environment.rst:68
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:74
 msgid ""
 ":guilabel:`Check for updates`. If checked, Kdenlive will show a pop-up "
 "window with a reminder if your version is older than six (6) months."
@@ -139,7 +151,7 @@ msgstr ""
 "janela pop-up com um lembrete se sua versão for mais antiga que seis (6) "
 "meses."
 
-#: ../../getting_started/configure_kdenlive/configuration_environment.rst:70
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:76
 msgid ""
 ":guilabel:`Prevent sleep when playing and rendering`. If checked, Kdenlive "
 "disables the system's power management to avoid sleep mode and screen "
@@ -150,15 +162,45 @@ msgstr ""
 "de energia do sistema para evitar o modo de suspensão e o bloqueio da tela "
 "durante a reprodução e renderização."
 
-#: ../../getting_started/configure_kdenlive/configuration_environment.rst:72
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:78
+msgid ""
+":guilabel:`Warn when free memory during rendering is below` You can define "
+"the memory threshold for low memory warnings during rendering. Set the "
+"threshold to 0 (zero) to turn off the warning altogether."
+msgstr ""
+":guilabel:`Avisar quando a memória livre durante a renderização estiver "
+"abaixo de` Você pode definir o limite de memória para a emissão de avisos "
+"de pouca memória durante a renderização. Defina o limite como 0 (zero) "
+"para desativar completamente o aviso."
+
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:80
+msgid ""
+"Please note that values set too low may lead to renderings being aborted "
+"without warning."
+msgstr ""
+"Observe que valores definidos como muito baixos podem fazer com que as "
+"renderizações sejam interrompidas sem aviso prévio."
+
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:82
+msgid ""
+":guilabel:`Drag window from titlebar only` If set, you need to enable "
+"titlebars for the widgets to :ref:`move them around <ui-moving_widgets>`. "
+"This is only available for non-KDE platforms."
+msgstr ""
+":guilabel:`Arrastar janela apenas pela barra de título` Se esta opção "
+"estiver ativada, será necessário habilitar as barras de título nos widgets "
+"para poder :ref:`movê-los <ui-moving_widgets>`. Isso está disponível apenas "
+"para plataformas que não sejam KDE."
+
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:84
 msgid "Tabs for the different environment settings."
 msgstr "Abas para as diferentes configurações de ambiente."
 
-#: ../../getting_started/configure_kdenlive/configuration_environment.rst:78
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:90
 msgid "MLT Environment"
 msgstr "Ambiente MLT"
 
-#: ../../getting_started/configure_kdenlive/configuration_environment.rst:82
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:94
 msgid ""
 "These settings tell Kdenlive where to find the MLT executables and profile "
 "files. Only advanced users would really need to change these settings. "
@@ -175,27 +217,27 @@ msgstr ""
 "do MLT e exibe esses detalhes nas propriedades do clipe. Os valores variam "
 "dependendo do seu sistema operacional."
 
-#: ../../getting_started/configure_kdenlive/configuration_environment.rst:87
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:99
 msgid "Environment variables in Kdenlive installed on Windows"
 msgstr "Variáveis ​​de ambiente no Kdenlive instalado no Windows"
 
-#: ../../getting_started/configure_kdenlive/configuration_environment.rst:92
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:104
 msgid "Environment variables in Kdenlive installed on Linux"
 msgstr "Variáveis ​​de ambiente no Kdenlive instalado no Linux"
 
-#: ../../getting_started/configure_kdenlive/configuration_environment.rst:97
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:109
 msgid "Environment variables in Kdenlive appimage on Linux"
 msgstr "Variáveis ​​de ambiente no appimage do Kdenlive no Linux"
 
-#: ../../getting_started/configure_kdenlive/configuration_environment.rst:102
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:114
 msgid "Environment variables in Kdenlive on MacOS"
 msgstr "Variáveis ​​de ambiente no Kdenlive no MacOS"
 
-#: ../../getting_started/configure_kdenlive/configuration_environment.rst:108
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:120
 msgid "Default Folders"
 msgstr "Pastas padrão"
 
-#: ../../getting_started/configure_kdenlive/configuration_environment.rst:110
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:122
 msgid ""
 "These settings tell Kdenlive where project files are to be stored. It also "
 "controls what folder Kdenlive will use as a temporary file storage location "
@@ -206,27 +248,27 @@ msgstr ""
 "local de armazenamento temporário de arquivos e onde os arquivos capturados "
 "de uma fonte externa serão salvos."
 
-#: ../../getting_started/configure_kdenlive/configuration_environment.rst:118
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:130
 msgid "Default folders on Windows."
 msgstr "Pastas padrão no Windows."
 
-#: ../../getting_started/configure_kdenlive/configuration_environment.rst:123
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:135
 msgid "Default folders on Linux (appimage)."
 msgstr "Pastas padrão no Linux (appimage)."
 
-#: ../../getting_started/configure_kdenlive/configuration_environment.rst:128
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:140
 msgid "Default folders on Linux (flatpak)."
 msgstr "Pastas padrão no Linux (flatpak)."
 
-#: ../../getting_started/configure_kdenlive/configuration_environment.rst:133
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:145
 msgid "Default folders on MacOS."
 msgstr "Pastas padrão no MacOS."
 
-#: ../../getting_started/configure_kdenlive/configuration_environment.rst:192
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:204
 msgid "Default Apps"
 msgstr "Aplicativos padrão"
 
-#: ../../getting_started/configure_kdenlive/configuration_environment.rst:196
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:208
 msgid ""
 "These settings control which external application opens when you choose :ref:"
 "`edit_clip` for a clip in the Project Bin."
@@ -234,37 +276,52 @@ msgstr ""
 "Essas configurações controlam qual aplicativo externo é aberto quando você "
 "escolhe :ref:`edit_clip` para um clipe na cesta de projetos."
 
-#: ../../getting_started/configure_kdenlive/configuration_environment.rst:202
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:214
 msgid "Settings for default apps"
 msgstr "Configurações para aplicativos padrão"
 
-#: ../../getting_started/configure_kdenlive/configuration_environment.rst:204
-msgid ":guilabel:`Image editing`: A free software would be |krita|."
-msgstr ":guilabel:`Edição de imagens`: Um software gratuito seria o |krita|."
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:216
+#| msgid ":guilabel:`Image editing`: A free software would be |krita|."
+msgid ""
+":guilabel:`Image editing`: A free software would be |krita|\\ |link-ext|."
+msgstr ""
+":guilabel:`Edição de imagens`: Um software gratuito seria o |krita|\\ "
+"|link-ext|."
 
-#: ../../getting_started/configure_kdenlive/configuration_environment.rst:206
-msgid ":guilabel:`Audio editing`: A free software would be |audacity|."
-msgstr ":guilabel:`Edição de áudio`: Um software gratuito seria o |audacity|."
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:218
+#| msgid ":guilabel:`Audio editing`: A free software would be |audacity|."
+msgid ""
+":guilabel:`Audio editing`: A free software would be |audacity|\\ |link-ext|."
+msgstr ""
+":guilabel:`Edição de áudio`: Um software gratuito seria o |audacity|\\ "
+"|link-ext|."
 
-#: ../../getting_started/configure_kdenlive/configuration_environment.rst:208
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:220
+#| msgid ""
+#| ":guilabel:`Animation editing`: Kdenlive integrates nicely with and "
+#| "updates files automatically which are saved in |glaxnimate| which is "
+#| "available from its homepage for Linux, Windows, and MacOS."
 msgid ""
 ":guilabel:`Animation editing`: Kdenlive integrates nicely with and updates "
-"files automatically which are saved in |glaxnimate| which is available from "
-"its homepage for Linux, Windows, and MacOS."
+"files automatically which are saved in |glaxnimate|\\ |link-ext| which is "
+"available from its homepage for Linux, Windows, and MacOS."
 msgstr ""
 ":guilabel:`Edição de animação`: O Kdenlive integra-se perfeitamente e "
-"atualiza automaticamente os arquivos salvos no |glaxnimate|, disponível em "
-"sua página inicial para Linux, Windows e MacOS."
+"atualiza automaticamente os arquivos salvos no |glaxnimate|\\ |link-ext|, "
+"disponível em sua página inicial para Linux, Windows e MacOS."
 
-#: ../../getting_started/configure_kdenlive/configuration_environment.rst:210
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:222
+#| msgid ""
+#| ":guilabel:`Video editing`: Specially to be used with other programs like |"
+#| "gyroflow|."
 msgid ""
 ":guilabel:`Video editing`: Specially to be used with other programs like |"
-"gyroflow|."
+"gyroflow|\\ |link-ext|."
 msgstr ""
 ":guilabel:`Edição de vídeo`: Especialmente para ser usado com outros "
-"programas como o |gyroflow|."
+"programas como o |gyroflow|\\ |link-ext|."
 
-#: ../../getting_started/configure_kdenlive/configuration_environment.rst:212
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:224
 msgid ""
 "**Mac user:** See these :ref:`instructions <kdenlive_macos>` how to install "
 "and run :file:`dmg` files."
@@ -272,7 +329,7 @@ msgstr ""
 "**Usuário de Mac:** Veja estas :ref:`instruções <kdenlive_macos>` sobre como "
 "instalar e executar arquivos :file:`dmg`."
 
-#: ../../getting_started/configure_kdenlive/configuration_environment.rst:214
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:226
 msgid ""
 "**Windows user:** Make sure all the paths point to an :file:`.exe` file. :"
 "file:`glaxnimate.exe` is in folder :file:`%PROGRAMFILES%\\\\glaxnimate\\\\bin"
@@ -282,27 +339,50 @@ msgstr ""
 "um arquivo :file:`.exe`. O arquivo :file:`glaxnimate.exe` está na pasta :"
 "file:`%PROGRAMFILES%\\\\glaxnimate\\\\bin\\\\`."
 
-#: ../../getting_started/configure_kdenlive/configuration_environment.rst:217
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:229
 msgid "Example"
 msgstr "Exemplo"
 
-#: ../../getting_started/configure_kdenlive/configuration_environment.rst:221
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:233
 msgid "Examples of properly configured default apps on Linux (appimage)"
 msgstr ""
 "Exemplos de aplicativos padrão configurados corretamente no Linux (appimage)"
 
-#: ../../getting_started/configure_kdenlive/configuration_environment.rst:225
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:237
 msgid "Mime types"
 msgstr "Tipos MIME"
 
-#: ../../getting_started/configure_kdenlive/configuration_environment.rst:227
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:239
 msgid ""
-"Specifies the Media Types (formerly known as MIME types) which Kdenlive can "
-"work with."
+"Specifies the file extension which Kdenlive can work with. You can add "
+"additional file extensions but you have to make sure they specify a media\\ "
+"[1]_ type Kdenlive can understand."
 msgstr ""
-"Especifica os tipos de mídia (anteriormente conhecidos como tipos MIME) com "
-"os quais o Kdenlive pode trabalhar."
+"Especifica as extensões de arquivo com as quais o Kdenlive pode trabalhar. "
+"Você pode adicionar extensões de arquivo extras, mas deve garantir que elas "
+"correspondam a um tipo de mídia\\ [1]_ que o Kdenlive consiga reconhecer."
 
-#: ../../getting_started/configure_kdenlive/configuration_environment.rst:233
-msgid "Supported MIME Types"
-msgstr "Tipos MIME suportados"
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:245
+#| msgid "Supported MIME Types"
+msgid "Supported File Types"
+msgstr "Tipos de arquivos suportados"
+
+#: ../../getting_started/configure_kdenlive/configuration_environment.rst:259
+msgid ""
+"A media type (formerly known as a Multipurpose Internet Mail Extensions or "
+"MIME type) indicates the nature and format of a document, file, or "
+"assortment of bytes. MIME types are defined and standardized in IETF's |"
+"rfc6838|\\ |link-ext|."
+msgstr ""
+"Um tipo de mídia (anteriormente conhecido como *Multipurpose Internet Mail "
+"Extensions* ou tipo MIME) indica a natureza e o formato de um documento, "
+"arquivo ou conjunto de bytes. Os tipos MIME são definidos e padronizados no do"
+"cumento "
+"|rfc6838|\\ |link-ext| da IETF."
+
+#~ msgid ""
+#~ "Specifies the Media Types (formerly known as MIME types) which Kdenlive "
+#~ "can work with."
+#~ msgstr ""
+#~ "Especifica os tipos de mídia (anteriormente conhecidos como tipos MIME) "
+#~ "com os quais o Kdenlive pode trabalhar."
