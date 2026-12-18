@@ -821,13 +821,13 @@ Video Effects
      - Image Adjustment
      - Force color range for the output video frame (|avfilter.setrange|)
    * - :doc:`/effects_and_filters/video_effects/generate/shadert0y` 
-     - |linux|\ |appimage|\ |windows|\ |apple|
+     - |linux|\ |appimage|
      - Generate
-     - Create smooth and controlled oscillation (|frei0r.shake0scillate|)
+     - Use Shadertoy shaders (|frei0r.shadert0y|)
    * - :doc:`/effects_and_filters/video_effects/motion/shake0scillate` 
      - |linux|\ |appimage|\ |windows|\ |apple|
      - Motion
-     - Use Shadertoy shaders (|frei0r.shadert0y|)
+     - Create smooth and controlled oscillation (|frei0r.shake0scillate|)
    * - :doc:`/effects_and_filters/video_effects/blur_and_sharpen/shape_adaptive_blur` 
      - |linux|\ |appimage|\ |windows|\ |apple|
      - Blur and Sharpen

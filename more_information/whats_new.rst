@@ -93,6 +93,7 @@ What's New
    * Added the option to display clip FPS in the project bin (:ref:`changing_the_view`, :doc:`/project_and_asset_management/project_bin/project_bin_use_sorting`)
    * Added undo function :kbd:`Ctrl+Z` to the Title Editor
    * Added the option for :doc:`rich text formatting </titles_and_graphics/titles/title_text>` in the Title Editor
+   * Added ability to :doc:`drag and drop images </titles_and_graphics/titles/title_images>` from the OS file manager into the Title Editor
    * Refactored the :doc:`Projects Defaults </getting_started/configure_kdenlive/configuration_project_defaults>` section in the Settings
    * Changed the way folders can be specified for each project, including using relative paths
    * Added a lock file for a project to :doc:`warn when a project is already open </project_and_asset_management/file_management/collaboration_work>`

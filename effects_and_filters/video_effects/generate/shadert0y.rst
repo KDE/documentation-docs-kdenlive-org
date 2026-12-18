@@ -49,7 +49,7 @@ Shadert0y
    :**Source filter**:
       shadert0y
    :**Available**:
-      |linux| |appimage| |windows| |apple|
+      |linux| |appimage|
    :**On Master only**:
       No
    :**Known bugs**:

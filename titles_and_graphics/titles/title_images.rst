@@ -26,6 +26,18 @@ Images
 
 Click on |insert-image|, or use the keyboard shortcut :kbd:`Alt+I`. Using the Open File dialog window select an image file to be inserted.
 
+.. ..version-added:: 26.12 Drag images from OS file manager
+
+You can also drag images from the file manager of your OS straight into the title editor.
+
+.. container:: clear-both
+
+   .. figure:: /images/titles_and_graphics/title-drag_drop_image-2612.gif
+      :width: 360px
+      :figwidth: 360px
+
+.. rst-class:: clear-both
+
 The image properties can be set in the **Properties** tab.
 
 .. container:: clear-both
