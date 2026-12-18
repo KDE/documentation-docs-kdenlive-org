@@ -200,7 +200,7 @@ Track Header
    Inserts video and/or audio tracks. You can choose the track before or after which the insertion should take place.
 
 :guilabel:`Delete Track`
-   Allow yo to select the tracks you want to delete
+   Allow you to select the tracks you want to delete
 
 :guilabel:`Move Track Up`\ :guilabel:`Move Track Down`
    Allows you to move the selected track up or down in the list
