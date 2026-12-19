@@ -7,15 +7,15 @@ msgstr ""
 "Project-Id-Version: Kdenlive Manual\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-16 02:40+0000\n"
-"PO-Revision-Date: 2026-12-16 20:58+0200\n"
+"PO-Revision-Date: 2026-12-18 17:52+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
-"%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n%10>="
+"2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 "X-Generator: Lokalize 25.12.1\n"
 
 #: ../../<rst_epilog>:50
@@ -164,7 +164,6 @@ msgid "Rendering"
 msgstr "Обробка"
 
 #: ../../exporting/render.rst:37
-#, fuzzy
 #| msgid ""
 #| "The rendering dialog is brought up by selecting |media-record| Render... "
 #| "from the :menuselection:`Menu --> File --> Render`, or by the :kbd:`Ctrl"
@@ -174,8 +173,8 @@ msgid ""
 "`Render` from the :menuselection:`Menu --> File --> Render`, or by the :kbd:"
 "`Ctrl+Enter` default keyboard shortcut."
 msgstr ""
-"Діалогове вікно обробки даних можна відкрити вибором пункту |media-record| "
-"обробити з меню :menuselection:`Файл --> Обробити` або натисканням "
+"Діалогове вікно обробки даних можна відкрити вибором пункту |run-build|\\ :gu"
+"ilabel:`Обробити` з меню :menuselection:`Файл --> Обробити` або натисканням "
 "комбінації клавіш :kbd:`Ctrl + Enter`."
 
 #: ../../exporting/render.rst:41
@@ -278,7 +277,7 @@ msgstr ""
 
 #: ../../exporting/render.rst:83
 msgid "See chapter :ref:`Encoder <rendering-more_options-encoder>` below"
-msgstr ""
+msgstr "Див. розділ :ref:`Кодувальник <rendering-more_options-encoder>` нижче"
 
 #: ../../exporting/render.rst:85
 msgid ""
@@ -330,7 +329,6 @@ msgstr ""
 "вибраними позначками на монтажному столі"
 
 #: ../../exporting/render.rst:112
-#, fuzzy
 #| msgid ""
 #| ":guilabel:`Markers Multi-Export` - Render individual files for the zones "
 #| "defined by the timeline marker"
@@ -340,7 +338,8 @@ msgid ""
 "is not possible."
 msgstr ""
 ":guilabel:`Мультиекспорт позначок` — обробити окремі файли для ділянок, які "
-"визначено позначкою на монтажному столі"
+"визначено позначкою на монтажному столі. Якщо ви виберете цей варіант створен"
+"ня скрипту стане неможливим."
 
 #: ../../exporting/render.rst:114
 msgid ""
@@ -366,7 +365,6 @@ msgstr ""
 "файлів"
 
 #: ../../exporting/render.rst:120
-#, fuzzy
 #| msgid ""
 #| ":guilabel:`Generate Script` - Click to just generate a script for later "
 #| "(batch) processing"
@@ -375,13 +373,16 @@ msgid ""
 "(batch) processing. See the chapter about :ref:`rendering-batch_mode`."
 msgstr ""
 ":guilabel:`Створити скрипт` — натисніть, щоб просто створити скрипт для "
-"пізнішої (пакетної) обробки"
+"пізнішої (пакетної) обробки. Див. главу щодо :ref:`rendering-batch_mode`."
 
 #: ../../exporting/render.rst:126
 msgid ""
 "If the :ref:`Master audio <audio_mixer>` is set to **mute** and you want to "
 "render the project with audio, a warning message is displayed."
 msgstr ""
+"Якщо для :ref:`головного звукового каналу <audio_mixer>` встановлено режим **"
+"вимкнення звуку**, а ви хочете експортувати проєкт зі звуком, з’явиться попер"
+"еджувальне повідомлення."
 
 #: ../../exporting/render.rst:130
 msgid ""
@@ -668,19 +669,16 @@ msgid "You can use one of the following overlays in your video:"
 msgstr ""
 
 #: ../../exporting/render.rst:254
-#, fuzzy
 msgid "**Timecode**"
-msgstr "Часова позначка"
+msgstr "**Часова позначка**"
 
 #: ../../exporting/render.rst:256
-#, fuzzy
 msgid "**Timecode Non Drop Frame**"
-msgstr "Часова позначка невикидного кадру"
+msgstr "**Часова позначка невикидного кадру**"
 
 #: ../../exporting/render.rst:258
-#, fuzzy
 msgid "**Frame Number**"
-msgstr "Кількість кадрів"
+msgstr "**Кількість кадрів**"
 
 #: ../../exporting/render.rst:260
 msgid ""
@@ -721,7 +719,6 @@ msgid "Rendering options for custom quality"
 msgstr "Параметри обробки для нетипової якості"
 
 #: ../../exporting/render.rst:366
-#, fuzzy
 #| msgid ""
 #| "Check this box if you want to manually adjust the quality settings for "
 #| "the rendering process. Use the slider to dial in the quality settings. "
@@ -731,9 +728,10 @@ msgid ""
 "for the rendering process. Note that this has an influence on file size and "
 "rendering time. Only recommended for the final *final* render."
 msgstr ""
-"Позначте цей пункт, якщо ви хочете скоригувати параметри якості обробки "
-"вручну. Скористайтеся повзунком для встановлення параметрів якості. Якість "
-"впливає на розміри файла та час обробки."
+"Позначте цей пункт, а потім скористайтеся повзунком, щоб вручну налаштувати п"
+"араметри якості для процесу обробки. Зауважте, що це впливає на розмір файла "
+"і час обробки. Рекомендуємо скористатися лише для фінальної — *остаточної* — "
+"обробки."
 
 #: ../../exporting/render.rst:374
 msgid "Encoder"
@@ -751,7 +749,6 @@ msgstr ""
 "«надзвичайно швидко»."
 
 #: ../../exporting/render.rst:385
-#, fuzzy
 #| msgid ""
 #| "If you have a CPU capable of multi-threading you can select the number of "
 #| "*Encoding threads* to be passed to melt\\ [1]_. For encoding with certain "
@@ -771,7 +768,9 @@ msgstr ""
 "melt\\ [1]_. При кодуванні з використанням деяких кодеків, зокрема MPEG-2, "
 "MPEG-4, H.264 та VP8, kdenlive може використовувати декілька потоків "
 "обробки, отже використовувати декілька ядер процесора. Збільште це значення, "
-"щоб скористатися перевагами обробки на багатопроцесорних комп'ютерах."
+"щоб скористатися перевагами обробки на багатопроцесорних комп'ютерах. З мірку"
+"вань стабільності рекомендуємо використовувати щонайбільше половину доступних"
+" потоків."
 
 #: ../../exporting/render.rst:391
 msgid "Parallel Processing"
@@ -864,7 +863,6 @@ msgid "Rendering Using Timeline Markers"
 msgstr "Обробка з використанням позначок на монтажному столі"
 
 #: ../../exporting/render.rst:477
-#, fuzzy
 #| msgid ""
 #| ":ref:`Timeline marker <guides>` can help organize your project while you "
 #| "work on it and when you share it with the world. You can use timeline "
@@ -1109,7 +1107,6 @@ msgid ""
 msgstr ""
 
 #: ../../exporting/render.rst:634
-#, fuzzy
 #| msgid ""
 #| "After clicking each script, Kdenlive switches to the *Job Queue* tab. "
 #| "Here you will see what script is being run and how many more are waiting "
@@ -1123,7 +1120,8 @@ msgid ""
 "the rendering after hours, you can take advantage of the nifty checkbox in "
 "the bottom left: :guilabel:`Shutdown computer after renderings`"
 msgstr ""
-"Після натискання кожного з пунктів скриптів Kdenlive перейде на вкладку "
+"Після натискання :guilabel:`Запустити позначені скрипти` Kdenlive перейде на "
+"вкладку "
 "*Черга завдань*. За допомогою цієї вкладки ви зможете спостерігати за тим, "
 "який скрипт виконується і скільки скриптів ще має бути виконано. Якщо черга "
 "буде довгою, і обробка триватиме декілька годин, ви зможете скористатися "
@@ -1131,7 +1129,6 @@ msgstr ""
 "вимкнути комп’ютер`."
 
 #: ../../exporting/render.rst:636
-#, fuzzy
 #| msgid ""
 #| "Alternatively, once you have submitted a rendering job on a project and "
 #| "it is up and running in the **Job Queue**, you can drag the render window "
@@ -1147,7 +1144,7 @@ msgid ""
 "the project after a render job has been submitted will not change the "
 "settings on that job."
 msgstr ""
-"Крім того, після надсилання завдання з обробки для проєкту і його появи у "
+"Після надсилання завдання з обробки і його появи у "
 "списку **Черга завдань**, ви можете перетягнути вікно обробки за робочу "
 "частину екрана або навіть закрити його, і продовжити редагування проєкту або "
 "завантажити інший проєкт і почати його обробку. Наступні надіслані завдання "
@@ -1172,7 +1169,6 @@ msgid ""
 msgstr ""
 
 #: ../../exporting/render.rst:659
-#, fuzzy
 #| msgid ""
 #| "For troubleshooting purposes there could be times that you want to run "
 #| "the render script from the terminal prompt. Rendering in the terminal can "
@@ -1184,8 +1180,9 @@ msgid ""
 "terminal produces logging information that can assist in debugging rendering "
 "issues."
 msgstr ""
-"Для визначення причин проблем у роботі програми іноді буває корисним "
-"запустити скрипт обробки з термінала. Обробка у терміналі може надати дані "
+"Ще одним варіантом використання є визначення причин проблем у роботі програми"
+" іноді буває корисним "
+"запустити скрипт обробки з термінала. Обробка у терміналі надасть дані "
 "із повідомленнями про помилку, які допоможуть усунути проблеми із обробкою "
 "відео."
 
