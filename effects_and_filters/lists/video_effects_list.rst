@@ -486,7 +486,7 @@ Video Effects
      - Discard color information (|greyscale|)
    * - :doc:`/effects_and_filters/video_effects/motion/harris0r` 
      - |linux|\ |appimage|\ |windows|\ |apple|
-     - Motipon
+     - Motion
      - Harris Shutter Effect: RGB split with a delay (|frei0r.harris0r|)
    * - :doc:`/effects_and_filters/video_effects/stylize/heatmap0r` 
      - |linux|\ |appimage|\ |windows|\ |apple|

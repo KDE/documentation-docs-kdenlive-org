@@ -68,7 +68,7 @@ This effect/filter simulates a 3D plane rotation with adjustable perspective str
      - Amount of rotation about X-axis (pointing into the screen)
    * - Perspective
      - Slider
-     - Amount of persepctive distortion (default is 70%)
+     - Amount of perspective distortion (default is 70%)
    * - Zoom
      - Slider
      - Amount of zoom (maximum of 400%)
