@@ -778,7 +778,7 @@ Use :kbd:`ESC` to return to the editing tool you used before entering Multicam T
 
    The Multicam Tool in action
 
-Note how the timeline changes when clicking on the video track (or selecting it with the keyboad shortcuts described above).
+Note how the timeline changes when clicking on the video track (or selecting it with the keyboard shortcuts described above).
 
 .. rst-class:: clear-both
 
