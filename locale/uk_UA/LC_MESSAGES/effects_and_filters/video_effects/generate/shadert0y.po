@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Kdenlive 26.12 Manual 26.12\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-16 02:40+0000\n"
-"PO-Revision-Date: 2026-12-18 16:57+0200\n"
+"POT-Creation-Date: 2026-12-19 02:22+0000\n"
+"PO-Revision-Date: 2026-12-19 16:38+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -30,23 +30,17 @@ msgstr "linux"
 msgid "appimage"
 msgstr "appimage"
 
-#: ../../<rst_epilog>:656
-msgid "windows"
-msgstr "windows"
-
-#: ../../<rst_epilog>:660
-msgid "apple"
-msgstr "apple"
-
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:-1
 msgid "Kdenlive Video Effects - Shadert0y"
-msgstr ""
+msgstr "Відеоефекти Kdenlive — Shadert0y"
 
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:-1
 msgid ""
 "KDE, Kdenlive, video editor, help, learn, easy, effects, filter, video "
 "effects, generate, shadert0y, shadertoy, plugin"
 msgstr ""
+"KDE, Kdenlive, відеоредактор, довідка, вивчення, просте, ефекти, фільтр, "
+"відеоефекти, створення, shadert0y, shadertoy, додаток"
 
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:0
 msgid "**Status**"
@@ -78,7 +72,7 @@ msgstr "**Відомі вади**"
 
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:29
 msgid "ext-link"
-msgstr ""
+msgstr "ext-link"
 
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:34
 msgid "Shadert0y"
@@ -101,8 +95,9 @@ msgid "shadert0y"
 msgstr "shadert0y"
 
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:52
-msgid "|linux| |appimage| |windows| |apple|"
-msgstr "|linux| |appimage| |windows| |apple|"
+#| msgid "|linux| |appimage| |windows| |apple|"
+msgid "|linux| |appimage|"
+msgstr "|linux| |appimage|"
 
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:54
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:56
@@ -120,12 +115,18 @@ msgid ""
 "The shader is rendered offscreen using EGL\\ [1]_ + OpenGL\\ [2]_ 3.3 core, "
 "then written back to the video frame."
 msgstr ""
+"Цей ефект або фільтр надає змогу запускати GLSL-шейдери (у стилі Shadertoy) у"
+" програмі Kdenlive. Шейдер обробляється поза основним екраном за допомогою EG"
+"L\\ [1]_ + OpenGL\\ [2]_ версії 3.3 ядра, після чого результат записується на"
+"зад у відеокадр."
 
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:65
 msgid ""
 "The script files are essentially text files (:file:`.glsl` or :file:`frag`) "
 "and use the Shadertoy scripting language."
 msgstr ""
+"Файли скриптів — це, по суті, текстові файли (з суфіксом назви `.glsl` або `f"
+"rag`), у яких використовується мова скриптів Shadertoy."
 
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:75
 msgid ""
@@ -133,12 +134,17 @@ msgid ""
 "link| file. A full documentation of the Shadertoy scripting language is "
 "available on |shadertoy.com|\\ |ext-link|."
 msgstr ""
+"Докладніші відомості про скрипти можна знайти у файлі |readme|\\ |ext-link| н"
+"а Shadertoy. Повна документація мови скриптів Shadertoy доступна на сайті |sh"
+"adertoy.com|\\ |ext-link|."
 
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:77
 msgid ""
 "For more details about the :code:`frei0r.shadert0y` plugin refer to its |"
 "repo|\\ |ext-link|."
 msgstr ""
+"Щоб дізнатися більше про додаток :code:`frei0r.shadert0y`, зверніться до його"
+" |repo|\\ |ext-link|."
 
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:80
 msgid "Parameters"
@@ -162,11 +168,11 @@ msgstr "Файл скрипту"
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:118
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:121
 msgid "Filename (including path)"
-msgstr ""
+msgstr "Назва файла (разом із шляхом)"
 
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:92
 msgid "The name of the Shadert0y script"
-msgstr ""
+msgstr "Назва скрипту Shadert0y"
 
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:93
 msgid "Flip Video Y"
@@ -179,7 +185,7 @@ msgstr "Перемкнутися"
 
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:95
 msgid "Flips the video vertically"
-msgstr ""
+msgstr "Перевертає відео вертикально"
 
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:96
 msgid "Use Shader Alpha"
@@ -188,6 +194,8 @@ msgstr "Використати альфа-канал засобу побудов
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:98
 msgid "Off = force alpha to 1.0 (opaque). On = keep shader alpha"
 msgstr ""
+"Вимкнено = встановити альфа-значення рівним 1,0 (непрозоре). Увімкнено = збер"
+"егти альфа-значення шейдера."
 
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:99
 msgid "iChannel0"
@@ -202,7 +210,7 @@ msgstr "Вибір"
 
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:101
 msgid "Select the source for input channel 0"
-msgstr ""
+msgstr "Вибір джерело для вхідного каналу 0"
 
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:102
 msgid "iChannel1"
@@ -210,7 +218,7 @@ msgstr "iChannel1"
 
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:104
 msgid "Select the source for input channel 1"
-msgstr ""
+msgstr "Вибір джерело для вхідного каналу 1"
 
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:105
 msgid "iChannel2"
@@ -218,7 +226,7 @@ msgstr "iChannel2"
 
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:107
 msgid "Select the source for input channel 2"
-msgstr ""
+msgstr "Вибір джерело для вхідного каналу 2"
 
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:108
 msgid "iChannel3"
@@ -226,7 +234,7 @@ msgstr "iChannel3"
 
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:110
 msgid "Select the source for input channel 3"
-msgstr ""
+msgstr "Вибір джерело для вхідного каналу 3"
 
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:111
 msgid "File 0"
@@ -237,7 +245,7 @@ msgstr "Файл 0"
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:119
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:122
 msgid "Image, video, or basic shader buffer"
-msgstr ""
+msgstr "Зображення, відео або базовий буфер засобів створення тіней"
 
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:114
 msgid "File 1"
@@ -267,15 +275,15 @@ msgstr "Множник часу. Від'ємні значення — ревер
 
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:126
 msgid "Mouse X / Y"
-msgstr ""
+msgstr "X / Y миші"
 
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:128
 msgid "Normalized mouse coordinates X / Y, 0.0 to 1.0"
-msgstr ""
+msgstr "Нормалізовані координати миші X / Y, від 0.0 до 1.0"
 
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:129
 msgid "Render Width / Height"
-msgstr ""
+msgstr "Ширина / Висота обробки"
 
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:130
 msgid "Integer"
@@ -283,7 +291,7 @@ msgstr "Ціле"
 
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:131
 msgid "Internal shader render width / height. 0 = automatic"
-msgstr ""
+msgstr "Внутрішня ширина / висота обробуи шейдера. 0 = автоматично"
 
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:132
 msgid "iParam0..7"
@@ -291,7 +299,7 @@ msgstr "iParam0..7"
 
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:134
 msgid "Custom shader uniforms"
-msgstr ""
+msgstr "Нетипові уніформи шейдерів"
 
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:156
 msgid ""
@@ -299,6 +307,9 @@ msgid ""
 "Interface)`\\ s and the native platform windowing system. For more "
 "information see this |wikipedia_egl| article."
 msgstr ""
+"EGL — це інтерфейс між :abbr:`API (інтерфейс прикладного програмування)` для "
+"обробки та вбудованою системою керування вікнами платформи. Докладніші відомо"
+"сті див. у цій статті |wikipedia_egl|."
 
 #: ../../effects_and_filters/video_effects/generate/shadert0y.rst:158
 msgid ""
@@ -306,3 +317,12 @@ msgid ""
 "`API (Application Programming Interface)` for rendering vector graphics. For "
 "more information see this |wikipedia_opengl| article."
 msgstr ""
+"OpenGL (Open Graphics Library) — це багатомовний, міжплатформний :abbr:`API ("
+"інтерфейс прикладного програмування)` для обробки векторної графіки. Докладні"
+"ші відомості див. у цій статті |wikipedia_opengl|."
+
+#~ msgid "windows"
+#~ msgstr "windows"
+
+#~ msgid "apple"
+#~ msgstr "apple"
