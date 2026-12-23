@@ -440,7 +440,7 @@ Tripod
    Click here to manage the stabilizing clip job
 
 :guilabel:`Ok`
-   Starts the stabilizatuon process. Depending on the parameter settings and the source this can take a while.
+   Starts the stabilization process. Depending on the parameter settings and the source this can take a while.
 
 :guilabel:`Abort`
    Closes the dialog window without saving any of the parameters
