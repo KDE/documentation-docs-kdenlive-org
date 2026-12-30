@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: Kdenlive Manual \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-16 02:40+0000\n"
-"PO-Revision-Date: 2026-09-06 10:54+0200\n"
+"PO-Revision-Date: 2026-12-26 18:44+0100\n"
 "Last-Translator: Paolo Zamponi <feus73@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: ../../<rst_epilog>:10
 msgid "align-horizontal-center"
@@ -375,6 +375,10 @@ msgid ""
 "`Search` field so that you can immediately start searching for an effect. "
 "You can also use :kbd:`Ctr+F` to position the cursor there."
 msgstr ""
+"Quando selezioni l'oggetto Effetti, il cursore si posiziona automaticamente "
+"nel campo :guilabel:`Cerca`, in modo da poter iniziare immediatamente a "
+"cercare un effetto. Puoi anche utilizzare :kbd:`Ctrl+F` per posizionare lì "
+"il cursore."
 
 #: ../../effects_and_filters.rst:105
 msgid ""
@@ -1477,6 +1481,8 @@ msgid ""
 "The Time Remapping feature has its own :term:`widget` due to the more "
 "complex user interface."
 msgstr ""
+"A causa dell'interfaccia utente più complessa, la funzione Modifica tempo ha "
+"un proprio :term:`oggetto`."
 
 #: ../../effects_and_filters.rst:700
 msgid ""
@@ -1484,6 +1490,10 @@ msgid ""
 "top, Output at the bottom. This is to better understand and visualize the "
 "relationship between original and speed-changed clip."
 msgstr ""
+"La clip sorgente e il risultato hanno ciascuna la propria linea temporale: "
+"la clip sorgente in alto, il risultato in basso. Questo permette di "
+"comprendere e di visualizzare meglio la relazione tra la clip originale e "
+"quella con la velocità modificata."
 
 #: ../../effects_and_filters.rst:702
 msgid ""
@@ -1491,6 +1501,9 @@ msgid ""
 "speed changes you can simply enter a value for the :guilabel:`Speed after` "
 "parameter."
 msgstr ""
+"Puoi creare dei fotogrammi chiave e spostare le loro maniglie. Per semplici "
+"modifiche di velocità puoi inserire un valore nel parametro "
+":guilabel:`Velocità dopo`."
 
 #: ../../effects_and_filters.rst:704
 msgid ""
@@ -1498,18 +1511,26 @@ msgid ""
 "voice unless you are shooting for a Mickey Mouse-ish sound) when speeding up "
 "a clip (compressing it)."
 msgstr ""
+"Utilizza la :guilabel:`Compensazione tono` per mantenere il tono dell'audio "
+"(importante per la voce, a meno che non si voglia ottenere un effetto simile "
+"a Topolino) quando si accelera una clip (comprimendola)."
 
 #: ../../effects_and_filters.rst:706
 msgid ""
 ":guilabel:`Frame blending` helps smoothing out when going for a slo-mo "
 "effect (stretching the clip)"
 msgstr ""
+"La :guilabel:`Fusione dei fotogrammi` aiuta a rendere più fluido l'effetto "
+"quando si crea un effetto al rallentatore (allungando la clip)."
 
 #: ../../effects_and_filters.rst:708
 msgid ""
 "When :guilabel:`Preserve speed of next keyframes` is enabled, moving a "
 "keyframe drags the following keyframes with it."
 msgstr ""
+"Quando l'opzione :guilabel:`Preserva la velocità dei fotogrammi chiave "
+"successivi` è abilitata, spostando un fotogramma chiave si trascinano con sé "
+"anche i fotogrammi chiave successivi."
 
 #: ../../effects_and_filters.rst:717
 msgid ""
@@ -1517,34 +1538,46 @@ msgid ""
 "See :ref:`this section <effects-keyframe-types-interpolation>` for the "
 "different interpolation methods."
 msgstr ""
+"Come per altri effetti con fotogrammi chiave, sono disponibili diversi tipi "
+"di facilitazioni. Per conoscere i diversi metodi di interpolazione consulta "
+":ref:`questa sezione <effects-keyframe-types-interpolation>`."
 
 #: ../../effects_and_filters.rst:719
 msgid ""
 "A blue line is drawn as a visualization of the selected keyframe (or easing) "
 "type."
 msgstr ""
+"Viene tracciata una linea blu per visualizzare il tipo di fotogramma chiave "
+"(o di facilitazione) selezionato."
 
 #: ../../effects_and_filters.rst:730
 msgid ""
 "Note the change of the blue curve when selecting a different keyframe type (:"
 "guilabel:`Bounce In` in this example)."
 msgstr ""
+"Nota il cambiamento della curva blu quando si seleziona un tipo di "
+"fotogramma chiave diverso (in questo esempio, :guilabel:`Rimbalzo in "
+"ingresso`)."
 
 #: ../../effects_and_filters.rst:744
 msgid "Time remapping of a reversed sequence."
-msgstr ""
+msgstr "Modifica del tempo di una sequenza invertita."
 
 #: ../../effects_and_filters.rst:746
 msgid ""
 "Using the Time Remapping function is the only way to reverse a :term:"
 "`Sequence`. You essentially swap the beginning and end points."
 msgstr ""
+"L'uso della funzione Modifica tempo è l'unico modo per invertire una "
+":term:`Sequenza`: in sostanza, si scambiano i punti di inizio e di fine."
 
 #: ../../effects_and_filters.rst:748
 msgid ""
 "When moving the start and end points, switch off :guilabel:`Preserve speed "
 "of next keyframes`."
 msgstr ""
+"Quando sposti i punti di inizio e di fine, disattiva l'opzione "
+":guilabel:`Preserva la velocità dei fotogrammi chiave successivi`"
 
 #: ../../effects_and_filters.rst:750
 msgid ""
@@ -1552,21 +1585,25 @@ msgid ""
 "values in to :guilabel:`Source time`, :guilabel:`Output time`, :guilabel:"
 "`Speed before`, or :guilabel:`Speed after` does not work properly."
 msgstr ""
+"Nota che è possibile utilizzare solo il metodo che prevede lo spostamento "
+"del cerchio: l'inserimento di valori nei campi :guilabel:`Tempo originale`, "
+":guilabel:`Tempo finale`, :guilabel:`Velocità prima`, or :guilabel:`Velocità "
+"dopo` non funziona correttamente."
 
 #: ../../effects_and_filters.rst:756
 msgid "Example"
-msgstr ""
+msgstr "Esempio"
 
 #: ../../effects_and_filters.rst:760
 msgid "Example of using Time remapping for speed ramping"
 msgstr "Esempio di uso di Modifica tempo per lo speed ramping"
 
 #: ../../effects_and_filters.rst:762
-#, fuzzy
-#| msgid "See also :ref:`this tutorial <tutorials-time_remapping>`."
 msgid ""
 "See also :ref:`this tutorial <tutorials-time_remapping>` for speed ramping."
-msgstr "Vedi anche :ref:`questa esercitazione <tutorials-time_remapping>`."
+msgstr ""
+"Per la modifica del tempo vedi anche :ref:`questa esercitazione <tutorials-"
+"time_remapping>`."
 
 #: ../../effects_and_filters.rst:769
 msgid "Speech-to-Text"

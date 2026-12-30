@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: Kdenlive Manual \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-16 02:40+0000\n"
-"PO-Revision-Date: 2026-12-18 18:38+0100\n"
+"PO-Revision-Date: 2026-12-27 15:34+0100\n"
 "Last-Translator: Paolo Zamponi <feus73@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -270,10 +270,11 @@ msgid ""
 "(disable countdown see :ref:`Configure Capture Audio "
 "<configure_capture_audio>` settings)."
 msgstr ""
-"*Iniziare la registrazione:* premi :kbd:`r` o fai clic sul pulsante |media-"
-"record|\\ : guilabel:`Registra` nell'intestazione della traccia. Nel "
+"*Iniziare la registrazione:* premi :kbd:`R`, o fai clic sul pulsante |media-"
+"record|\\ :guilabel:`Registra` nell'intestazione della traccia. Nel "
 "controllo del progetto si avvia un contatore (per disabilitarlo, vedi le "
-"impostazioni in :ref:`Configurare la cattura audio <configure_capture_audio>`"
+"impostazioni in :ref:`Configurare la cattura audio "
+"<configure_capture_audio>`."
 
 #: ../../effects_and_filters/audio.rst:104
 msgid "*Pause:* press :kbd:`Spacebar`"
@@ -284,18 +285,15 @@ msgid "*To resume:* press :kbd:`Spacebar` again"
 msgstr "*Per riprendere:* premi nuovamente la :kbd:`Barra spaziatrice`"
 
 #: ../../effects_and_filters/audio.rst:108
-#, fuzzy
-#| msgid ""
-#| "*Stop record:* press :kbd:`esc` or click the :guilabel:`record` button in "
-#| "the track head. The audio clip get added in the timeline and project bin."
 msgid ""
 "*Stop record:* press :kbd:`ESC` or click the |media-record|\\ :guilabel:"
 "`Record` button in the track head. The audio clip gets added in the timeline "
 "and project bin."
 msgstr ""
-"*Interrompere la registrazione:* premi :kbd:`esc` o fai clic sul pulsante :"
-"guilabel:`registra` nell'intestazione della traccia. La clip audio viene "
-"aggiunta sia nella linea temporale che nel contenitore del progetto."
+"*Interrompere la registrazione:* premi :kbd:`ESC` o fai clic sul pulsante "
+"|media-record|\\ :guilabel:`Registra` nell'intestazione della traccia. La "
+"clip audio viene aggiunta sia nella linea temporale che nel contenitore del "
+"progetto."
 
 #: ../../effects_and_filters/audio.rst:110
 msgid ""
@@ -315,7 +313,7 @@ msgstr ""
 
 #: ../../effects_and_filters/audio.rst:116
 msgid "Autoduck"
-msgstr ""
+msgstr "Abbassa automaticamente il volume"
 
 #: ../../effects_and_filters/audio.rst:118
 msgid ""
@@ -323,6 +321,10 @@ msgid ""
 "example with ambient music or sound) while another audio track has sound "
 "(for example a voice over or an interview)."
 msgstr ""
+"L'abbassamento automatico del volume (autoducking) è una funzione che riduce "
+"il volume di una traccia audio (ad esempio, quella con musica o suoni "
+"ambientali) mentre un'altra traccia audio contiene dell'audio (ad esempio, "
+"una voce fuori campo o un'intervista)."
 
 #: ../../effects_and_filters/audio.rst:120
 msgid ""
@@ -330,38 +332,52 @@ msgid ""
 "will not find it in effects but in the :ref:`compositions widget <view-"
 "compositions>`."
 msgstr ""
+"L'abbassamento automatico viene implementato in Kdenlive come una "
+":term:`composizione`. Pertanto non lo troverai tra gli effetti, ma "
+"nell’:ref:`oggetto delle composizioni <view-compositions>`."
 
 #: ../../effects_and_filters/audio.rst:126
 msgid "Parameters for Autoducking"
-msgstr ""
+msgstr "Parametri dell'abbassamento automatico"
 
 #: ../../effects_and_filters/audio.rst:128
 msgid ""
 ":guilabel:`Ducking Threshold`: The level in :abbr:`dB(decibel)` that "
 "triggers the ducking"
 msgstr ""
+":guilabel:`Soglia di abbassamento automatico`: il livello in :abbr:`dB"
+"(decibel)` che attiva l'abbassamento automatico"
 
 #: ../../effects_and_filters/audio.rst:130
 msgid ""
 ":guilabel:`Ducking Attenuation`: The level in dB by which the volume of "
 "ducked audio is lowered"
 msgstr ""
+":guilabel:`Attenuazione dell'abbassamento automatico`: Il livello in dB di "
+"cui viene abbassato il volume dell'audio sottoposto ad abbassamento "
+"automatico"
 
 #: ../../effects_and_filters/audio.rst:132
 msgid ""
 ":guilabel:`Ducking Fade In`: The time in :abbr:`ms(milliseconds)` for the "
 "volume to be lowered to the attenuated level"
 msgstr ""
+":guilabel:`Dissolvenza in entrata dell'abbassamento automatico`: il tempo in "
+":abbr:`ms(millisecondi)` affinché il volume venga abbassato al livello "
+"attenuato"
 
 #: ../../effects_and_filters/audio.rst:134
 msgid ""
 ":guilabel:`Ducking Fade Out`: The time in ms for the volume to be increased "
 "back to the un-attenuated level"
 msgstr ""
+":guilabel:`Dissolvenza in uscita dall'abbassamento automatico`: il tempo in "
+"ms necessario affinché il volume ritorni al livello non attenuato"
 
 #: ../../effects_and_filters/audio.rst:136
 msgid "The composition goes to the audio clip that is to be ducked"
 msgstr ""
+"La composizione viene applicata alla clip audio che deve essere attenuata"
 
 #: ../../effects_and_filters/audio.rst:138
 msgid ""
@@ -369,6 +385,9 @@ msgid ""
 "to turn this on or switch to the :doc:`Audio layout </user_interface/"
 "workspace_layouts>` to better control the ducking parameters."
 msgstr ""
+"Questo è :ref:`lo spettro audio <view-audio_spectrum>`. Per controllare "
+"meglio i parametri dell'abbassamento si consiglia di attivarlo, oppure di "
+"passare alla :doc:`disposizione audio </user_interface/workspace_layouts>`."
 
 #: ../../effects_and_filters/audio.rst:145
 msgid ""

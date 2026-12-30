@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: Kdenlive Manual \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-21 02:29+0000\n"
-"PO-Revision-Date: 2026-12-20 17:01+0100\n"
+"PO-Revision-Date: 2026-12-27 10:42+0100\n"
 "Last-Translator: Paolo Zamponi <feus73@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -497,6 +497,10 @@ msgid ""
 "the right making room for the lengthened clip and maintain the gap between "
 "them."
 msgstr ""
+"Nota che, dopo che tutte le clip selezionate sono state allungate alla nuova "
+"durata, la seconda clip su V2, che non faceva parte della selezione, è stata "
+"spostata verso destra per fare spazio alla clip allungata e mantenere lo "
+"spazio tra le due."
 
 #: ../../cutting_and_assembling/editing.rst:229
 msgid "Edit an Animation"
@@ -508,6 +512,9 @@ msgid ""
 "specify the path to Glaxnimate in the :ref:`Settings "
 "<configure_environment_default_apps>`."
 msgstr ""
+"Richiede |glaxnimate|\\ |ext-link| almeno nella versione 0.5.1. Assicurati "
+"inoltre che nelle :ref:`Impostazioni <configure_environment_default_apps>` "
+"sia stato specificato il percorso di Glaxnimate."
 
 #: ../../cutting_and_assembling/editing.rst:240
 msgid ""
@@ -565,10 +572,14 @@ msgid ""
 "You can also use the :ref:`Change Speed <change_speed>` option of the right-"
 "click context menu."
 msgstr ""
+"Puoi anche usare l'opzione :ref:`Modifica la velocità <change_speed>` del "
+"menu contestuale del tasto destro."
 
 #: ../../cutting_and_assembling/editing.rst:270
 msgid "If enabled, pitch compensation is preserved for all selected clips."
 msgstr ""
+"Se abilitata, la compensazione del tono viene preservata per tutte le clip "
+"selezionate."
 
 #: ../../cutting_and_assembling/editing.rst:272
 msgid ""
@@ -583,6 +594,9 @@ msgid ""
 "Sequences cannot be speed changed using this method. You have to use the :"
 "ref:`Time Mapping <effects-time_remapping>` function instead."
 msgstr ""
+"Con questo metodo non è possibile modificare la velocità delle sequenze: "
+"devi utilizzare invece la funzione :ref:`Modifica tempo <effects-"
+"time_remapping>`."
 
 #: ../../cutting_and_assembling/editing.rst:280
 msgid "Removing Space Between Clips"
@@ -626,17 +640,13 @@ msgid "More details see :ref:`timeline_space-remove`."
 msgstr "Per maggiori dettagli, vedi :ref:`timeline_space-remove`."
 
 #: ../../cutting_and_assembling/editing.rst:299
-#, fuzzy
-#| msgid "Adjust timeline zone"
 msgid "Adjust Timeline Zone"
 msgstr "Regola zona della linea temporale"
 
 #: ../../cutting_and_assembling/editing.rst:303
-#, fuzzy
-#| msgid ":kbd:`Shift+z` adjusts timeline zone to selected clips"
 msgid ":kbd:`Shift+Z` adjusts timeline zone to selected clips"
 msgstr ""
-":kbd:`Maiusc+z` regola la zona della linea temporale alle clip selezionate"
+":kbd:`Maiusc+Z` regola la zona della linea temporale alle clip selezionate"
 
 #: ../../cutting_and_assembling/editing.rst:311
 msgid "Timeline Toolbar"
@@ -1132,30 +1142,24 @@ msgstr ""
 
 #: ../../cutting_and_assembling/editing.rst:586
 msgid "Figure 1: Before"
-msgstr ""
+msgstr "Figura 1: prima"
 
 #: ../../cutting_and_assembling/editing.rst:591
 msgid "Figure 2: After"
-msgstr ""
+msgstr "Figura 2: dopo"
 
 #: ../../cutting_and_assembling/editing.rst:594
-#, fuzzy
-#| msgid ""
-#| "In the \"After\" screenshot above, you can see that the clip which was "
-#| "dragged from the upper track has replaced a portion of the clip on the "
-#| "lower track."
 msgid ""
 "In figure 2 above, you can see that the clip which was dragged from the "
 "upper track has replaced a portion of the clip on the lower track. Kdenlive "
 "automatically made the necessary cuts to fit the inserted clip."
 msgstr ""
-"Nella parte alta della schermata «Dopo» puoi vedere che la clip che era "
-"stata trascinata dalla traccia superiore ha sostituito una porzione di "
-"quella nella traccia inferiore."
+"Nella figura 2 qui sopra puoi notare che la clip trascinata dalla traccia "
+"superiore ha sostituito una parte della clip sulla traccia inferiore. "
+"Kdenlive ha effettuato automaticamente i tagli necessari per adattare la "
+"clip inserita."
 
 #: ../../cutting_and_assembling/editing.rst:597
-#, fuzzy
-#| msgid "**Rearrange clips in the timeline**"
 msgid "**Rearrange Clips in the Timeline**"
 msgstr "**Riorganizzare le clip nella linea temporale**"
 
@@ -1207,8 +1211,6 @@ msgstr ""
 "vengono spostate a destra"
 
 #: ../../cutting_and_assembling/editing.rst:634
-#, fuzzy
-#| msgid "**Rearrange edit in the timeline**"
 msgid "**Rearrange Edit in the Timeline**"
 msgstr "**Montaggio riorganizzato nella linea temporale**"
 
@@ -1266,12 +1268,10 @@ msgstr ""
 #: ../../cutting_and_assembling/editing.rst:662
 #: ../../cutting_and_assembling/editing.rst:678
 #: ../../cutting_and_assembling/editing.rst:702
-#, fuzzy
-#| msgid ":kbd:`ESC`: Return from any tools back to Selection tool."
 msgid ":kbd:`ESC`: Return from any tool back to Selection tool."
 msgstr ""
-":kbd:`ESC`: da qualunque strumento in cui sei fa ritornare in quello di "
-"selezione."
+":kbd:`ESC`: da qualunque strumento in cui ti trovi ti fa ritornare allo "
+"strumento di selezione."
 
 #: ../../cutting_and_assembling/editing.rst:665
 msgid "Spacer Tool"
@@ -1421,19 +1421,6 @@ msgid "Multicam Tool"
 msgstr "Strumento multi-camera"
 
 #: ../../cutting_and_assembling/editing.rst:741
-#, fuzzy
-#| msgid ""
-#| "The multicam tool allows to cut between several cameras while playback is "
-#| "running. Add your clips in different tracks, but at the same position in "
-#| "the timeline (use either :ref:`audio alignment <align_to_reference>` or "
-#| "right click on a clip in the project bin and :doc:`insert the clip by "
-#| "timecode </project_and_asset_management/project_bin/"
-#| "project_bin_use_context_menu>`) and activate the multicam tool by going "
-#| "to menu :menuselection:`Tool -> Multicam tool`. You may trim the clips in "
-#| "the desired track while the timeline is playing by pressing their "
-#| "corresponding numbers (for track V1, press key :kbd:`1`; for track V2 "
-#| "press key :kbd:`2`, etc…) or simply select the desired track in the "
-#| "project monitor by clicking on it with the mouse."
 msgid ""
 "The multicam tool allows to cut between footage from several cameras while "
 "playback is running. Add your footage in different tracks, but at the same "
@@ -1443,25 +1430,17 @@ msgid ""
 "project_bin_use_context_menu>`) and activate the multicam tool by going to "
 "menu :menuselection:`Tool -> Multicam tool`."
 msgstr ""
-"Lo strumento multi-camera ti permette di tagliare più videocamere durante la "
-"riproduzione. Aggiungi le clip in tracce diverse ma nella stessa posizione "
-"della linea temporale (usa :ref:`allineamento dell'audio "
-"<align_to_reference>` oppure clic destro su una clip nel contenitore del "
-"progetto e :doc:`inserisci la clip in base al codice temporale </"
+"Lo strumento multi-camera permette di passare da una ripresa all'altra "
+"proveniente da diverse telecamere durante la riproduzione. Aggiungi le tue "
+"riprese su tracce diverse, ma nella stessa posizione sulla linea temporale "
+"(utilizza l’:ref:`allineamento audio <align_to_reference>`, oppure fai clic "
+"con il tasto destro su una clip nel contenitore del progetto e "
+":doc:`inserisci la clip in base al codice temporale </"
 "project_and_asset_management/project_bin/project_bin_use_context_menu>`), "
-"poi attiva lo strumento multi-camera andando in :menuselection:`Strumento -> "
-"Strumento multi-camera`. Puoi tagliare le clip nella traccia desiderata "
-"durante la riproduzione nella linea temporale: premi il loro numero "
-"corrispondente (per la traccia V1, premi il tasto :kbd:`1`; per V2 premi :"
-"kbd:`2`, e così via) o seleziona semplicemente la traccia desiderata nel "
-"controllo del progetto facendoci clic col mouse."
+"poi attiva lo strumento multi-camera andando nel menu "
+":menuselection:`Strumento -> Strumento multi-camera`."
 
 #: ../../cutting_and_assembling/editing.rst:743
-#, fuzzy
-#| msgid ""
-#| "The audio tracks is not involved in the process as you generally use only "
-#| "one audio track (the one which come from the main mixer to which the "
-#| "other ones are synced to)"
 msgid ""
 "The audio tracks are not involved in the process as you generally use only "
 "one audio track (the one which come from the main mixer to which the other "
@@ -1469,9 +1448,11 @@ msgid ""
 "audio stream as the main one, ungrouped it from the video stream and locked "
 "the audio track."
 msgstr ""
-"La traccia audio non viene coinvolta nel processo, in quanto in genere ne "
-"usi una sola (quella che va dal mixer principale alle altre, che sono "
-"sincronizzate)"
+"Le tracce audio non sono coinvolte nel processo, poiché in genere se ne "
+"utilizza una sola (quella proveniente dal mixer principale, a cui le altre "
+"sono sincronizzate). Assicurati quindi di aver designato come principale il "
+"flusso audio di una delle clip video, di averlo separato dal flusso video, e "
+"di aver bloccato la traccia audio."
 
 #: ../../cutting_and_assembling/editing.rst:745
 msgid ""
@@ -1480,6 +1461,11 @@ msgid ""
 "track V2 press key :kbd:`2`, etc…) or simply select the desired track in the "
 "project monitor by clicking on it with the mouse."
 msgstr ""
+"Puoi tagliare le clip nella traccia desiderata durante la riproduzione della "
+"linea temporale premendo i numeri corrispondenti (per la traccia V1 il tasto "
+":kbd:`1`; per la traccia V2, :kbd:`2`, ecc.), oppure selezionare "
+"semplicemente la traccia desiderata nel contenitore del progetto facendoci "
+"clic sopra col mouse."
 
 #: ../../cutting_and_assembling/editing.rst:747
 msgid ""
@@ -1487,16 +1473,11 @@ msgid ""
 "than 10 tracks or use tracks higher than V10, it is easier to use only the "
 "mouse for the cuts."
 msgstr ""
+"Le scorciatoie da tastiera possono essere utilizzate solo per le tracce da "
+"V1 a V10. Se hai più di 10 tracce, o utilizzi tracce superiori a V10, è più "
+"semplice utilizzare solamente il mouse per effettuare i tagli."
 
 #: ../../cutting_and_assembling/editing.rst:759
-#, fuzzy
-#| msgid ""
-#| "Select multicam tool will switch on the :ref:`ui-multitrack_view` in the "
-#| "project monitor and set a marker at the current timeline position. You "
-#| "can then seek/play to the wanted position, click on a track view in the "
-#| "project monitor and it will lift all tracks except for the previously "
-#| "active track. You can then repeat seek and click in another track to "
-#| "continue lifting tracks."
 msgid ""
 "Select multicam tool will switch on the :ref:`ui-multitrack_view` in the "
 "project monitor and set a marker at the current timeline position. You can "
@@ -1505,31 +1486,28 @@ msgid ""
 "lift all tracks except for the previously active track. You can then repeat "
 "seek and click in another track to continue lifting tracks."
 msgstr ""
-"La selezione dello strumento multi-camera attiverà la :ref:`ui-"
-"multitrack_view` nel controllo del progetto, e imposterà un marcatore nella "
-"posizione corrente della linea temporale. Puoi quindi cercare oppure "
-"riprodurre alla posizione desiderata: fai clic su una vista traccia nel "
-"controllo del progetto e si solleveranno tutte le tracce ad eccezione di "
-"quella precedentemente attiva. Puoi quindi ripetere la ricerca e fare clic "
-"in un'altra traccia per continuare a far sollevare le tracce."
+"Lo strumento Seleziona multi-camera” attiverà la :ref:`ui-multitrack_view` "
+"nel controllo del progetto, e imposterà un marcatore nella posizione "
+"corrente della linea temporale. A questo punto puoi spostarti o riprodurre "
+"fino alla posizione desiderata, fare clic sull'area di visualizzazione di "
+"una traccia nel controllo del progetto, oppure utilizzare la scorciatoia da "
+"tastiera della traccia (1..9,0): in questo modo verranno disattivate tutte "
+"le tracce tranne quella precedentemente attiva. Puoi quindi ripetere "
+"l'operazione di spostamento e fare clic su un'altra traccia per continuare a "
+"disattivare le tracce."
 
 #: ../../cutting_and_assembling/editing.rst:761
-#, fuzzy
-#| msgid ""
-#| "It doesn't stop playing when you perform the operation to avoid to lose "
-#| "the rhythm and to work as you are working during a live broadcasting. If "
-#| "you need to correct the editing you can manually stop and trim the cut as "
-#| "you do when you video editing as normal."
 msgid ""
 "It doesn't stop playing when you perform the operation to avoid breaking the "
 "rhythm and to allow working as you would during a live broadcast. If you "
 "need to correct the editing, you can manually stop and trim the cut as you "
 "do when video editing as normal."
 msgstr ""
-"Quando esegui l'operazione ra riproduzione non viene fermata, per evitare di "
-"perdere il ritmo e per lavorare come se fossi in una trasmissione in "
-"diretta. Se devi correggere il montaggio puoi fermare manualmente e tagliare "
-"come in un normale montaggio."
+"La riproduzione non si interrompe durante l'operazione per evitare di "
+"spezzare il ritmo, consentendo di lavorare come faresti durante una "
+"trasmissione in diretta. Se devi correggere il montaggio, puoi interrompere "
+"manualmente la riproduzione e ritagliare il taglio come faresti normalmente "
+"durante il montaggio video."
 
 #: ../../cutting_and_assembling/editing.rst:763
 msgid ""
@@ -1537,36 +1515,43 @@ msgid ""
 "video|) doesn't show up in the project monitor multicam view (V13 in this "
 "example)."
 msgstr ""
+"Nota che qualsiasi traccia video nascosta (contrassegnata da |kdenlive-hide-"
+"video|) non viene visualizzata nella vista multi-camera del controllo del "
+"progetto (V13 in questo esempio)."
 
 #: ../../cutting_and_assembling/editing.rst:765
 msgid ""
 "The project monitor's multicam (:ref:`multitrack <ui-multitrack_view>`) view "
 "adjusts dynamically based on the number of tracks used for multicam editing."
 msgstr ""
+"La vista multi-camera (:ref:`multi-traccia <ui-multitrack_view>`) del "
+"controllo del progetto si adatta dinamicamente in base al numero di tracce "
+"utilizzate per il montaggio multi-camera."
 
 #: ../../cutting_and_assembling/editing.rst:767
 msgid ""
 "Use :kbd:`ESC` to return to the editing tool you used before entering "
 "Multicam Tool, or click on any of the editing tool icons."
 msgstr ""
+"Premi :kbd:`ESC` per tornare allo strumento di montaggio utilizzato prima di "
+"accedere allo Strumento multi-camera, oppure fare clic su una qualsiasi "
+"delle icone degli strumenti di montaggio."
 
 #: ../../cutting_and_assembling/editing.rst:773
-#, fuzzy
-#| msgid "Multicam Tool"
 msgid "Multicam Example"
-msgstr "Strumento multi-camera"
+msgstr "Esempio di multi-camera"
 
 #: ../../cutting_and_assembling/editing.rst:779
-#, fuzzy
-#| msgid "slip tool in action"
 msgid "The Multicam Tool in action"
-msgstr "strumento di scivolamento in azione"
+msgstr "Lo strumento multi-camera in azione"
 
 #: ../../cutting_and_assembling/editing.rst:781
 msgid ""
 "Note how the timeline changes when clicking on the video track (or selecting "
 "it with the keyboard shortcuts described above)."
 msgstr ""
+"Nota come la linea temporale si modifica quando fai clic sulla traccia video "
+"(o la selezioni con le scorciatoie da tastiera descritte sopra)."
 
 #: ../../cutting_and_assembling/editing.rst:789
 msgid "Status Bar"
@@ -1986,16 +1971,12 @@ msgid "Press :kbd:`V` (insert)."
 msgstr "Premi :kbd:`V` (inserisci)."
 
 #: ../../cutting_and_assembling/editing.rst:984
-#, fuzzy
-#| msgid ""
-#| "For more information about 3 point editing check :ref:`Advanced Timeline "
-#| "Editing <advanced_timeline_editing>`"
 msgid ""
 "For more information about 3-point-editing see the :ref:`Advanced Timeline "
 "Editing <advanced_timeline_editing>` section."
 msgstr ""
-"Per maggiori informazioni sul punto 3, controlla :ref:`Montaggio avanzato "
-"nella linea temporale <advanced_timeline_editing>`"
+"Per maggiori informazioni sul punto 3, vedi la sezione :ref:`Montaggio "
+"avanzato nella linea temporale <advanced_timeline_editing>`"
 
 #~ msgid ""
 #~ "Select several clips in the timeline. Double click on one of the clips. "

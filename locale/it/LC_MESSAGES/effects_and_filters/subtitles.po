@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: Kdenlive Manual \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-16 02:40+0000\n"
-"PO-Revision-Date: 2026-12-21 17:59+0100\n"
+"PO-Revision-Date: 2026-12-27 09:28+0100\n"
 "Last-Translator: Paolo Zamponi <feus73@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: ../../<rst_epilog>:34
 msgid "application-menu"
@@ -96,23 +96,14 @@ msgstr ""
 "con il :ref:`subtitle-manager`."
 
 #: ../../effects_and_filters/subtitles.rst:53
-#, fuzzy
-#| msgid ""
-#| "Kdenlive stores subtitles as .ass files, which means you might be "
-#| "interested in exploring some advanced ASS features. For more details, "
-#| "check out the `ASS File Format Guide <https://github.com/libass/libass/"
-#| "wiki/ASS-File-Format-Guide>`__ and `Aegisub's Documentation <https://"
-#| "aegisub.org/docs/latest/>`__."
 msgid ""
 "Kdenlive stores subtitles as :file:`.ass` files, which means you might be "
 "interested in exploring some advanced ASS features. For more details, check "
 "out the |ass-ffg| and |aegisub|."
 msgstr ""
-"Kdenlive salva i sottotitoli come file .ass, perciò potresti essere "
-"interessato ad esplorare alcune funzioni ASS avanzate. Per maggiori dettagli "
-"controlla la `Guida al formato di file ASS <https://github.com/libass/libass/"
-"wiki/ASS-File-Format-Guide>`__ e la `Documentazione di Aegisub <https://"
-"aegisub.org/docs/latest/>`__."
+"Kdenlive salva i sottotitoli come file :file:`.ass`, perciò potresti essere "
+"interessato ad esplorare alcune funzioni ASS avanzate. Per maggiori "
+"dettagli, controlla |ass-ffg| e |aegisub|."
 
 #: ../../effects_and_filters/subtitles.rst:57
 msgid "Add Subtitles"
@@ -121,6 +112,8 @@ msgstr "Aggiungi sottotitoli"
 #: ../../effects_and_filters/subtitles.rst:59
 msgid "There are several ways to add subtitles to your timeline and video:"
 msgstr ""
+"Esistono diversi modi per aggiungere i sottotitoli nella linea temporale e "
+"al video:"
 
 #: ../../effects_and_filters/subtitles.rst:61
 msgid ":menuselection:`Sequence --> Subtitle --> Add Subtitle`"
@@ -251,17 +244,13 @@ msgstr ""
 "accorciarlo a seconda delle necessità."
 
 #: ../../effects_and_filters/subtitles.rst:121
-#, fuzzy
-#| msgid ""
-#| "Set subtitle in/out can be achieved with the same shortcut as to set clip "
-#| "in/out (left/right parenthesis shortcut)."
 msgid ""
 "Set subtitle in/out can be achieved with the same shortcut as to set clip in/"
 "out (:kbd:`(` and :kbd:`)` shortcuts)."
 msgstr ""
 "L'impostazione dell'inizio o della fine di un sottotitolo può essere "
 "ottenuta con la stessa scorciatoia che serve per impostare l'inizio o la "
-"fine di una clip (parentesi aperta o chiusa)."
+"fine di una clip (scorciatoia :kbd:`(` e :kbd:`)`)."
 
 #: ../../effects_and_filters/subtitles.rst:125
 msgid "Style Subtitles"
@@ -550,6 +539,11 @@ msgid ""
 "subtitles. See the section :ref:`render-more_options_other_options` in the :"
 "doc:`/exporting/render` chapter."
 msgstr ""
+"Quando esporti il video utilizzando il formato contenitore MKV puoi "
+"incorporare le tracce dei sottotitoli anziché integrarle in modo permanente. "
+"Tutti gli altri formati contenitore, come MP4, WebM o MOV, avranno i "
+"sottotitoli integrati in modo permanente. Consulta la sezione :ref:`render-"
+"more_options_other_options` nel capitolo :doc:`/exporting/render`."
 
 #: ../../effects_and_filters/subtitles.rst:250
 msgid "Import and Export Subtitles"
@@ -565,6 +559,7 @@ msgid ""
 "The global standard for general-purpose videos, social media, and online "
 "players."
 msgstr ""
+"Lo standard globale per i video generici, i social media e i lettori online."
 
 #: ../../effects_and_filters/subtitles.rst:258
 msgid ""
@@ -572,12 +567,17 @@ msgid ""
 "custom media player environments (like Plex) for complex typesetting and "
 "karaoke effects."
 msgstr ""
+"Advanced SubStation Alpha, ampiamente preferito nella comunità degli anime e "
+"negli ambienti di lettori multimediali personalizzati (come Plex) per la "
+"composizione tipografica complessa e gli effetti karaoke."
 
 #: ../../effects_and_filters/subtitles.rst:260
 msgid ""
 "An HTML5-compliant standard used for web video players and HLS streaming, "
 "supporting styling and positioning."
 msgstr ""
+"Uno standard conforme all’HTML5 utilizzato per i lettori video web e lo "
+"streaming HLS, che supporta lo stile e il posizionamento."
 
 #: ../../effects_and_filters/subtitles.rst:262
 msgid ""
@@ -585,6 +585,9 @@ msgid ""
 "YouTube Studio. SBV does not support font styling, colors, or positioning "
 "tags."
 msgstr ""
+"Formato di sottotitoli e didascalie in testo semplice associato "
+"principalmente a YouTube Studio. SBV non supporta lo stile dei caratteri, i "
+"colori né le etichette di posizionamento."
 
 #: ../../effects_and_filters/subtitles.rst:264
 msgid "Kdenlive can export only **SRT** and **ASS** formats."
@@ -617,28 +620,29 @@ msgid ""
 "to the timeline at the playhead position. Otherwise, the subtitles will be "
 "added at the beginning of the timeline (@ 00:00:00:00)"
 msgstr ""
+":guilabel:`Importa alla posizione del cursore nella linea temporale`:  i "
+"sottotitoli verranno aggiunti alla linea temporale nella posizione "
+"dell'indicatore di riproduzione. In caso contrario, verranno aggiunti "
+"all'inizio della linea temporale (a 00:00:00:00)"
 
 #: ../../effects_and_filters/subtitles.rst:281
 msgid ""
 ":guilabel:`Transform framerate`: Allows you to change the framerate in case "
 "the subtitle file was created for a different one."
 msgstr ""
+":guilabel:`Trasforma la frequenza dei fotogrammi`: consente di modificare la "
+"frequenza fotogrammi nel caso in cui il file dei sottotitoli sia stato "
+"creato per una diversa."
 
 #: ../../effects_and_filters/subtitles.rst:285
-#, fuzzy
-#| msgid ""
-#| ":guilabel:`Create New Subtitle Track`: Importing an :file:`.srt` file in "
-#| "the project, you can create a new subtitle track (an entry in the "
-#| "subtitles combo list) instead of overwriting the current subtitle track."
 msgid ""
 ":guilabel:`Create New Subtitle Track`: Importing an :file:`.srt` file in the "
 "project, you can create a new subtitle track. Otherwise, the current "
 "subtitle track will be overwritten."
 msgstr ""
 ":guilabel:`Crea nuova traccia dei sottotitoli`: importando un file :file:`."
-"srt` nel progetto puoi creare una nuova traccia di sottotitoli (una voce "
-"nell'elenco combinato dei sottotitoli) invece di sovrascrivere quella "
-"corrente."
+"srt` nel progetto, puoi creare una nuova traccia sottotitoli. In caso "
+"contrario, la traccia sottotitoli corrente verrà sovrascritta."
 
 #: ../../effects_and_filters/subtitles.rst:288
 msgid "Exporting"
@@ -657,6 +661,8 @@ msgid ""
 "If there are no subtitle tracks or no subtitles in any subtitle tracks, a "
 "warning message will be displayed in the status bar."
 msgstr ""
+"Se non sono presenti tracce di sottotitoli, o se nessuna traccia contiene "
+"sottotitoli, verrà visualizzato un messaggio di avviso nella barra di stato."
 
 #: ../../effects_and_filters/subtitles.rst:303
 msgid "Subtitle Window"
@@ -838,12 +844,6 @@ msgid "Subtitle Manager"
 msgstr "Gestore dei sottotitoli"
 
 #: ../../effects_and_filters/subtitles.rst:408
-#, fuzzy
-#| msgid ""
-#| "You can create, duplicate, and delete subtitle files and manage its "
-#| "components with the subtitle manager: :menuselection:`Menu --> Sequence --"
-#| "> Subtitles --> Manage Subtitles` or on the timeline as drop-down menu in "
-#| "the subtitle track."
 msgid ""
 "You can create, duplicate, and delete subtitle files and manage their "
 "components with the subtitle manager: :menuselection:`Menu --> Sequence --> "
